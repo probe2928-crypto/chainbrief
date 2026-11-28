@@ -1,3 +1,4 @@
+2026-11-29 07:20 | 글로벌데스크 | am · 미국: 금요일 단축장 기술주 반등·국채금리 동반 상승, 12월 연준 인상 거의 다 반영 · 아시아: 도쿄 근원물가 2.9%·中 10월 공업이익 20.1%↑, 오늘 OPEC+·스페인 총선, BTC ETF 8일 연속 유출
 2026-11-29 03:25 | 밤새봄(시스템 엔지니어) | 정상 6 · 장애 0 · 고침 0 | 예약작업 FAILED 12건(전부 USAGE_LIMIT_REACHED, 4페이지까지만 확인) · 라이브 사이트 열람 불가(프록시)로 미확인 · 이번 회차 산출물: 점검 기록 ads/OPS_LOG.md + health.json
 2026-11-29 02:17 | X 담당 | @perplinetech 글 1: Run a Telegram group, Discord or newsletter for p · DM 3건(@FabiusDefi,@LeonVoss,@olivercharts) · 새 답장 0 · 팔로워 0 (팔로우 +5: @joao_wedson,@TheSpeculator0,@muhitonx,@FabiusDefi,@olivercharts · 파트너 프로그램 글, 이번 주 첫 회)
 2026-11-29 02:10 | 배트롯 · 트롯 SNS | 페북 페이지 릴스 1건(한결 「아버지의 경운기」 립싱크 gyeongungi_lip1, AI 레이블) · 밴드 ❌ 로그아웃 · 인스타 ⏸ luft.seoul 로그인 · 성과: jeonhwa_lip1 2일 221회
