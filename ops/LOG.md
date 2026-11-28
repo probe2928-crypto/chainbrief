@@ -1,3 +1,4 @@
+2026-11-29 07:44 | 속보데스크 | 바이낸스, SAFU 비트코인 7500개 빼고 USDC 5억달러로 / 비트코인 현물 ETF 8거래일 연속 순유출…27일 3.9억달러 · TG기여: 속보 2건×3 (주말이라 거시 새 소식 없음)
 2026-11-29 07:20 | 글로벌데스크 | am · 미국: 금요일 단축장 기술주 반등·국채금리 동반 상승, 12월 연준 인상 거의 다 반영 · 아시아: 도쿄 근원물가 2.9%·中 10월 공업이익 20.1%↑, 오늘 OPEC+·스페인 총선, BTC ETF 8일 연속 유출
 2026-11-29 03:25 | 밤새봄(시스템 엔지니어) | 정상 6 · 장애 0 · 고침 0 | 예약작업 FAILED 12건(전부 USAGE_LIMIT_REACHED, 4페이지까지만 확인) · 라이브 사이트 열람 불가(프록시)로 미확인 · 이번 회차 산출물: 점검 기록 ads/OPS_LOG.md + health.json
 2026-11-29 02:17 | X 담당 | @perplinetech 글 1: Run a Telegram group, Discord or newsletter for p · DM 3건(@FabiusDefi,@LeonVoss,@olivercharts) · 새 답장 0 · 팔로워 0 (팔로우 +5: @joao_wedson,@TheSpeculator0,@muhitonx,@FabiusDefi,@olivercharts · 파트너 프로그램 글, 이번 주 첫 회)
