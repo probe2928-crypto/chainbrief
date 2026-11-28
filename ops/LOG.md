@@ -1,3 +1,4 @@
+2026-11-29 08:45 | 아침 브리핑 | Perpline 방문 48 · 검색 4 · AADS 25 · 가입클릭 어제 1(11/27 이후)·누적 3 | 누를 것 3 | Savri 7일: 계산기 25·/pl/ 15·start 2·index·maker-vs-taker·how-fee-rebates·bingx-fees·orangex·alphax 각 1(11/27 40→48), /_evt/signup_click/btcc 2(11/27 1)·venue_click/orangex 1·/_src/aads/signup_click 2, 페이백 신청 0, 유입 direct 29·aads 25·perpline.tech 8·google 4·linkedin 2·bitmedia 2 · Gmail 24h: Bitget 일일 11/27 가입 0 · 누를 것: 밀리로드(11/30)·Savri 체험 ~11/30·LUFT C&T 견적(12/10) · 11/28 브리핑은 사용량 한도로 미실행
 2026-11-29 07:44 | 속보데스크 | 바이낸스, SAFU 비트코인 7500개 빼고 USDC 5억달러로 / 비트코인 현물 ETF 8거래일 연속 순유출…27일 3.9억달러 · TG기여: 속보 2건×3 (주말이라 거시 새 소식 없음)
 2026-11-29 07:20 | 글로벌데스크 | am · 미국: 금요일 단축장 기술주 반등·국채금리 동반 상승, 12월 연준 인상 거의 다 반영 · 아시아: 도쿄 근원물가 2.9%·中 10월 공업이익 20.1%↑, 오늘 OPEC+·스페인 총선, BTC ETF 8일 연속 유출
 2026-11-29 03:25 | 밤새봄(시스템 엔지니어) | 정상 6 · 장애 0 · 고침 0 | 예약작업 FAILED 12건(전부 USAGE_LIMIT_REACHED, 4페이지까지만 확인) · 라이브 사이트 열람 불가(프록시)로 미확인 · 이번 회차 산출물: 점검 기록 ads/OPS_LOG.md + health.json
