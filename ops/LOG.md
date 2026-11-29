@@ -1,3 +1,4 @@
+2026-11-30 02:50 | X 담당 | @perplinetech 글 1: Exchange spotlight: BTCC  Taker fee: 0.045% Our · DM 0건(글 게시 후 Chrome 확장 연결 끊김) · 새 답장 0 · 팔로워 미확인(확장 끊김) · 팔로우 0
 2026-11-30 02:47 | X 담당 | @perplinetech 추가 글: BTCC vs Bitunix: the cheaper one depends on your
 2026-11-29 23:45 | 속보데스크 | 이란 리알, 달러당 300만 리알 넘어…사상 최저 · 비트코인 1110만개 손실 구간…수익 물량은 900만개 · TG기여: 속보 2건×3 · 오늘 KO 24 / EN 23 / ZH 23
 2026-11-29 23:26 | 실무이사 | 밤 보고 | 내일 1순위: 콘텐츠 06:47 12/18~ daily 넣기(편성안 daily-plan-1130.md)·12/5 금강전도 소장처 정리 · 밤이사 이번 회차 산출물: reports/2026-11-29.md(발화 25·성공 22·기록 없음 2·오늘 실패 0, 검증 3건) + 12/18~20 편성안 + PRIORITIES 11/30 · ⚠️ Supabase 로그인 서버 20:46 일시정지(세준 Restore 필요)
