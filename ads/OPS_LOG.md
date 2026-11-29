@@ -1,3 +1,8 @@
+## 2026-11-30 새벽 점검
+- 밤새봄: Actions 최근 30회 기준 chainbrief·perpline·luft·qurator·oriel·blockkey 실패 0(고침 0). 체인브리프 '빌드 및 배포' 마지막 성공 11/29 16:51Z(약 87분 전), 최근 간격 1~2시간(스케줄 지연 패턴 그대로).
+- 예약 작업 전 페이지 확인: FAILED 5건, 전부 USAGE_LIMIT_REACHED(11/27) — LUFT 인스타 12월 게시·여행 숏츠 수석 PD·AlphaX 무료 홍보·LUFT 업체 답장 분석(포은비)·미팅 비서(미팅정). 이후 재실행 기록 없음. device_absent 개수는 이번 목록에서 0.
+- 라이브 사이트(github.io·lifejunjun.com)는 프록시 차단·열람 권한 시간초과로 직접 확인 못 함(미확인). firstbrick·lifejunjun·yeobaek 저장소는 이 작업 권한 밖.
+
 ## 2026-11-29 새벽 점검
 - 밤새봄: Actions 24시간 — chainbrief·perpline·luft·qurator·oriel·blockkey 실패 0(고침 0). 체인브리프 '빌드 및 배포' 마지막 성공 11/28 16:39Z(푸시 기반, 스케줄 실행은 GitHub 쪽 간격이 길어 최근 며칠 계속 그랬음). 마지막 main 커밋 16:41Z.
 - 예약 작업 확인한 4페이지 기준 FAILED 12건, 전부 USAGE_LIMIT_REACHED(칼럼·속보데스크·글로벌브리핑·Perpline X 추가글·오리엘 아침소식/봉사코디·불비트 KOL·여행숏츠·LUFT 인스타 12월·AlphaX·아침 브리핑·LUFT 업체답장). 5페이지 이후는 용량 때문에 못 읽음(미확인). device_absent 0.
