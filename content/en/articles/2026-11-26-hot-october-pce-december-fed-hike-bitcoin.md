@@ -5,6 +5,9 @@ category: Markets
 author: Scott Park
 region: US
 summary: October's core PCE reading came in at 3.3%, above forecasts, and third-quarter growth was revised up to 4.3%. Rate markets now price a December hike as close to certain, a backdrop that has coincided with record outflows from US spot bitcoin ETFs.
+image: media/articles/2026-11-26-hot-october-pce-december-fed-hike-bitcoin.png
+image_alt: October core PCE inflation chart — core PCE rose 3.3% year over year against a 3.2% forecast and 3.1% in September; after the report CME FedWatch put the odds of a December Fed hike at about 94% and Kalshi at about 93%. Q3 growth was revised to 4.3%, and US spot bitcoin ETFs lost more than $4.9 billion in November through Tuesday
+image_note: AI-made graphic (summary of article)
 ---
 
 Bitcoin fell to about $57,300 on Wednesday, a little over an hour after Washington published the inflation number the Federal Reserve watches most closely. It was back above $60,000 by the evening. The number did not go away.
