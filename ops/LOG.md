@@ -1,3 +1,4 @@
+2026-11-30 02:53 | 배트롯 · 트롯 SNS | seollal_lip1 게시 못 함(맥 연결 끊김·밴드 로그아웃) · 성과 기록: 페북 릴스 gyeongungi_lip1 약 25시간 217회
 2026-11-30 02:50 | X 담당 | @perplinetech 글 1: Exchange spotlight: BTCC  Taker fee: 0.045% Our · DM 0건(글 게시 후 Chrome 확장 연결 끊김) · 새 답장 0 · 팔로워 미확인(확장 끊김) · 팔로우 0
 2026-11-30 02:47 | X 담당 | @perplinetech 추가 글: BTCC vs Bitunix: the cheaper one depends on your
 2026-11-29 23:45 | 속보데스크 | 이란 리알, 달러당 300만 리알 넘어…사상 최저 · 비트코인 1110만개 손실 구간…수익 물량은 900만개 · TG기여: 속보 2건×3 · 오늘 KO 24 / EN 23 / ZH 23
