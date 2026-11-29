@@ -1,3 +1,4 @@
+2026-11-30 03:20 | 밤새봄 · 시스템 엔지니어 | 정상 6 · 장애 0 · 고침 0 | 예약작업 FAILED 5건(USAGE_LIMIT_REACHED, 11/27) · 라이브 사이트 직접 확인 불가(프록시 차단) · firstbrick/lifejunjun/yeobaek 권한 밖. 이번 회차 산출물: 점검 기록(LOG·health.json·ads/OPS_LOG.md)
 2026-11-30 02:53 | 배트롯 · 트롯 SNS | seollal_lip1 게시 못 함(맥 연결 끊김·밴드 로그아웃) · 성과 기록: 페북 릴스 gyeongungi_lip1 약 25시간 217회
 2026-11-30 02:50 | X 담당 | @perplinetech 글 1: Exchange spotlight: BTCC  Taker fee: 0.045% Our · DM 0건(글 게시 후 Chrome 확장 연결 끊김) · 새 답장 0 · 팔로워 미확인(확장 끊김) · 팔로우 0
 2026-11-30 02:47 | X 담당 | @perplinetech 추가 글: BTCC vs Bitunix: the cheaper one depends on your

@@ -1,69 +1,134 @@
 {
- "at": "2026-11-29 03:25 KST",
+ "at": "2026-11-30T03:20+09:00",
  "repos": [
   {
    "repo": "chainbrief",
-   "lastRun": "success",
+   "lastRun": "2026-11-29T16:51Z success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "perpline",
-   "lastRun": "success",
+   "lastRun": "2026-11-29T07:46Z success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "luft",
-   "lastRun": "success",
+   "lastRun": "2026-11-29T04:53Z success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "qurator",
-   "lastRun": "success",
+   "lastRun": "2026-11-29T14:26Z success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "oriel",
-   "lastRun": "success",
+   "lastRun": "2026-11-29T17:51Z success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "blockkey",
-   "lastRun": "success",
+   "lastRun": "2026-11-05T05:00Z success",
    "failures": [],
    "fixed": []
   },
   {
-   "repo": "firstbrick/lifejunjun/yeobaek",
-   "lastRun": "미확인",
-   "failures": [],
-   "fixed": [],
-   "note": "권한 밖"
+   "repo": "firstbrick",
+   "lastRun": "확인 불가",
+   "failures": [
+    "권한 밖(세션에 저장소 미연결)"
+   ],
+   "fixed": []
+  },
+  {
+   "repo": "lifejunjun",
+   "lastRun": "확인 불가",
+   "failures": [
+    "권한 밖(세션에 저장소 미연결)"
+   ],
+   "fixed": []
+  },
+  {
+   "repo": "yeobaek",
+   "lastRun": "확인 불가",
+   "failures": [
+    "권한 밖(세션에 저장소 미연결)"
+   ],
+   "fixed": []
   }
  ],
  "sites": [
   {
-   "url": "github.io 전체·lifejunjun.com",
+   "url": "chainbrief",
    "ok": null,
-   "note": "프록시 403/권한 대기로 열람 못 함(미확인)"
+   "note": "프록시 차단/열람 권한 시간초과로 미확인"
+  },
+  {
+   "url": "perpline",
+   "ok": null,
+   "note": "프록시 차단/열람 권한 시간초과로 미확인"
+  },
+  {
+   "url": "luft",
+   "ok": null,
+   "note": "프록시 차단/열람 권한 시간초과로 미확인"
+  },
+  {
+   "url": "qurator",
+   "ok": null,
+   "note": "프록시 차단/열람 권한 시간초과로 미확인"
+  },
+  {
+   "url": "oriel",
+   "ok": null,
+   "note": "프록시 차단/열람 권한 시간초과로 미확인"
+  },
+  {
+   "url": "blockkey",
+   "ok": null,
+   "note": "프록시 차단/열람 권한 시간초과로 미확인"
+  },
+  {
+   "url": "yeobaek (github.io)",
+   "ok": null,
+   "note": "프록시 차단/열람 권한 시간초과로 미확인"
+  },
+  {
+   "url": "lifejunjun.com",
+   "ok": null,
+   "note": "프록시 차단/열람 권한 시간초과로 미확인"
   }
  ],
  "failedTasks": [
-  "체인브리프 칼럼",
-  "체인브리프 속보 데스크",
-  "체인브리프 글로벌 브리핑",
-  "Perpline X 추가 글",
-  "오리엘 아침 소식",
-  "오리엘 봉사 코디네이터",
-  "불비트 KOL 발굴",
-  "여행 숏츠 PD",
-  "LUFT 인스타 12월 게시",
-  "AlphaX 무료 홍보",
-  "아침 브리핑",
-  "LUFT 업체 답장 분석 — 전부 USAGE_LIMIT_REACHED, 5페이지 이후 미확인"
+  {
+   "name": "LUFT 인스타 12월 게시",
+   "reason": "USAGE_LIMIT_REACHED",
+   "fired": "2026-11-27"
+  },
+  {
+   "name": "여행 숏츠 수석 PD",
+   "reason": "USAGE_LIMIT_REACHED",
+   "fired": "2026-11-27"
+  },
+  {
+   "name": "AlphaX 무료 홍보",
+   "reason": "USAGE_LIMIT_REACHED",
+   "fired": "2026-11-27"
+  },
+  {
+   "name": "LUFT 업체 답장 분석(포은비)",
+   "reason": "USAGE_LIMIT_REACHED",
+   "fired": "2026-11-27"
+  },
+  {
+   "name": "미팅 비서(미팅정)",
+   "reason": "USAGE_LIMIT_REACHED",
+   "fired": "2026-11-27"
+  }
  ]
 }
