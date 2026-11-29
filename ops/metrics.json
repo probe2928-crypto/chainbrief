@@ -4770,6 +4770,172 @@
     "views": 1,
     "note": "전일(11/25) 세션 25·조회 28 대비. 매출 3개 사업: LUFT 조회 0(전일 2)·Perpline 5(전일 12)·QURATOR 0(전일 3) — 절대치가 작아 판단 변동 아님, 다만 Perpline 조회 12→5·QURATOR 3→0. 새 유입: meta/paid 5세션(광고 유입)·facebook referral 7."
    }
+  },
+  {
+   "date": "2026-11-28",
+   "tz_note": "GA4 KST 어제(11/28). 수집 2026-11-29 08:5x KST. Supermetrics 체험 만료(11/14)지만 무료 일일 한도로 GA4·GSC는 읽힘. 11/27 행은 이력에 없음(이번 회차 미보충). 일요일이라 OpenSEO 주간 점검·사이트 감사 생략(월요일만). 사이트별 세션·사용자는 페이지 경로 단위 합이라 속성 전체 합(세션31)보다 클 수 있음.",
+   "total": {
+    "users_all_property": 29,
+    "sessions": 31,
+    "views": 41,
+    "gsc_clicks": 1,
+    "gsc_impr": 1,
+    "note": "GA4 속성 전체 합계값 직접 조회(사용자 29·세션 31·조회 41). 사이트별 분해는 페이지 경로 기준 근사. GSC 합=chainbrief.app 클릭1/노출1(10개 속성 합)."
+   },
+   "sites": {
+    "chainbrief": {
+     "users": 31,
+     "sessions": 31,
+     "views": 34,
+     "gsc_clicks": 1,
+     "gsc_impr": 1,
+     "note": "chainbrief.app 호스트(루트·/en/·/zh/) 페이지 단위 합. 사용자는 페이지별 활성사용자 합(상한). GSC=chainbrief.app 클릭1·노출1·순위1.0"
+    },
+    "perpline": {
+     "users": 1,
+     "sessions": 3,
+     "views": 3,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "note": "perpline.tech(/tools/ 수수료계산기)+/perpline/ 경로 합. GSC perpline.tech 노출 0(전일 1, 11/26 4)"
+    },
+    "luft": {
+     "users": 2,
+     "sessions": 2,
+     "views": 2,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "qurator": {
+     "users": 2,
+     "sessions": 2,
+     "views": 2,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "lifejunjun": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "yeobaek": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "blockkey": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "oriel": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    }
+   },
+   "social": {
+    "fb": {
+     "status": "미확인",
+     "note": "Supermetrics 체험 만료로 소셜 소스 미조회"
+    },
+    "ig": {
+     "status": "미확인",
+     "note": "동일"
+    },
+    "li": {
+     "status": "미확인",
+     "note": "동일"
+    },
+    "x": {
+     "status": "미확인",
+     "note": "보드 social에 metrics_<날짜> 문서 없음(최신 posts_20261110)"
+    }
+   },
+   "top": {
+    "pages": [
+     {
+      "path": "/ (chainbrief.app 루트)",
+      "views": 4
+     },
+     {
+      "path": "/en/articles/2026-11-12-msci-confirms-strategy-exit-nov-30/",
+      "views": 3
+     },
+     {
+      "path": "/qurator/",
+      "views": 2
+     }
+    ],
+    "countries_by_sessions": [
+     {
+      "country": "Singapore",
+      "sessions": 15
+     },
+     {
+      "country": "South Korea",
+      "sessions": 5
+     },
+     {
+      "country": "United States",
+      "sessions": 5
+     },
+     {
+      "country": "Canada",
+      "sessions": 2
+     },
+     {
+      "country": "Japan",
+      "sessions": 2
+     }
+    ],
+    "sources": [
+     {
+      "source_medium": "meta / paid",
+      "sessions": 16
+     },
+     {
+      "source_medium": "(direct) / (none)",
+      "sessions": 10
+     },
+     {
+      "source_medium": "aads / display",
+      "sessions": 1
+     },
+     {
+      "source_medium": "aihub /",
+      "sessions": 1
+     },
+     {
+      "source_medium": "daum / organic",
+      "sessions": 1
+     }
+    ],
+    "gsc": {
+     "chainbrief.app": {
+      "clicks": 1,
+      "impr": 1,
+      "pos": 1.0
+     },
+     "perpline.tech": {
+      "clicks": 0,
+      "impr": 0
+     }
+    }
+   },
+   "delta_vs_prev": {
+    "sessions": 7,
+    "views": 12,
+    "note": "전일 기록은 11/26(세션24·조회29) 대비(11/27 이력 없음). 매출 3개 사업 조회: LUFT 1(11/26 0)·Perpline 3(11/26 5)·QURATOR 2(11/26 0) — 절대치 작아 판단 변동 아님. 광고(meta/paid) 세션 16으로 늘었고 싱가포르 15세션이 광고 유입으로 보임(추정, 미검증)."
+   }
   }
  ]
 }
