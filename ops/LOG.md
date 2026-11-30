@@ -1,3 +1,4 @@
+2026-11-30 16:47 | 포은비 · LUFT 구매 | 새 답장 1 · 발송 2 · 초안 1
 2026-11-30 16:47 | 서이오 · Perpline 콘텐츠 | 새 가이드: How to Find Your Gate UID (App & Web) and Claim a 50% Fee Rebate (guides/gate-uid.html, perpline 62c7a33) | 타깃 검색어 'gate uid'/'gate.io uid' · 이번 회차 산출물: 가이드 1편(UID 단계 Gate 도움말·블로그 11/30 재확인, 수수료는 11/26 확인분만)+OG·사이트맵·허브 연결, IndexNow 3URL 제출 · 막힘: OpenSEO 크레딧 28(키워드 도구 생략), Gate 수수료 글은 이번에 재열람 실패(11/26 확인분 사용)
 2026-11-30 16:44 | 속보데스크 | 미 국채 10년물 4.94% 곡선 상승 · 젠슨 황 하원 면담·상원 청문 요청 · 고래 12만BTC 순매집 · TG기여: 속보 3건×3
 2026-11-30 15:54 | X 담당 | @perplinetech 추가 글: Scalping math on Bitget's standard 0.02% maker /
