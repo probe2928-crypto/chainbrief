@@ -1,3 +1,9 @@
+## 2026-12-01 새벽 점검
+- 밤새봄: Actions — chainbrief·perpline·luft·qurator·oriel·blockkey 실패 0건 남음(스토어 앱 00:42Z 실패는 01:36Z 재실행 성공으로 해결). 단 '회원 서버 깨우기(Supabase keep-alive)'가 11/30 2회 실패(수동 포함) — 회원 서버 일시정지 의심, 세준이 Supabase 대시보드에서 Restore 필요.
+- 체인브리프 '빌드 및 배포' 마지막 성공 11/30 15:25Z(푸시 기반 빌드는 정상, 스케줄 간격은 GitHub 쪽 지연). 마지막 속보 커밋 13:45Z(22:45 KST, 속보데스크는 23~06시 휴무).
+- 예약 작업 FAILED 1건: AlphaX 무료 홍보(USAGE_LIMIT_REACHED, 11/27). device_absent는 목록에 없음.
+- 라이브 사이트 열람은 프록시 403·WebFetch 권한 시간초과로 미확인. lifejunjun·yeobaek·firstbrick 저장소는 이 작업 권한 밖.
+
 ## 2026-11-30 새벽 점검
 - 밤새봄: Actions 최근 30회 기준 chainbrief·perpline·luft·qurator·oriel·blockkey 실패 0(고침 0). 체인브리프 '빌드 및 배포' 마지막 성공 11/29 16:51Z(약 87분 전), 최근 간격 1~2시간(스케줄 지연 패턴 그대로).
 - 예약 작업 전 페이지 확인: FAILED 5건, 전부 USAGE_LIMIT_REACHED(11/27) — LUFT 인스타 12월 게시·여행 숏츠 수석 PD·AlphaX 무료 홍보·LUFT 업체 답장 분석(포은비)·미팅 비서(미팅정). 이후 재실행 기록 없음. device_absent 개수는 이번 목록에서 0.
