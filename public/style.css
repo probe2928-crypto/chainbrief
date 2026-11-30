@@ -1456,13 +1456,10 @@ a.fp-next:hover .fp-l i{transform:translateX(3px)}
 .tape.tape2{overflow:hidden;padding:0}
 .tape2 .tape-row{overflow:hidden;position:relative;height:38px;display:flex;align-items:center;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
 .tape2 .tape-row+.tape-row{border-top:1px solid var(--line)}
-.tape2 .tape-track{display:flex;width:max-content;animation:tape-run 60s linear infinite}
-.tape2 .tr-stock .tape-track{animation-duration:80s}
+.tape2 .tape-track{display:flex;width:max-content;will-change:transform}
 .tape2 .tape-set{display:flex;gap:34px;padding-right:34px;align-items:center;font-size:13px;white-space:nowrap}
-.tape2 .tape-row:hover .tape-track,.tape2 .tape-row:focus-within .tape-track{animation-play-state:paused}
 .tape2 a{display:flex;align-items:center}
 .tape2 .sym{font-family:var(--f-label);letter-spacing:.14em;color:var(--mute);margin-right:8px;font-size:12px}
 .tape2 .tr-stock .sym{letter-spacing:.06em}
-@keyframes tape-run{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion:reduce){.tape2 .tape-row{overflow-x:auto;scrollbar-width:none}.tape2 .tape-track{animation:none}.tape2 .tape-set[aria-hidden]{display:none}}
-@media (max-width:640px){.tape2 .tape-row{height:34px}.tape2 .tape-set{gap:24px;padding-right:24px;font-size:12px}.tape2 .tape-track{animation-duration:45s}.tape2 .tr-stock .tape-track{animation-duration:60s}}
+@media (max-width:640px){.tape2 .tape-row{height:34px}.tape2 .tape-set{gap:24px;padding-right:24px;font-size:12px}}
+.tape.tape2{-webkit-mask-image:none;mask-image:none}

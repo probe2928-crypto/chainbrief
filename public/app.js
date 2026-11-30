@@ -524,8 +524,32 @@
     const a = document.querySelector(`.fpager a[data-fp="${e.key === "ArrowLeft" ? "prev" : "next"}"]`);
     if (a) { e.preventDefault(); location.href = a.href; }
   });
+  // 상단 시세 띠 두 줄 — JS로 계속 옆으로 흐르게(세준 11/30: "자동으로 옆에 움직이면서").
+  // CSS 애니메이션은 '동작 줄이기' 설정에서 꺼지므로 requestAnimationFrame으로 직접 움직인다(그 설정이면 절반 속도).
+  // 마우스를 올리거나 손가락으로 누르고 있는 동안만 멈춘다.
+  document.querySelectorAll(".tape2 .tape-row").forEach((row, i) => {
+    const track = row.querySelector(".tape-track"); if (!track) return;
+    const slow = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    const speed = (i === 0 ? 38 : 30) * (slow ? 0.5 : 1); // px/초 — 아랫줄은 조금 느리게
+    let x = 0, last = 0, hold = false, resume = 0;
+    row.addEventListener("mouseenter", () => { hold = true; });
+    row.addEventListener("mouseleave", () => { hold = false; });
+    row.addEventListener("touchstart", () => { hold = true; clearTimeout(resume); }, { passive: true });
+    row.addEventListener("touchend", () => { resume = setTimeout(() => { hold = false; }, 1500); }, { passive: true });
+    const step = (t) => {
+      const dt = last ? Math.min(t - last, 100) : 0; last = t;
+      const half = track.scrollWidth / 2;
+      if (!hold && half > row.clientWidth / 2 && !document.hidden) {
+        x -= speed * dt / 1000;
+        if (-x >= half) x += half;
+        track.style.transform = `translate3d(${x}px,0,0)`;
+      }
+      requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  });
   // 가로 스크롤 줄(메뉴·시세 테이프): 양끝 페이드는 스크롤 위치에 맞춰, 현재 메뉴는 화면 안으로
-  document.querySelectorAll("nav.top, .tape").forEach((el) => {
+  document.querySelectorAll("nav.top, .tape:not(.tape2)").forEach((el) => {
     const cur = el.querySelector('[aria-current="page"]');
     if (cur && cur.offsetLeft + cur.offsetWidth > el.clientWidth - 24) el.scrollLeft = cur.offsetLeft - 24;
     const edge = () => {
