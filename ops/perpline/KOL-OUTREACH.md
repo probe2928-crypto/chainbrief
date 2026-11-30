@@ -26,6 +26,8 @@ CIC Alex · Gaurav · Daniel (Crypto Classics) · RAVEN · AltSignals · The CEO
 | 11/29 | @FabiusDefi | 1.43만 | 발송, 답장 대기 |
 | 11/29 | @LeonVoss | 7.4만 | 발송, 답장 대기 |
 | 11/29 | @olivercharts | 7.7천 | 발송, 답장 대기 |
+| 11/30 | @Eliteonchain | 1.75만 | 발송, 답장 대기 |
+| 11/30 | @CRYPTOKRALI3 | 5.14만 | 발송, 답장 대기 |
 
 ## 메모
 - 11/25: 글 게시 직후 X가 'Unlock more on X'(graduated access) 안내 — 새 계정이라 사람 확인 전까지 노출 제한, 팔로우하지 않은 사람에게 보내는 DM은 자동 필터링(요청함으로 감). 규칙대로 이날 새 DM 0건, 세준 확인 대기.
@@ -34,3 +36,4 @@ CIC Alex · Gaurav · Daniel (Crypto Classics) · RAVEN · AltSignals · The CEO
 - 11/27 11:45: 오늘 하루 3명은 00:53 회차에서 이미 발송 → 이번 회차 새 DM 0(규칙 준수). 새 답장 0(기존 대화 6개 모두 마지막이 우리 메시지 또는 Kebbi 'No').
 - 11/29 02:16: 새 답장 0(기존 6개 대화 마지막이 모두 우리 메시지 또는 Kebbi 'No'). @DarkoMatrix(2.46만)는 '인증 계정만 DM 요청 가능', @mdabdurrahim98(1.08만)는 DM 닫힘 → 발송 못 함(상대 설정). X 경고·제한 없음.
 - 11/30 02:50(KST): 새 답장 0(9개 대화 마지막이 모두 우리 메시지 또는 Kebbi 'No'). BTCC 스포트라이트 글 게시 직후 Chrome 확장 연결 끊김(응답 없음 → 'extension disconnected') → 이번 회차 새 DM 0·팔로우 0. X 경고·제한은 없었음.
+- 11/30 10:34(KST): 새 답장 0(9개 대화 마지막이 모두 우리 메시지 또는 Kebbi 'No'). DM 2건. @0xZane_(3.23만)·@buttercupmoney(7.9천)는 '인증 계정만 DM 요청 가능' → 발송 못 함(상대 설정, X 제한 아님). 팔로우 4(@Eliteonchain,@CRYPTOKRALI3,@0xZane_,@buttercupmoney).
