@@ -1,3 +1,4 @@
+2026-11-30 16:47 | 서이오 · Perpline 콘텐츠 | 새 가이드: How to Find Your Gate UID (App & Web) and Claim a 50% Fee Rebate (guides/gate-uid.html, perpline 62c7a33) | 타깃 검색어 'gate uid'/'gate.io uid' · 이번 회차 산출물: 가이드 1편(UID 단계 Gate 도움말·블로그 11/30 재확인, 수수료는 11/26 확인분만)+OG·사이트맵·허브 연결, IndexNow 3URL 제출 · 막힘: OpenSEO 크레딧 28(키워드 도구 생략), Gate 수수료 글은 이번에 재열람 실패(11/26 확인분 사용)
 2026-11-30 16:44 | 속보데스크 | 미 국채 10년물 4.94% 곡선 상승 · 젠슨 황 하원 면담·상원 청문 요청 · 고래 12만BTC 순매집 · TG기여: 속보 3건×3
 2026-11-30 15:54 | X 담당 | @perplinetech 추가 글: Scalping math on Bitget's standard 0.02% maker /
 2026-11-30 15:10 | 텔레오 · 체인브리프 X | 예약 0(Typefully 월 한도 — ORDERS 151행 12/1 전 예약 금지 따름, 오늘 10:13 Perpline L도 한도 실패) · 초안 갱신 1(브리핑+TG 12226458 → 11/30 am 브리핑 3줄) · 초안 유지 2(PCE/FOMC+TG 12226460 · 질문형 훅 도쿄CPI 12226461) · 큐 확인: 12/1~4 10:13 Perpline I·J·K·M 예약 → '하루 1건' 배분이면 체인브리프는 12/5 이후 · 실험: 질문형 훅(게시 1건, 판정 보류) · 지표: 확인 못 함(Typefully 지표 도구 없음) · TG기여: x경로 가입 0(tg-joins 비어 있음), 초안 3중 2건에 en.x 링크
