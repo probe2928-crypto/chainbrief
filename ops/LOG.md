@@ -1,3 +1,4 @@
+2026-12-01 08:45 | 아침 브리핑 | Perpline 방문 64 · 검색 6 · AADS 36 · 가입클릭 어제 1(bitunix)·누적 4 | 누를 것 3 | Savri 7일: 계산기 36·/pl/ 14·start 3·how-fee-rebates·bingx-fees·alphax 각 2·index·maker-vs-taker·bitget-uid·bitget-fees·orangex 각 1(11/30 57→64), /_evt/signup_click/btcc 2·bitunix 1(신규)·venue_click/orangex 1·/_src/aads/signup_click 3, 페이백 신청 0, 유입 aads 36·direct 27·perpline.tech 14·google 6·bitmedia 3·linkedin 2·instagram 2·chainbrief.app 2·aihub 2 · Gmail 24h: BTCC 주간(11/23~29) 가입 0·Bitget 일일 11/29 가입 0 · 누를 것: Hedra 자동갱신(12/2)·듀캇 답장 초안(브리프 12/3)·Supabase members Restore · Savri 체험 종료, 통계 12/30까지
 2026-12-01 08:44 | 속보데스크 | 코스피 6%대 급등 마감 5,221 · 나스닥 1.45%↑ 다우 5연속 상승 · 비트코인 5.9만달러대 버티기 · TG기여: 속보 3건×3
 2026-12-01 07:18 | 글로벌데스크 | am · 미국: 나스닥 반등으로 11월 마감, 엔비디아 수출통제 준수 강화·황 하원 면담 · 아시아: 한국 11월 수출 09시, 중국 신용융자 증거금 하한 인하 시행·OPEC 결정 내년 6월로 연기
 2026-12-01 06:48 | 속보데스크 | 비트코인 11월 23%↓ 2018년 이후 최악 · 연준 블랙아웃·9일 25bp 인상 유력 · 실비아 BTC 375개 매각 자사주 매입 · TG기여: 속보 3건×3
