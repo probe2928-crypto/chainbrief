@@ -39,3 +39,4 @@ CIC Alex · Gaurav · Daniel (Crypto Classics) · RAVEN · AltSignals · The CEO
 - 11/30 02:50(KST): 새 답장 0(9개 대화 마지막이 모두 우리 메시지 또는 Kebbi 'No'). BTCC 스포트라이트 글 게시 직후 Chrome 확장 연결 끊김(응답 없음 → 'extension disconnected') → 이번 회차 새 DM 0·팔로우 0. X 경고·제한은 없었음.
 - 11/30 10:34(KST): 새 답장 0(9개 대화 마지막이 모두 우리 메시지 또는 Kebbi 'No'). DM 2건. @0xZane_(3.23만)·@buttercupmoney(7.9천)는 '인증 계정만 DM 요청 가능' → 발송 못 함(상대 설정, X 제한 아님). 팔로우 4(@Eliteonchain,@CRYPTOKRALI3,@0xZane_,@buttercupmoney).
 - 11/30 10:38(KST) 보충 회차 2차: 새 답장 0. @MstrTranquility 발송 → 오늘 3명 한도 채움. @exitpumpBTC(4.89만)는 '인증 계정만 DM 요청 가능' → 못 보냄. (참고: 보충 회차 지시는 글 건너뛰기였으나 지시 확인 전 10:36에 계산기 글 1개 이미 게시됨.)
+- 11/30 18:54(KST): 새 답장 0(대화 12개 마지막이 모두 우리 메시지 또는 Kebbi 'No'). 오늘 3명 한도는 오전 회차에서 소진 → 이번 회차 새 DM 0(규칙 준수). 팔로우 3(@kafisayz,@Dan_cryypt,@truonggiangle99). X 경고·제한 없음.
