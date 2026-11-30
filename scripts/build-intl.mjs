@@ -8,7 +8,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { stripOutletSource } from "./lib.mjs";
 import { markdown, cjkify, cjkifyBare, writeAppFeed, writeSearch, advertiseBody, SEARCH_SVG, smartQuotes, mergeListings, EX_ALL, isKR, coinsIn, coinChips, alsoIndex, alsoLine, gaSnippet, isChart, chartFigure, webpOf, flashPager } from "./lib.mjs";
-import { loadMacro, macroSection } from "./macro.mjs";
+import { loadMacro, macroSection, stockTape, tapeRows } from "./macro.mjs";
 import { calRail, calSection } from "./calendar.mjs";
 import { tgChan } from "./tgchan.mjs";
 import { writeProjects, projectNav } from "./projects.mjs";
@@ -276,7 +276,7 @@ for (const L of [ED.en, ED.zh]) {
   function layout({ title, description = L.description, active = "", body, canonical = "", type = "website", extraScript = "", float = true, ogImage = "" }) {
     const navA = active === "flash/" ? "" : active; // 속보 아카이브는 Live 메뉴로 표시
     const full = title ? `${title} | ${L.name}` : `${L.name} — ${L.tagline}`;
-    const tape = cfg.coins.slice(0, 6).map((c) => `<a href="${u("market/")}" data-tape="${c.id}"><span class="sym">${c.symbol}</span><span class="num p">—</span>&nbsp;<span class="num c"></span></a>`).join("");
+    const tape = cfg.coins.map((c) => `<a href="${u("market/")}" data-tape="${c.id}"><span class="sym">${c.symbol}</span><span class="num p">—</span>&nbsp;<span class="num c"></span></a>`).join("");
     // hreflang은 세 에디션에 같은 페이지가 있는 섹션 페이지에만 (기사·속보는 에디션마다 다른 글이라 제외) + x-default=KO
     const alt = SHARED_PAGES.includes(active) && canonical === active && SITE_URL ? LANGS.map(([c, , pre]) => `<link rel="alternate" hreflang="${c === "zh" ? "zh-Hans" : c}" href="${SITE_URL}${asset(pre + active)}">`).join("") + `<link rel="alternate" hreflang="x-default" href="${SITE_URL}${asset(active)}">` : "";
     return `<!doctype html>
@@ -305,7 +305,7 @@ ${SITE_URL ? `${canonical !== null ? `<meta property="og:url" content="${abs(can
   <div class="wrap brand">${topAd(ADS[0], "l")}<a class="wm" href="${u()}" aria-label="${esc(L.name)} ${esc(L.homeLabel)}">CHAINBRIEF</a>${topAd(ADS[1], "r")}</div>
   <nav class="top"><a class="nav-wm" href="${u()}" tabindex="-1" aria-hidden="true">CHAINBRIEF</a>${L.nav.map(([p, l]) => `<a href="${u(p)}"${p === "" ? " data-live" : ""}${navA === p ? ' aria-current="page"' : ""}>${l}</a>`).join("")}<a class="nav-search" href="${u("search/")}"${active === "search/" ? ' aria-current="page"' : ""} aria-label="${esc(L.S.title)}" title="${esc(L.S.title)} ( / )">${SEARCH_SVG}</a></nav>
 </header>
-<div class="tape"><div class="wrap">${tape}</div></div>
+${tapeRows(tape, stockTape(MACRO_DATA, L.code, u("market/")), L.code === "zh" ? "实时行情 · 加密与美股" : "Live prices · crypto and US markets")}
 ${ADS.length >= 2 ? `<div class="topads-m">${topAd(ADS[0], "l", true)}${topAd(ADS[1], "r", true)}</div>` : ""}
 ${body}
 ${adBand}

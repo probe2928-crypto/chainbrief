@@ -5,7 +5,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { stripOutletSource } from "./lib.mjs";
 import { markdown, cjkify, cjkifyBare, writeAppFeed, writeSearch, advertiseBody, SEARCH_SVG, smartQuotes, mergeListings, EX_ALL, isKR, coinsIn, coinChips, alsoIndex, alsoLine, gaSnippet, NON_COIN, isChart, chartFigure, flashPager, webpOf } from "./lib.mjs";
-import { loadMacro, macroSection } from "./macro.mjs";
+import { loadMacro, macroSection, stockTape, tapeRows } from "./macro.mjs";
 import { calRail, calSection } from "./calendar.mjs";
 import { tgChan } from "./tgchan.mjs";
 import { writeProjects, projectNav } from "./projects.mjs";
@@ -13,6 +13,7 @@ import { issueGroups, issueBand, issueIndex, issueLink, eventTimeline } from "./
 import { eventPage } from "./event.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const TAPE_MACRO = loadMacro(ROOT); // 상단 시세 띠 2번째 줄
 const OUT = path.join(ROOT, "dist");
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, "site.config.json"), "utf8"));
 const GA_HOSTS = ["probe2928-crypto.github.io", ...(cfg.domain ? [cfg.domain, "www." + cfg.domain] : [])];
@@ -117,7 +118,7 @@ const TG_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 3.6 2
 function layout({ title, description = cfg.description, active = "", body, canonical = "", type = "website", jsonld = "", float = true, extraScript = "", ogImage = "" }) {
   const navA = active === "flash/" ? "" : active; // 속보 아카이브는 '속보' 메뉴로 표시
   const full = title ? `${title} | ${cfg.name}` : `${cfg.nameEn} ${cfg.name} — ${cfg.tagline}`;
-  const tape = cfg.coins.slice(0, 6).map((c) => `<a href="${u("market/")}" data-tape="${c.id}"><span class="sym">${c.symbol}</span><span class="num p">—</span>&nbsp;<span class="num c"></span></a>`).join("");
+  const tape = cfg.coins.map((c) => `<a href="${u("market/")}" data-tape="${c.id}"><span class="sym">${c.symbol}</span><span class="num p">—</span>&nbsp;<span class="num c"></span></a>`).join("");
   return `<!doctype html>
 <html lang="ko">
 <head>
@@ -151,7 +152,7 @@ ${jsonld ? `<script type="application/ld+json">${jsonld}</script>` : ""}
   <div class="wrap brand">${topAd(ADS[0], "l")}<a class="wm" href="${u()}" aria-label="${esc(cfg.name)} 홈">${esc(cfg.nameEn)}</a>${topAd(ADS[1], "r")}</div>
   <nav class="top" aria-label="주 메뉴"><a class="nav-wm" href="${u()}" tabindex="-1" aria-hidden="true">${esc(cfg.nameEn)}</a>${NAV.map(([p, l]) => `<a href="${u(p)}"${p === "" ? " data-live" : ""}${navA === p ? ' aria-current="page"' : ""}>${l}</a>`).join("")}<a class="nav-search" href="${u("search/")}"${active === "search/" ? ' aria-current="page"' : ""} aria-label="검색" title="검색 ( / )">${SEARCH_SVG}</a></nav>
 </header>
-<div class="tape" aria-label="실시간 시세"><div class="wrap">${tape}</div></div>
+${tapeRows(tape, stockTape(TAPE_MACRO, "ko", u("market/")), "실시간 시세 · 코인과 미국 증시")}
 ${ADS.length >= 2 ? `<div class="topads-m">${topAd(ADS[0], "l", true)}${topAd(ADS[1], "r", true)}</div>` : ""}
 ${body}
 ${adBand}

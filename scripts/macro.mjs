@@ -85,3 +85,33 @@ export function macroSection(lang, data, { esc, secHead }) {
   }).join("");
   return `<section id="global">${secHead(L.label, esc(L.title), stamp ? `${esc(L.upd)} ${esc(stamp)}` : "", "h2")}${has ? groups : `<div class="empty">${esc(L.empty)}</div>`}<p class="note">${esc(L.note)}</p></section>`;
 }
+
+// 상단 시세 띠 2번째 줄: 미국 증시·주요 종목 (2026-11-30 세준: "윗줄 코인, 아랫줄 나스닥·미국 증시, 옆으로 흐르게")
+// data/macro.json(15분마다 갱신, 배포 때 같이 빌드) 값을 그대로 쓴다. 숫자를 지어내지 않고, 없는 종목은 뺀다.
+const STOCK_TAPE = [
+  ["^IXIC", { ko: "나스닥", en: "NASDAQ", zh: "纳指" }],
+  ["^GSPC", { ko: "S&P500", en: "S&P 500", zh: "标普500" }],
+  ["^DJI", { ko: "다우", en: "DOW", zh: "道指" }],
+  ["NQ=F", { ko: "나스닥100 선물", en: "NQ FUT", zh: "纳指期货" }],
+  ["NVDA"], ["TSLA"], ["COIN"], ["MSTR"], ["HOOD"], ["CRCL"], ["IBIT"],
+  ["^TNX", { ko: "美 10년물", en: "US 10Y", zh: "美债10年" }],
+  ["DX-Y.NYB", { ko: "달러인덱스", en: "DXY", zh: "美元指数" }],
+  ["GC=F", { ko: "금", en: "GOLD", zh: "黄金" }],
+  ["CL=F", { ko: "WTI", en: "WTI", zh: "WTI" }],
+];
+export function stockTape(data, lang, href) {
+  const q = data?.quotes || {};
+  const esc = (s = "") => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
+  return STOCK_TAPE.map(([sym, names]) => {
+    const x = q[sym]; if (!x || x.price == null) return "";
+    const label = names ? (names[lang] || names.en) : sym;
+    const price = sym === "^TNX" ? `${x.price.toFixed(2)}%` : x.price.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    const pc = x.pct == null || !isFinite(x.pct) ? "" : `<span class="num c ${x.pct >= 0 ? "up" : "down"}">${x.pct >= 0 ? "+" : ""}${x.pct.toFixed(2)}%</span>`;
+    return `<a href="${href}"><span class="sym">${esc(label)}</span><span class="num p">${price}</span>&nbsp;${pc}</a>`;
+  }).join("");
+}
+// 두 줄 흐르는 띠: 같은 내용을 두 번 이어 붙여 끊김 없이 왼쪽으로 흐른다(마우스 올리면 멈춤, 움직임 줄이기 설정이면 멈춘 채 가로 스크롤)
+export function tapeRows(coinItems, stockItems, aria) {
+  const row = (cls, items) => items ? `<div class="tape-row ${cls}"><div class="tape-track"><div class="tape-set">${items}</div><div class="tape-set" aria-hidden="true">${items}</div></div></div>` : "";
+  return `<div class="tape tape2" aria-label="${aria}">${row("tr-coin", coinItems)}${row("tr-stock", stockItems)}</div>`;
+}
