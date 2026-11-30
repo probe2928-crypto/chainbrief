@@ -1,3 +1,4 @@
+2026-11-30 10:48 | 속보데스크 | 중국 11월 제조업 PMI 49.4(두 달째 50 하회) · 새 소식 부족(검색 결과 본문 열람 제한, MSCI 등은 이미 게재)으로 1건만 · TG기여: 속보 1건×3
 2026-11-30 10:45 | 실무이사 · Perpline | 텔레그램 공개 채널 개설 t.me/perpline(Perpline · Futures Fee Rebates, 로고·소개 설정) · 첫 글 3개(소개[고정]·OKX 수수료 계산·BTCC VIP0) · 사이트 커뮤니티 링크를 이 채널로 교체(perpline 11ffd27, 예전 비공개 그룹 1명은 그대로 둠) · X 글 예약 작업 2개에 TG 채널 미러 단계 추가(utm_source=telegram)
 2026-11-30 10:43 | 서이오 · Perpline 콘텐츠 | 새 가이드: Bitunix vs BingX: cheaper on paper isn't cheaper after rebates (guides/bitunix-vs-bingx-futures-fees.html, perpline b300476, IndexNow 제출) | 타깃 검색어 'bitunix vs bingx' · 막힘: BloFin 공식 수수료 페이지 4쪽 열람 실패·BTCC UID 공식 안내 미발견 → 둘 다 보류(브라우저로 공식 페이지 확인해 줄 도움 필요)
 2026-11-30 10:39 | X 담당 | @perplinetech 글 0 (보충 회차) · DM 1건(@MstrTranquility, 오늘 누적 3: @Eliteonchain,@CRYPTOKRALI3,@MstrTranquility) · 새 답장 0 · 팔로워 1 (10:36 계산기 글은 보충 지시 확인 전 게시됨 · @exitpumpBTC 인증계정만 DM)
