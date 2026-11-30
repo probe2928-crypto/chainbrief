@@ -5,6 +5,9 @@ category: 交易所
 author: Scott Park
 region: 香港
 summary: 币安12月1日起让用户用USDC买卖1000多只港股和ETF，其中部分以代币化的bStocks形式全天候交易。这项服务唯独不对香港公众开放，币安至今不在证监会的持牌平台名单上。
+image: media/articles/2026-11-30-binance-hong-kong-stocks-usdc-hk-residents-excluded.png
+image_alt: 币安港股交易图卡：港交所工作日交易时段9:30–12:00、13:00–16:00（共5.5小时），bStocks一周7天0:00–24:00交易；币安自报挂钩传统资产的永续合约月交易额由2026年1月约300亿美元增至7月约4450亿美元，约15倍。逾1000只港股和ETF，最低5美元，不向香港公众提供
+image_note: AI 制作图卡（整理本文内容）
 ---
 
 12月1日上午9时30分港交所开市时，全球有一批人可以第一次在币安的App里，用稳定币USDC买港股和ETF。住在香港的人不在其中。

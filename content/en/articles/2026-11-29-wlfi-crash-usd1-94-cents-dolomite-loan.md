@@ -5,6 +5,9 @@ category: Industry
 author: Scott Park
 region: US
 summary: The Trump-linked World Liberty Financial token hit a record low near 1.6 cents after a burst of selling late Friday, and its USD1 stablecoin briefly slipped to about 94 cents on Binance. The company is paying down a loan backed by its own token, while Binance reviews how it closed traders' WLFI futures positions.
+image: media/articles/2026-11-29-wlfi-crash-usd1-94-cents-dolomite-loan.png
+image_alt: WLFI crash graphic — WLFI fell from about 3.5 cents to 2.1 cents in roughly 15 minutes on Binance and hit a record low near 1.6 cents, versus a peak near 33 cents; USD1 briefly traded near 94 cents. World Liberty's Dolomite loan fell from $42.2 million against about 3 billion WLFI to $21.5 million against about 5 billion, and the liquidation price moved from about 2.1 cents to $0.00631
+image_note: AI-made graphic (summary of article)
 ---
 
 It took about 15 minutes. Shortly before midnight in New York on Friday, the WLFI token fell from roughly 3.5 cents to about 2.1 cents on a wave of selling on Binance, a drop of nearly 40%. By Saturday it had lost more than half its value in 24 hours and touched a record low near 1.6 cents, according to CoinGlass data.
