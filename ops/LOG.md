@@ -1,3 +1,4 @@
+2026-11-30 10:45 | 실무이사 · Perpline | 텔레그램 공개 채널 개설 t.me/perpline(Perpline · Futures Fee Rebates, 로고·소개 설정) · 첫 글 3개(소개[고정]·OKX 수수료 계산·BTCC VIP0) · 사이트 커뮤니티 링크를 이 채널로 교체(perpline 11ffd27, 예전 비공개 그룹 1명은 그대로 둠) · X 글 예약 작업 2개에 TG 채널 미러 단계 추가(utm_source=telegram)
 2026-11-30 10:43 | 서이오 · Perpline 콘텐츠 | 새 가이드: Bitunix vs BingX: cheaper on paper isn't cheaper after rebates (guides/bitunix-vs-bingx-futures-fees.html, perpline b300476, IndexNow 제출) | 타깃 검색어 'bitunix vs bingx' · 막힘: BloFin 공식 수수료 페이지 4쪽 열람 실패·BTCC UID 공식 안내 미발견 → 둘 다 보류(브라우저로 공식 페이지 확인해 줄 도움 필요)
 2026-11-30 10:39 | X 담당 | @perplinetech 글 0 (보충 회차) · DM 1건(@MstrTranquility, 오늘 누적 3: @Eliteonchain,@CRYPTOKRALI3,@MstrTranquility) · 새 답장 0 · 팔로워 1 (10:36 계산기 글은 보충 지시 확인 전 게시됨 · @exitpumpBTC 인증계정만 DM)
 2026-11-30 10:37 | 실무이사 | 체인브리프 사이트 텔레그램 안내(상단·사이드·기사 끝·홈 띠·슬라이드) 문구를 '미국주식·경제·코인·하루 2번 브리핑'으로 교체, EN·ZH 링크는 site 초대 링크(가입 집계) · 콘텐츠 정상화 확인(11/29 속보 KO24·EN23·ZH23, 브리핑·칼럼 재개) · TG기여: 사이트 유입 측정
