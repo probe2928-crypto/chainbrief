@@ -1,5 +1,8 @@
 // 텔레그램 채널 3곳(KO·EN·中文) — 사이트 곳곳에 붙는 구독 안내 (build.mjs·build-intl.mjs 공용)
 // 채널 주소는 site.config.json "tgChannels". 게시는 scripts/post-telegram.mjs가 맡는다.
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 const ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 3.6 2.9 10.8c-1.3.5-1.3 1.2-.2 1.6l4.8 1.5 1.8 5.6c.2.6.1.9.8.9.5 0 .7-.2 1-.5l2.4-2.3 4.9 3.6c.9.5 1.6.2 1.8-.8l3.2-15.2c.3-1.3-.5-1.9-1.4-1.6zM8.6 13.6l9.6-6c.5-.3.9-.1.5.2l-8.2 7.4-.3 3.4z"/></svg>';
 
 const SOC_IC = {
@@ -13,31 +16,31 @@ const FOLLOW = { ko: "체인브리프 팔로우", en: "Follow CHAINBRIEF", zh: "
 const C = {
   ko: {
     eye: "Telegram Channel", short: "텔레그램 채널",
-    title: "속보를 텔레그램으로 받아보세요",
-    text: "속보와 스캇 박의 해설을 채널로 바로 보내드려요. 무료, 가입 없이 구독만 하면 돼요.",
+    title: "미국주식·경제·코인 속보, 텔레그램으로",
+    text: "하루 두 번 글로벌 브리핑(아침 7시·밤 9시), 엔비디아·연준·관세·비트코인 속보와 칼럼을 채널로 바로 보내드려요. 무료.",
     cta: "채널 구독하기", other: "Other editions",
-    inline: "속보를 텔레그램 채널로 받아보세요",
-    slideT: "속보는 텔레그램에서 먼저", slideD: "새 속보와 해설이 올라오면 채널로 바로 보내드려요. 무료, 가입 없이.",
+    inline: "미국주식·경제·코인 속보, 하루 2번 글로벌 브리핑 — 텔레그램 무료 구독",
+    slideT: "미국주식·경제·코인, 텔레그램에서 먼저", slideD: "하루 두 번 글로벌 브리핑과 연준·관세·엔비디아·비트코인 속보를 채널로 바로 보내드려요. 무료, 가입 없이.",
     contactT: "뉴스 채널", contactX: "제보·문의가 아니라 뉴스만 받아보고 싶다면 언어별 채널을 구독하세요.",
     names: { ko: "한국어", en: "English", zh: "中文" },
   },
   en: {
     eye: "Telegram Channel", short: "Telegram",
-    title: "New listings and breaking news on Telegram",
-    text: "New listings on Binance, OKX, Bybit and Coinbase, breaking news and a daily 5-story brief. Free, no sign-up.",
+    title: "Stocks, macro and crypto news on Telegram",
+    text: "A global briefing twice a day, plus breaking news on the Fed, tariffs, Nvidia, bitcoin and new exchange listings. Free, no sign-up.",
     cta: "Join the channel", other: "Other editions",
-    inline: "Get new exchange listing alerts on Telegram, free",
-    slideT: "New listings, first on Telegram", slideD: "Binance, OKX, Bybit and Coinbase listings, breaking news and a daily brief go to the channel as they publish. Free, no sign-up.",
+    inline: "Stocks, macro and crypto news, with a global briefing twice a day — free on Telegram",
+    slideT: "Markets news, first on Telegram", slideD: "A twice-daily global briefing and breaking news on the Fed, tariffs, Nvidia and bitcoin, sent to the channel as it publishes. Free, no sign-up.",
     contactT: "News channels", contactX: "Just want the news? Join the channel for your language.",
     names: { ko: "한국어", en: "English", zh: "中文" },
   },
   zh: {
     eye: "Telegram 频道", short: "Telegram 频道",
-    title: "Telegram 上币提醒与快讯",
-    text: "币安、OKX、Bybit、Coinbase 新币上线提醒、突发快讯与每日五条简报，第一时间推送。免费，无需注册。",
+    title: "美股·经济·加密快讯，Telegram 先到",
+    text: "每日两次全球简报，美联储、关税、英伟达、比特币快讯与交易所上币提醒，第一时间推送。免费，无需注册。",
     cta: "加入频道", other: "其他版本",
-    inline: "在 Telegram 免费接收交易所上币提醒",
-    slideT: "上币提醒，Telegram 先到", slideD: "币安、OKX、Bybit、Coinbase 上币提醒、快讯与每日简报即刻推送到频道。免费，无需注册。",
+    inline: "美股·经济·加密快讯，每日两次全球简报 — Telegram 免费订阅",
+    slideT: "美股与加密快讯，Telegram 先到", slideD: "每日两次全球简报，美联储、关税、英伟达与比特币快讯即刻推送到频道。免费，无需注册。",
     contactT: "新闻频道", contactX: "只想看新闻？加入对应语言的频道即可。",
     names: { ko: "한국어", en: "English", zh: "中文" },
   },
@@ -50,7 +53,9 @@ export function tgChan(cfg, lang) {
   if (!handle) return null;
   const L = C[lang] || C.en;
   const esc = (s = "") => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-  const href = url(handle);
+  // 사이트에서 들어온 가입을 따로 세려고 경로별 초대 링크(site)가 있으면 그걸 쓴다 (data/tg-invites.json, tg-admin invites)
+  let inv = {}; try { inv = JSON.parse(fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "data/tg-invites.json"), "utf8")); } catch {}
+  const href = inv?.[lang]?.site || url(handle);
   const ext = 'target="_blank" rel="noopener"';
   const soc = cfg.social || {};
   const socLinks = ["x", "linkedin", "facebook"].filter((k) => soc[k]).map((k) => `<a class="soc-a" href="${soc[k]}" ${ext} aria-label="${SOC_N[k]}">${SOC_IC[k]}<span>${SOC_N[k]}</span></a>`).join("");
