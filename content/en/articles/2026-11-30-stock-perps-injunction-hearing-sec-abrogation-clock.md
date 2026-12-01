@@ -5,6 +5,9 @@ category: Policy
 author: Scott Park
 region: US
 summary: A Cboe- and Citadel Securities-backed group asks a federal judge on Dec. 1 to halt perpetual futures on single U.S. stocks, which Kalshi says have already traded more than $5 billion. Separately, the SEC has until about the end of December to decide whether to strike the exchange rules that let them list.
+image: media/articles/2026-11-30-stock-perps-injunction-hearing-sec-abrogation-clock.png
+image_alt: Stock perps timeline graphic — Oct. 14 Cboe asks the SEC to strike the filings; Nov. 3 Judge Caproni denies a restraining order; Nov. 4 Kalshi lists four stock perps, about $23 million on day one; Nov. 15 Kalshi says more than $5 billion notional since launch; Dec. 1, 2 p.m. New York, injunction hearing before Judge Schofield; around Dec. 31 the SEC's 60-day abrogation window closes. For scale, US spot bitcoin ETF outflows in November were $5.78 billion (Farside)
+image_note: AI-made graphic (summary of article)
 ---
 
 Four weeks ago, a federal judge in Manhattan looked at a new kind of contract tied to shares of Costco, McDonald's and Nvidia and said it probably should not exist in its current form. Then she let it keep trading. On Tuesday, Dec. 1, at 2 p.m. New York time, a different judge in the same courthouse hears the request to switch it off.
