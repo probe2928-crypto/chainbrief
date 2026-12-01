@@ -4,6 +4,7 @@
 
 ## 규칙
 - 계정: X @perplinetech 에서만. 하루 최대 3명(새 계정 스팸 제한 방지), 같은 사람 재발송 금지, 후속은 1회·7일 뒤.
+- 유료 게시(12/2 세준 결정, AADS 종료 후 광고 예산을 KOL로): KOL이 답장에서 유료 게시·단가를 말하면 거절하지 말고 단가·형식(글/스레드/영상)·팔로워 국가를 한국어로 정리해 세준에게 보고. 우리가 먼저 금액 제시·확정 금지(세준 승인 후).
 - 대상: 크립토 트레이딩/선물/디파이 콘텐츠, 팔로워 5천~20만, 프로필에 DM 버튼 있음, 미국·한국 기반 아님, 아래 '제외'에 없음, 사기·시그널 판매 위주 계정 제외.
 - 문구(이름·한 줄 맞춤만 바꿈):
   Hi {name}, Sejun from Perpline (perpline.tech). We pay futures traders back 40–60% of their trading fees on OKX, Bitget, BingX, BloFin and a few others, paid weekly in USDT.
