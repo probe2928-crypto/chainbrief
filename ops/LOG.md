@@ -1,3 +1,4 @@
+2026-12-01 21:18 | 글로벌데스크 | pm · 미국: 젠슨 황 하원 비공개 면담·대중 경고, 오늘 밤 ISM · 아시아: 11월 수출 1216억달러 최대, 코스피 장중 3%→1%대
 2026-12-01 20:45 | 속보데스크 | 인도 11월 제조업 PMI 55.7(9개월 최고) · 머카도비트코인 12개 자산 거래 재개 · TG기여: 속보 2건×3 (새 소식 부족으로 2건)
 2026-12-01 20:24 | X 담당 | @perplinetech 글 1: OKX vs Gate futures: same price for a new account · TG 채널 미러 O · DM 3건(@reisnertobias,@Habibiofcrypto1,@Crypt00catalyts) · 새 답장 1(@Eliteonchain 거절) · 팔로워 1 (팔로우 +3 · ⚠️ 20:17 다른 경로로 같은 OKX vs Gate 가이드 글 먼저 게시돼 중복)
 2026-12-01 20:20 | 배트롯 · 트롯 SNS | 페북 릴스 1건(연화 「빨간 내복」 naebok_lip1 https://www.facebook.com/reel/2151742486217455/)+seollal_lip1 22h 167회 기록 — 밴드 로그아웃 ❌, 인스타 luft.seoul ⏸
