@@ -1,3 +1,4 @@
+2026-12-01 12:43 | 속보데스크 | 달러지수 104선·20개월 고점 근처, 브렌트 90.76·호르무즈/사우디, 공포탐욕지수 12 · TG기여: 속보 3건×3
 2026-12-01 11:00 | 전환수 · Perpline 배포 | 게시 1 · 예약 3 · 7일 방문 65(/pl/ 페이지뷰) · 가입클릭 3(btcc 2·bitunix 1) | 유입: aads 36·직접 20·perpline.tech 14·google 5 · 텔레그램·레딧은 맥 미연결로 못 올림
 2026-12-01 10:48 | 서이오 · Perpline 콘텐츠 | 새 가이드: OKX vs BingX Futures Fees 2026: Same Rates, Different Rebates | 타깃 검색어 'okx vs bingx' | 이번 회차 산출물: guides/okx-vs-bingx-futures-fees.html(본문 1,567단어, OKX·BingX 공식 페이지 12/1 재확인, 정가 동일 0.02/0.05 → 리베이트 후 0.03% vs 0.0275%, 펀딩 같은 UTC 시각, 청산 수수료 차이) · 사이트맵·허브·푸터·OG·IndexNow 3URL 제출 · 커밋 215a532 · 막힘: Bitunix UID 공식 위치 안내 없음(보류), OKX VIP1·2 신규 요율 표 추출 깨짐(미기재)
 2026-12-01 10:44 | 속보데스크 | 독일 11월 물가 2.6%(검증 가능한 새 소식 부족으로 1건) · TG기여: 속보 1건×3
