@@ -5,6 +5,9 @@ category: Policy
 author: Scott Park
 region: US
 summary: The Senate Agriculture Committee voted 23-0 on Nov. 30 to send Republican Nathan Anonick and Democrat Matthew Rowland to the full Senate. If confirmed before Congress turns over in January, they would end Chairman Michael Selig's run as the CFTC's only voting member, just as prediction markets and stock perps test the agency in court.
+image: media/articles/2026-12-01-cftc-nominees-anonick-rowland-senate-floor-clock.png
+image_alt: CFTC seats graphic — today one of five seats filled (Chairman Selig, Republican); if Anonick (R) and Rowland (D) are confirmed, three filled (two Republicans, one Democrat) and two empty. Timeline: Nov. 17 Senate Agriculture hearing; Nov. 30 committee vote 23-0 for each; Dec. 1 Senate Banking vote on SEC nominees; Jan. 3, 2027 the 119th Congress ends and unconfirmed nominations go back
+image_note: AI-made graphic (summary of article)
 ---
 
 For about a year, every decision at the Commodity Futures Trading Commission has come down to one vote. Chairman Michael Selig has been the only sitting commissioner on a body built for five, which means there has been no dissent, no split decision and no one across the table when the agency took on 12 states over prediction markets or let perpetual futures on U.S. stocks start trading.
