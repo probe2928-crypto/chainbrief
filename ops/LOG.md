@@ -1,3 +1,4 @@
+2026-12-03 08:45 | 아침 브리핑 | Perpline 방문 79 · 검색 4 · AADS 38 · 가입클릭 어제 1(orangex)·누적 5 | 누를 것 3 | Savri 7일: 계산기 38·/pl/ 15·alphax 3·maker-vs-taker·how-fee-rebates·bingx-fees 각 2·나머지 /pl/ 19쪽 각 1(12/2 72→79), /_evt/signup_click/orangex 1(신규)·btcc 1(창 밖으로 1 빠짐)·bitunix 1·/_src/aads/signup_click 3, 페이백 신청 0, 유입 aads 38·direct 31·perpline.tech 16·google 4·chainbrief.app 4·instagram 3·aihub 2·linkedin 1·facebook 1·bitmedia 1 · Gmail 24h: Bitget 일일 12/1 가입 0·WEEX 월간(11월) 거래 0 · 누를 것: LUFT 단상자 업체 결정·한국NSK 견적 단가/방문일·Supabase members Restore (C&T 12/10은 내일로)
 2026-12-03 07:19 | 글로벌데스크 | am · 미국: 엔비디아 中 유출 의혹에 나스닥↓·다우↑, ADP 7.6만, 세일즈포스 시간외 급락·스노플레이크 급등 · 아시아: 반도체 약세 코스피 시험대, 엔 160엔 근처·BOJ 17~18일
 2026-12-03 08:45 | 속보데스크 | 0건 발행 — 최근 1~3시간 신규 소식의 세부 숫자를 1차 자료·복수 출처로 확인하지 못함(검색 결과가 제목 위주이고 기사 본문 열람 불가, 지어내지 않음) · TG기여: 속보 0건×3
 2026-12-03 15:57 | 속보데스크 | 美 증시 다우↑·나스닥↓ 10년물 5.07% · 엔비디아 황 상원 은행위 출석 · 美 BTC ETF 10거래일 연속 순유출(누적 42억달러) · TG기여: 속보 3건×3
