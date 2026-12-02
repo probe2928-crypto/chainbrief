@@ -33,7 +33,10 @@ CIC Alex · Gaurav · Daniel (Crypto Classics) · RAVEN · AltSignals · The CEO
 | 11/30 | @MstrTranquility | 1.65만 | 발송, 답장 대기 |
 | 12/1 | @reisnertobias | 1.95만 | 발송, 답장 대기 |
 | 12/1 | @Habibiofcrypto1 | 1.43만 | 발송, 답장 대기 |
-| 12/1 | @Crypt00catalyts | 1.53만 | 발송, 답장 대기 |
+| 12/1 | @Crypt00catalyts | 1.53만 | 12/1 20:55(KST) 답장: '협업 시작 조건: 스테이블코인 500달러 + 레퍼럴 커미션 60%' → 유료 게시 요청, 세준 결정 대기(우리 답장 안 함) |
+| 12/2 | @0xc06 (Onur) | 10.5만 | 발송, 답장 대기 |
+| 12/2 | @Diamondweb_3 | 6.56만 | 발송, 답장 대기 |
+| 12/2 | @ChuzzyTech (Cleopatra) | 7.4천 | 발송, 답장 대기 |
 
 ## 메모
 - 11/25: 글 게시 직후 X가 'Unlock more on X'(graduated access) 안내 — 새 계정이라 사람 확인 전까지 노출 제한, 팔로우하지 않은 사람에게 보내는 DM은 자동 필터링(요청함으로 감). 규칙대로 이날 새 DM 0건, 세준 확인 대기.
@@ -46,3 +49,4 @@ CIC Alex · Gaurav · Daniel (Crypto Classics) · RAVEN · AltSignals · The CEO
 - 11/30 10:38(KST) 보충 회차 2차: 새 답장 0. @MstrTranquility 발송 → 오늘 3명 한도 채움. @exitpumpBTC(4.89만)는 '인증 계정만 DM 요청 가능' → 못 보냄. (참고: 보충 회차 지시는 글 건너뛰기였으나 지시 확인 전 10:36에 계산기 글 1개 이미 게시됨.)
 - 11/30 18:54(KST): 새 답장 0(대화 12개 마지막이 모두 우리 메시지 또는 Kebbi 'No'). 오늘 3명 한도는 오전 회차에서 소진 → 이번 회차 새 DM 0(규칙 준수). 팔로우 3(@kafisayz,@Dan_cryypt,@truonggiangle99). X 경고·제한 없음.
 - 12/1 20:23(KST): 새 답장 1(@Eliteonchain 거절). DM 3건(@reisnertobias,@Habibiofcrypto1,@Crypt00catalyts) → 오늘 3명 한도 채움. 팔로우 3(DM 3명). X 경고·제한 없음. ⚠️ 20:17에 다른 경로(예약 추정)로 같은 OKX vs Gate 가이드 글이 이미 올라가 있었는데, 확인 전 20:18 X담당 글도 게시됨 → 같은 주제 2개.
+- 12/2 21:08(KST): 새 답장 1(@Crypt00catalyts 유료 조건: 500달러 스테이블 + 커미션 60%). DM 3건(@0xc06,@Diamondweb_3,@ChuzzyTech). @_ZaricX(1.99만)·@tiur_eth(8.2천)는 '인증 계정만 DM 요청 가능', @moricrypto1(5.7천)은 DM 닫힘 → 못 보냄(상대 설정). 팔로우 4(@_ZaricX,@0xc06,@Diamondweb_3,@ChuzzyTech). X 경고·제한 없음.
