@@ -38,6 +38,7 @@
 출처: 채널 목록 https://fnnewsdigest.blogspot.com/2025/10/blog-post.html, TGStat 검색 결과, 구독자 수는 2026-12-02 봇 조회(main data/tg-swap.json).
 
 ## 발송 기록
-- 2026-12-02 00:10~00:12 KST, 세준 계정 텔레그램 웹에서 협업 제안 DM 3건 발송: @Minbujang_04(민부장 771) · @inouekiki(매크로/전략 키키 4,492) · @crypdu(크립토파즈 9,168). 답장 오면 세준에게 보고.
+- 2026-12-02 21:10~21:12 KST, 세준 계정 텔레그램 웹에서 협업 제안 DM 3건 발송: @Minbujang_04(민부장 771) · @inouekiki(매크로/전략 키키 4,492) · @crypdu(크립토파즈 9,168). 답장 오면 세준에게 보고.
 - @dividend9393(배당소년 927)은 아이디가 검색되지 않아 미발송(메일 qqw2005@naver.com만 남음).
 - 2차 조사(44개 추가) 중 연락처 있는 중간 채널(유료 소개 후보, 세준 결정): @kkeongsmemo 10,383(프로모션 문의 @cryptocin) · @cryptopandann 15,920(@icoblog) · @kookookoob 16,363(@Koowoowoong) · @Economicrypto 6,487(메일 alalal5411@gmail.com)
+- 2026-12-02 22:25 KST 세준 지시로 3건 모두(전부 안 읽음 상태) 문구 수정(편집): 3개 언어 미디어 · 지난달 사이트 방문자 약 1,200명(GA4 11/2~12/1 활성 사용자, 싱가포르 569명은 참여율 2%라 실사용자 아닐 가능성) · iOS 앱 'CHAINBRIEF: Crypto News' 앱스토어 출시 · 매일 브리핑 2회·속보 30건+·칼럼 2회 · 브리핑·칼럼 출처 표기 자유 사용 + 채널 상호 소개. 앞으로 협업 DM은 이 문구를 기본으로.
