@@ -9,7 +9,8 @@
 - 문구(이름·한 줄 맞춤만 바꿈):
   Hi {name}, Sejun from Perpline (perpline.tech). We pay futures traders back 40–60% of their trading fees on OKX, Bitget, BingX, BloFin and a few others, paid weekly in USDT.
   {one line why they fit}. We just opened a partner program: your own link, and 50% of what we earn from every trader you send, paid monthly in USDT for as long as they trade. No fee, no posting schedule.
-  Details: perpline.tech/partners.html — happy to set up your link if it sounds interesting.
+  Details: perpline.tech/partners.html — happy to set up your link if it sounds interesting. If you'd rather do a paid post, send me your rate.
+- (12/2 실무이사 추가) 커미션만으로는 안 한다고 거절한 KOL에게는 그 답장에 한 번만 이렇게 답한다: "Understood, thanks for the reply. Do you take paid posts? If so, what's your rate for one post or thread, and where is most of your audience?" — 금액 제시·확정 금지, 받은 단가는 위 '유료 게시' 규칙대로 세준에게 보고. 답이 없으면 끝(후속 없음).
 - 답장 오면 한국어 번역해 세준에게 보고하고, 파트너 링크는 perpline.tech/?ref=<이름> 으로 안내(세준 OK 후).
 
 ## 제외(불빗 연락 대상)
