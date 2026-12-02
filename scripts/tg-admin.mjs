@@ -289,3 +289,18 @@ if (cmd === "briefing") {
   state.briefingAt = Object.fromEntries(keep.filter((k) => state.briefingAt[k]).map((k) => [k, state.briefingAt[k]]));
   fs.writeFileSync(STATE, JSON.stringify(state, null, 1));
 }
+
+// 교차 홍보 후보 채널 구독자 수 조사 (공개 채널은 봇이 getChatMemberCount로 읽을 수 있음) — data/tg-swap.json
+if (cmd === "probe") {
+  const f = path.join(ROOT, "data/tg-swap.json"); const j = readJ(f, { candidates: [], results: {} });
+  for (const h of j.candidates) {
+    try {
+      const c = await tg("getChat", { chat_id: "@" + h });
+      const n = await tg("getChatMemberCount", { chat_id: "@" + h });
+      j.results[h] = { title: c.title, type: c.type, members: n, desc: (c.description || "").slice(0, 160), linked: c.linked_chat_id ? true : false, at: new Date().toISOString() };
+      console.log(h, n, c.title);
+    } catch (e) { j.results[h] = { error: e.message, at: new Date().toISOString() }; console.log(h, "ERR", e.message); }
+    await new Promise((r) => setTimeout(r, 400));
+  }
+  fs.writeFileSync(f, JSON.stringify(j, null, 1));
+}
