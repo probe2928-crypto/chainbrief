@@ -1,68 +1,58 @@
 {
- "at": "2026-12-01T18:30:00Z",
+ "at": "2026-12-03T03:25+09:00",
  "repos": [
   {
    "repo": "chainbrief",
-   "lastRun": "2026-12-01T16:05:56Z",
+   "lastRun": "2026-12-02T13:44:57Z 빌드 및 배포 success",
    "failures": [
-    "회원 서버 깨우기(Supabase keep-alive) 11/30 2회 실패 — 이후 실행 없음"
+    "15분 스케줄 미발동: 24h 내 schedule 실행 1회, 마지막 성공 4.6h 전"
    ],
    "fixed": []
   },
   {
    "repo": "perpline",
-   "lastRun": "2026-12-01T07:46:51Z",
+   "lastRun": "2026-12-02T07:47:27Z success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "luft",
-   "lastRun": "2026-12-01T05:22:16Z",
+   "lastRun": "2026-12-01T23:28:35Z success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "qurator",
-   "lastRun": "2026-12-01T14:24:28Z",
+   "lastRun": "2026-12-02T14:20:16Z success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "oriel",
-   "lastRun": "2026-12-01T11:19:07Z",
+   "lastRun": "2026-12-02T12:00:34Z success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "blockkey",
-   "lastRun": "24시간 내 실행 없음",
+   "lastRun": "24h 내 실행 없음",
    "failures": [],
    "fixed": []
   },
   {
-   "repo": "firstbrick",
-   "lastRun": "확인 불가(프록시가 ID 경로로 리다이렉트 거부)",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "lifejunjun",
-   "lastRun": "권한 없음",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "yeobaek",
-   "lastRun": "권한 없음",
-   "failures": [],
+   "repo": "lifejunjun/yeobaek",
+   "lastRun": "확인 불가(세션에 저장소 권한 없음)",
+   "failures": [
+    "점검 불가"
+   ],
    "fixed": []
   }
  ],
  "sites": [
   {
-   "url": "전 사이트",
+   "url": "github.io 전체/lifejunjun.com",
    "ok": null,
-   "note": "프록시 403 + WebFetch 권한 시간초과로 라이브 점검 불가(미확인)"
+   "note": "프록시 403·WebFetch 권한 거부로 라이브 확인 불가. 저장소 원본 perpline venues.json 3.7KB·luft catalog.js 24KB·qurator works.json 1MB 존재 확인"
   }
  ],
  "failedTasks": []
