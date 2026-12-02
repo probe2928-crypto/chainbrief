@@ -36,3 +36,8 @@
 부담 없이 편하실 때 답 주세요. 감사합니다.
 
 출처: 채널 목록 https://fnnewsdigest.blogspot.com/2025/10/blog-post.html, TGStat 검색 결과, 구독자 수는 2026-12-02 봇 조회(main data/tg-swap.json).
+
+## 발송 기록
+- 2026-12-02 00:10~00:12 KST, 세준 계정 텔레그램 웹에서 협업 제안 DM 3건 발송: @Minbujang_04(민부장 771) · @inouekiki(매크로/전략 키키 4,492) · @crypdu(크립토파즈 9,168). 답장 오면 세준에게 보고.
+- @dividend9393(배당소년 927)은 아이디가 검색되지 않아 미발송(메일 qqw2005@naver.com만 남음).
+- 2차 조사(44개 추가) 중 연락처 있는 중간 채널(유료 소개 후보, 세준 결정): @kkeongsmemo 10,383(프로모션 문의 @cryptocin) · @cryptopandann 15,920(@icoblog) · @kookookoob 16,363(@Koowoowoong) · @Economicrypto 6,487(메일 alalal5411@gmail.com)

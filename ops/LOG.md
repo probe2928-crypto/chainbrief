@@ -1,4 +1,5 @@
 2026-12-02 21:08 | X 담당 | @perplinetech 글 1: Exchange spotlight: BloFin  Taker fee: 0.06% Our · TG 채널 미러 O · DM 3건(@0xc06,@Diamondweb_3,@ChuzzyTech) · 새 답장 1(@Crypt00catalyts 유료 조건 500달러+커미션 60%, 세준 결정 대기) · 팔로워 1 (팔로우 +4 · @_ZaricX·@tiur_eth 인증계정만 DM, @moricrypto1 DM 닫힘)
+2026-12-02 00:13 | 텔레오 | 한국 채널 협업 DM 3건 발송(민부장·키키·크립토파즈), 2차 후보 44개 조사
 2026-12-02 21:03 | 실무이사 | 한국 텔레그램 교차 홍보 후보 31곳 구독자 수 조사(봇 조회) → ops/chainbrief/swap-targets.md(A 소형 10·B 중형 7·C 대형 10) + 협업 DM 초안 — 발송은 세준 승인 대기 · TG기여: 한국 유입 경로 준비
 2026-12-02 21:10 | 실무이사 · 광고 | KOL DM 문구 보강(세준 12/2 결정 '광고 예산 KOL로' 반영): 첫 DM 끝에 '유료 게시면 단가 보내달라' 한 줄, 커미션만으론 안 한다는 KOL에겐 단가 1회 질문 → 단가는 세준 보고(금액 제시 금지). 현재 DM 14명 중 답장 2(자금 지원 요청 1·커미션 거절 1)
 2026-12-02 21:00 | 배트롯 · 트롯 SNS | 페북 페이지 릴스 1건(한결 「당신의 흰머리」 립싱크 heenmeori_lip1, AI 레이블) https://www.facebook.com/reel/1133367899473793/ · 성과 naebok_lip1 약 24.5h 223회 기록 · 밴드 로그아웃 ❌·인스타 luft.seoul 로그인 ⏸(세준 로그인 필요)
