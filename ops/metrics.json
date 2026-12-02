@@ -5273,6 +5273,172 @@
     "users": 15,
     "note": "11/29(사용자11·세션12·조회14) 대비 세션 +15·조회 +37. 한국 직접유입 8세션이 조회 30(페이지/세션 3.8) — 내부 확인·점검 가능성, 외부 성장으로 단정 불가. 매출 3개 사업: LUFT 조회1(전일2)·Perpline 조회7(4)·QURATOR 조회3(0) — 절대치 작아 판단 변동 아님. aads 2세션(전일 3)."
    }
+  },
+  {
+   "date": "2026-12-01",
+   "tz_note": "GA4 KST 어제(12/01), 수집 2026-12-02 수요일 아침. 사이트별 사용자는 페이지 행 단위 합(상한).",
+   "total": {
+    "users_all_property": 12,
+    "sessions": 12,
+    "views": 13,
+    "gsc_clicks": 0,
+    "gsc_impr": 3,
+    "note": "GA4 속성 전체 국가×소스 쿼리 합(사용자는 행 합 상한). GSC는 Supermetrics 무료 일일 한도로 8개 사이트 조회 성공."
+   },
+   "sites": {
+    "chainbrief": {
+     "users": 5,
+     "sessions": 5,
+     "views": 5,
+     "gsc_clicks": 0,
+     "gsc_impr": 3,
+     "note": "chainbrief.app 호스트 행 합(상한)",
+     "split": {
+      "en": {
+       "views": 2
+      },
+      "zh": {
+       "views": 0
+      }
+     },
+     "gsc_position": 5
+    },
+    "perpline": {
+     "users": 6,
+     "sessions": 6,
+     "views": 6,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "note": "perpline.tech 호스트 행 합(상한)"
+    },
+    "luft": {
+     "users": 1,
+     "sessions": 1,
+     "views": 2,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "qurator": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "lifejunjun": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "yeobaek": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "blockkey": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "oriel": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    }
+   },
+   "social": {
+    "fb": {
+     "status": "미확인",
+     "note": "무료 일일 한도 소진 + 체험 만료(11/14). 페이지 3개 연결은 정상"
+    },
+    "ig": {
+     "status": "미확인",
+     "note": "Instagram Insights 로그인 풀림(NOT_AUTHENTICATED) — 세준이 재연결 필요 + 체험 만료"
+    },
+    "li": {
+     "status": "미확인",
+     "note": "TRIAL_EXPIRED(체험 만료 11/14)"
+    },
+    "x": {
+     "status": "미확인",
+     "note": "보드 social에 metrics_<날짜> 문서 없음(최신 posts_20261110)"
+    }
+   },
+   "top": {
+    "pages": [
+     {
+      "path": "perpline.tech/",
+      "views": 5
+     },
+     {
+      "path": "chainbrief.app/",
+      "views": 3
+     },
+     {
+      "path": "probe2928-crypto.github.io/luft/",
+      "views": 2
+     }
+    ],
+    "countries_by_sessions": [
+     {
+      "country": "United States",
+      "sessions": 4
+     },
+     {
+      "country": "South Korea",
+      "sessions": 3
+     },
+     {
+      "country": "India",
+      "sessions": 1
+     },
+     {
+      "country": "Nigeria",
+      "sessions": 1
+     },
+     {
+      "country": "Singapore",
+      "sessions": 1
+     }
+    ],
+    "sources": [
+     {
+      "source_medium": "(direct) / (none)",
+      "sessions": 6
+     },
+     {
+      "source_medium": "aads / display",
+      "sessions": 1
+     },
+     {
+      "source_medium": "chainbrief.app / referral",
+      "sessions": 1
+     },
+     {
+      "source_medium": "l.instagram.com / referral",
+      "sessions": 1
+     },
+     {
+      "source_medium": "facebook.com / referral",
+      "sessions": 1
+     }
+    ],
+    "gsc": "chainbrief.app 클릭0·노출3·평균순위5, perpline.tech 클릭0·노출0, 나머지 6개 0/0. 검색어는 조회 안 함"
+   },
+   "delta_vs_prev": {
+    "sessions": -15,
+    "views": -38,
+    "users": -14,
+    "note": "11/30(세션27·조회51·사용자26) 대비 세션 -15·조회 -38. 한국 직접유입 점검성 트래픽이 빠진 것으로 보임(확정 아님). 매출 3개 사업: LUFT 조회2(전일1)·Perpline 세션6(7)·QURATOR 0(3) — 절대치 작아 판단 변동 아님. aads 1세션(전일 2, 12/1부터 예산 상한 도달). 검색 클릭 0(전일 0), 노출 3(전일 4)."
+   }
   }
  ]
 }
