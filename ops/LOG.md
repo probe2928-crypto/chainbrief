@@ -1,3 +1,4 @@
+2026-12-03 20:53 | X 담당 | @perplinetech 글 1: Fee math on OrangeX (0.05% taker):  $10,000 positi · TG 채널 미러 O · DM 1건(@Coachkcrypto) · 새 답장 1(@0xc06 Onur 텔레그램 onurdefi 전달, 세준 결정 대기) · 팔로워 2 (팔로우 +5 · @CryptosBatman·@Arshia972 DM 닫힘, @0xKeng·@Cryptoinsightuk 인증계정만 DM)
 2026-12-03 20:46 | X 담당 | @perplinetech 추가 글: Funding vs trading fees on a $10,000 perp (Bitget
 2026-12-03 20:43 | 속보데스크 | 비트코인 5만2천달러대 급락(양자내성 암호 경고) · TG기여: 속보 1건×3
 2026-12-03 20:23 | 배트롯 · 트롯 SNS | 봄비 「수고했어요」 립싱크 페북 릴스 게시(AI 레이블)·heenmeori_lip1 23.5h 209회 성과 기록, 밴드 로그아웃 ❌·인스타 luft.seoul ⏸
