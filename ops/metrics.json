@@ -5439,6 +5439,170 @@
     "users": -14,
     "note": "11/30(세션27·조회51·사용자26) 대비 세션 -15·조회 -38. 한국 직접유입 점검성 트래픽이 빠진 것으로 보임(확정 아님). 매출 3개 사업: LUFT 조회2(전일1)·Perpline 세션6(7)·QURATOR 0(3) — 절대치 작아 판단 변동 아님. aads 1세션(전일 2, 12/1부터 예산 상한 도달). 검색 클릭 0(전일 0), 노출 3(전일 4)."
    }
+  },
+  {
+   "date": "2026-12-02",
+   "tz_note": "GA4 KST 어제(12/02), 수집 2026-12-03 목요일 아침. 사이트별 사용자는 페이지 행 단위 합(상한).",
+   "total": {
+    "users_all_property": 8,
+    "sessions": 10,
+    "views": 13,
+    "gsc_clicks": 0,
+    "gsc_impr": 3,
+    "note": "GA4 국가 합 기준 사용자 8. GSC는 chainbrief.app만 확인(나머지 미확인)"
+   },
+   "sites": {
+    "chainbrief": {
+     "users": 6,
+     "sessions": 7,
+     "views": 9,
+     "gsc_clicks": 0,
+     "gsc_impr": 3,
+     "gsc_position": 5.67,
+     "note": "chainbrief.app 호스트 행 합(사용자는 상한)",
+     "split": {
+      "en": {
+       "views": 1
+      },
+      "zh": {
+       "views": 0
+      },
+      "ko": {
+       "views": 8
+      }
+     }
+    },
+    "perpline": {
+     "users": 1,
+     "sessions": 2,
+     "views": 3,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "perpline.tech GA4. 검색은 미확인(한도)",
+     "gsc_note": "미확인(Supermetrics 한도·체험만료)"
+    },
+    "luft": {
+     "users": 1,
+     "sessions": 1,
+     "views": 1,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "gsc_note": "미확인(Supermetrics 한도·체험만료)"
+    },
+    "qurator": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "gsc_note": "미확인(Supermetrics 한도·체험만료)"
+    },
+    "lifejunjun": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "gsc_note": "미확인(Supermetrics 한도·체험만료)"
+    },
+    "yeobaek": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "gsc_note": "미확인(Supermetrics 한도·체험만료)"
+    },
+    "blockkey": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "gsc_note": "미확인(Supermetrics 한도·체험만료)"
+    },
+    "oriel": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "gsc_note": "미확인(Supermetrics 한도·체험만료)"
+    }
+   },
+   "social": {
+    "fb": {
+     "status": "미확인",
+     "note": "체험 만료(11/14)+일일 한도 소진"
+    },
+    "ig": {
+     "status": "미확인",
+     "note": "Instagram 로그인 풀림(NOT_AUTHENTICATED) — 세준 재연결 필요"
+    },
+    "li": {
+     "status": "미확인",
+     "note": "TRIAL_EXPIRED"
+    },
+    "x": {
+     "status": "미확인",
+     "note": "보드 social에 metrics_<날짜> 없음(최신 posts_20261110)"
+    }
+   },
+   "top": {
+    "pages": [
+     {
+      "path": "chainbrief.app/articles/2026-12-02-pm-fiu-referral-messenger-unreported-vasp/",
+      "views": 5
+     },
+     {
+      "path": "chainbrief.app/",
+      "views": 3
+     },
+     {
+      "path": "perpline.tech/tools/futures-fee-calculator.html",
+      "views": 3
+     }
+    ],
+    "countries_by_sessions": [
+     {
+      "country": "United States",
+      "sessions": 4
+     },
+     {
+      "country": "Taiwan",
+      "sessions": 2
+     },
+     {
+      "country": "India",
+      "sessions": 2
+     },
+     {
+      "country": "South Korea",
+      "sessions": 2
+     }
+    ],
+    "sources": [
+     {
+      "source_medium": "(direct) / (none)",
+      "sessions": 7
+     },
+     {
+      "source_medium": "aads / display",
+      "sessions": 2
+     },
+     {
+      "source_medium": "chatgpt.com / ai-assistant",
+      "sessions": 1
+     }
+    ],
+    "gsc": "chainbrief.app 클릭0·노출3·순위5.7, 나머지 미확인"
+   },
+   "delta_vs_prev": {
+    "sessions": -2,
+    "views": 0,
+    "users": -4,
+    "note": "12/01(세션12·조회13·사용자12 상한) 대비. 매출 3개: LUFT 조회1(전일2)·Perpline 세션2(6)·QURATOR 0(0) — 절대치 작아 판단 변동 아님. 월요일 아니라 OpenSEO 점검 생략."
+   }
   }
  ]
 }
