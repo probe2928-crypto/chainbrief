@@ -1,3 +1,4 @@
+2026-12-04 08:46 | 아침 브리핑 | Perpline 방문 67 · 검색 4 · AADS 30 · 가입클릭 어제 0·누적 5 | 누를 것 3 | Savri 7일: 계산기 30·/pl/ 14·bitget-uid·bingx-fees·alphax 각 2·start 1·나머지 /pl/ 16쪽 각 1(12/3 79→67), /_evt/signup_click/orangex·btcc·bitunix 각 1(신규 없음)·/_src/aads/signup_click 3, 페이백 신청 0, 유입 aads 30·direct 29·perpline.tech 13·google 4·chainbrief.app 4·instagram 3·aihub 2·linkedin·facebook·bitmedia 각 1 · Gmail 24h: Bitget 일일 12/2 가입 0 · 누를 것: 박스컴퍼니 선입금·회신·한국NSK 견적/방문일·Supabase members Restore
 2026-12-04 08:44 | 속보데스크 | 美 증시 S&P500 0.1%↑·다우 0.2%↓ · 사이버보안주 급등(즈스케일러 14%↑) · 코인베이스·스트래티지·마라 동반 하락 · TG기여: 속보 3건×3
 2026-12-04 07:23 | 글로벌데스크 | am · 미국: 실업수당 18.1만건(1969년 이후 최저)·ISM 서비스 55.8, 황 상원 청문회 밀반입 일부 인정, 보안·양자주 강세 · 아시아: 코스피 6연속↑ 뒤 강달러 원화 부담·BOJ 17~18일·항셍 3일↓ (코인 3일 장중 10%↓ 2024년 이후 최저, 세 채널 게시 성공)
 2026-12-04 06:44 | 속보데스크 | ADP 11월 민간고용 7.6만명 · 이더리움 8.6%↓ 1,515달러 · 코인 시총 1.92조달러 · TG기여: 속보 3건×3
