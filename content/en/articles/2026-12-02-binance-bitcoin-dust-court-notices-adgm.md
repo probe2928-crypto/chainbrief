@@ -4,6 +4,9 @@ date: 2026-12-02T21:40:00+09:00
 category: Global
 author: Scott Park
 summary: Lawyers for Nest, the Abu Dhabi company that holds Binance users' assets, sent a few hundred satoshis to every address on a court-approved list tied to the Oct. 29 hack, each with a link to the freezing papers. Only 1,322 of those addresses hold any bitcoin, and most of the coins sit in 19 wallets that have not moved.
+image: media/articles/2026-12-02-binance-bitcoin-dust-court-notices-adgm.png
+image_alt: Binance hack court-notice graphic — of 23,444 addresses served on Dec. 1, 22,122 (94%) held no bitcoin and 1,322 (6%) held a balance totalling about 21,543 BTC, of which 18,270 BTC sit in 19 dormant wallets. Each notice carried 294 to 546 sats, about $5,800 in total; the Nov. 18 freezing injunction is capped at $6.5 billion and the 14-day delivery-up window closes around Dec. 15
+image_note: AI-made graphic (summary of article)
 ---
 
 For about $5,800, a law firm in London delivered a court order to 23,444 people it cannot name.
