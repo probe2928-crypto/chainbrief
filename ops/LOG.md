@@ -1,3 +1,4 @@
+2026-12-03 21:24 | 글로벌데스크 | pm · 미국: NSA·CISA 양자내성암호 전환 촉구, 빅테크 8곳 지지·황 상원 청문회 자정 · 아시아: 코스피 3%대↑ 6연속·닛케이 6연속↑·항셍 3일↓ (코인 2년여 최저, ETF 2일 1.9억달러 순유입)
 2026-12-03 20:53 | X 담당 | @perplinetech 글 1: Fee math on OrangeX (0.05% taker):  $10,000 positi · TG 채널 미러 O · DM 1건(@Coachkcrypto) · 새 답장 1(@0xc06 Onur 텔레그램 onurdefi 전달, 세준 결정 대기) · 팔로워 2 (팔로우 +5 · @CryptosBatman·@Arshia972 DM 닫힘, @0xKeng·@Cryptoinsightuk 인증계정만 DM)
 2026-12-03 20:46 | X 담당 | @perplinetech 추가 글: Funding vs trading fees on a $10,000 perp (Bitget
 2026-12-03 20:43 | 속보데스크 | 비트코인 5만2천달러대 급락(양자내성 암호 경고) · TG기여: 속보 1건×3
