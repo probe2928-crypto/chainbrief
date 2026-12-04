@@ -1,3 +1,4 @@
+2026-12-05 08:46 | 아침 브리핑 | Perpline 방문 68 · 검색 4 · AADS 31 · 가입클릭 어제 0·누적 5 | 누를 것 3 | Savri 7일: 계산기 31·/pl/ 11·partners·maker-vs-taker·bitget-uid·alphax 각 2·start 1·나머지 /pl/ 17쪽 각 1(12/4 67→68), /_evt/signup_click/orangex·btcc·bitunix 각 1(신규 없음)·/_src/aads/signup_click 3, 페이백 신청 0, 유입 aads 31·direct 28·perpline.tech 15·google 4·instagram 3·chainbrief.app 3·aihub 2·facebook·bitmedia 각 1 · Gmail 24h: Bitget 일일 12/3 가입 0 · 누를 것: 박스컴퍼니 선입금·회신·한국NSK 견적/방문일·LUFT C&T 견적(12/10 만료) · Supabase members Restore는 계속 대기
 2026-12-05 08:43 | 속보데스크 | 0건 발행(토요일 휴장·새 소식 확인 불가: BTC 4.5만달러 하회는 단일 출처·수치 불일치라 보류, 청산·5만 붕괴는 06:44분과 중복) · TG기여: 속보 0건×3
 2026-12-05 07:21 | 글로벌데스크 | am · 미국 11월 고용 -6천 개 쇼크에도 9일 연준 인상 전망 유지, 엔비디아 10-Q 지연 보도로 7%↓ · 아시아 코스피 5% 급락 뒤 월요일 반도체 확인, 중국 다음 주 무역·물가
 2026-12-05 06:44 | 속보데스크 | 나스닥 2.4%↓·엔비디아 8%↓ AI주 투매 / 비트코인 5만 달러 붕괴(2024년 8월 이후 처음) · TG기여: 속보 2건×3 (주말 새벽이라 새 소식 적어 2건, 마감 수치·청산 규모는 복수 매체 교차확인)
