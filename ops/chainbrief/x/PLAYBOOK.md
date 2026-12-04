@@ -34,6 +34,7 @@
 - 2026-12-01: 확인 못 함 — Typefully MCP 지표 도구 없음. 게시 상태: 12/1 10:13 Perpline I published(x.com/chainbrief_hq/status/2127571633510756578) → 12월 한도 리셋 확인. TG via=x 가입 0(data/tg-joins.json joins 비어 있음).
 - 2026-12-02: 확인 못 함 — Typefully MCP 지표 도구 없음. 게시 상태: 12/1 19:30 브리핑+TG(12226458) published(x.com/chainbrief_hq/status/2127711826226069818). 12/2 10:13 Perpline J error(x URL은 찍혀 있음, 한도 카운트엔 안 잡힘). TG via=x 가입 0(data/tg-joins.json joins 비어 있음).
 - 2026-12-03: 확인 못 함 — Typefully MCP 지표 도구 없음. 게시 상태: 12/2 19:30 브리핑+TG(12346665) published(x.com/chainbrief_hq/status/2128074220941004993), 12/3 10:13 Perpline K published. TG via=x 가입 0(data/tg-joins.json joins 비어 있음).
+- 2026-12-04: 확인 못 함 — Typefully MCP 지표 도구 없음. 게시 상태: 12/3 이후 체인브리프 published 새로 0(예약 0이었음). publishing_quota used 4·remaining 6(12/4 10:13 Perpline M 부분 게시는 카운트 변화 없음). TG via=x 가입 0(data/tg-joins.json joins 비어 있음).
 
 ## 한도 대기 (11/26~)
 - ORDERS 12행(밤이사→세준): Typefully 월 한도 풀릴 때까지 X 예약을 더 쌓지 않는다. 11/26 회차 예약 0. 한도 초기화일·업그레이드 결정은 세준 대기.
@@ -42,6 +43,7 @@
 - **12/1 확인: Typefully publishing_quota 월 10건(used 1·remaining 9, 리셋 2027-01-01 00:00 KST).** Perpline J·K·M(12/2~4) 3건 예약 → 남은 6건. 12/1 회차는 1순위(브리핑+TG) 1건만 19:30 예약 → 남는 5건으로 12/5~31 운영. 하루 3글은 한도상 불가(세준 업그레이드 결정, ORDERS 13행).
 - **12/2 확인: publishing_quota used 2·remaining 8.** 예약 중 Perpline K·M·N·O(12/3~6) 4 + 오늘 체인브리프 브리핑+TG 1 → 12/7~31에 쓸 수 있는 건 3건. 제안 배분: 12/9 FOMC 당일 브리핑+TG · 12/18 BOJ 전후 질문형 훅(초안 12226461 갱신) · 1건 예비(Perpline 몫 포함, 실무이사 판단). 하루 3글은 업그레이드 전까지 불가(ORDERS 13행 세준 대기 그대로).
 - **12/3 확인: publishing_quota used 4·remaining 6, 예약 Perpline M·N·O·P(12/4~7) 4건 → 12/8~31 남은 자리 2건.** 오늘 예약 0(FOMC·BOJ 몫 보존), 초안 3. 제안 배분 수정: ① 12/8(월) 19:30 '세 중앙은행 열흘'(이번 주 경제 일정 실험+TG, 12373616) ② 12/10 13:30 FOMC 결과 브리핑+TG. BOJ 12/18은 한도 밖 — 업그레이드 시에만(ORDERS 13행). 배분 확정은 실무이사 판단.
+- **12/4 확인: used 4·remaining 6, 예약 Perpline N·O·P·Q(12/5~8) 4건 → 남은 자리 2건 그대로.** 오늘도 예약 0(12/8 경제 일정·12/10 FOMC 몫 보존), 초안 2 갱신·신규. 참고: 12/4 am 브리핑의 실업수당 18.1만·ISM 55.8은 속보데스크가 2차 확인 실패로 뺀 수치라 X 초안에선 제외.
 - 실험 '질문형 훅'은 게시 1건(11/25 13:30)뿐이라 판정 보류 — 한도 풀리면 다시 이어감.
 
 ## 예약 기록
@@ -63,3 +65,5 @@
 | 12/3 | 초안 | 실험·이번 주 경제 일정+TG(2트윗) — 세 중앙은행 열흘(12/8 전 수치 갱신 후 예약) | briefing en 2026-12-03-am · flash en 2026-12-03-1555 wall-street | 12373616 |
 | 12/3 | 초안 | 뉴스 — 현물 BTC ETF 10거래일 연속 유출 약 42억달러(단일) | flash en 2026-12-03-1555-bitcoin-etf | 12373617 |
 | 12/3 | 초안 | 브리핑+TG(2트윗) — 12/3 am 브리핑 3줄(나스닥↓·엔비디아·ADP 7.6만 / BOJ ~75% / ETF 10일 유출), 한도로 미예약 | briefing en 2026-12-03-am | 12373618 |
+| 12/4 | 초안 | 브리핑+TG(2트윗) 12373618 갱신 — 12/4 am 브리핑 3줄(12/9 인상 거의 반영·고용지표 / 코스피 6연속·BOJ 12/17-18 / BTC 장중 10%+↓ 2024년 이후 최저·NSA 양자 지침) + en.x 링크, 한도로 미예약 | briefing en 2026-12-04-am | 12373618 |
+| 12/4 | 초안 | 뉴스 — BTC 실현가격(약 5.28~5.29만달러) 2023년 3월 이후 첫 터치·한 달 약 22%↓(단일) | flash en 2026-12-04-1244 | 12400882 |
