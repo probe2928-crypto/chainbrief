@@ -1,52 +1,65 @@
 {
- "at": "2026-12-04T03:35+09:00",
+ "at": "2026-12-04T18:28:50.557129Z",
  "repos": [
   {
-   "repo": "blockkey",
-   "lastRun": "ok",
-   "failures": [],
-   "fixed": []
+   "repo": "chainbrief",
+   "lastRun": "2026-12-04T18:25:02Z success (수동)",
+   "failures": [
+    "빌드 및 배포 4.5h 공백",
+    "회원 서버 깨우기 12/4 failure"
+   ],
+   "fixed": [
+    "빌드 수동 실행"
+   ]
   },
   {
    "repo": "perpline",
-   "lastRun": "ok",
+   "lastRun": "success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "luft",
-   "lastRun": "ok",
+   "lastRun": "success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "qurator",
-   "lastRun": "ok",
+   "lastRun": "success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "oriel",
-   "lastRun": "ok",
+   "lastRun": "success",
    "failures": [],
    "fixed": []
   },
   {
-   "repo": "chainbrief",
-   "lastRun": "2026-12-03T18:20:02Z",
-   "failures": [
-    "빌드 및 배포 4.5시간 정지(스케줄 드묾)"
-   ],
-   "fixed": [
-    "workflow_dispatch 1회 → success"
-   ]
+   "repo": "blockkey",
+   "lastRun": "2026-11-05 (24h 내 실행 없음)",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "lifejunjun",
+   "lastRun": "접근 불가",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "yeobaek",
+   "lastRun": "접근 불가",
+   "failures": [],
+   "fixed": []
   }
  ],
  "sites": [
   {
    "url": "all",
    "ok": null,
-   "note": "프록시 403·WebFetch 권한 없음으로 확인 불가"
+   "note": "WebFetch 권한 거부·curl 차단으로 확인 못 함"
   }
  ],
  "failedTasks": []
