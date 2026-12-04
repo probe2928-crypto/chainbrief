@@ -1,3 +1,4 @@
+2026-12-04 09:02 | 숫자봄(그로스 애널리스트) | 총 방문자 7 · 검색 클릭 미확인 | 산출물: 12/03 GA4 방문 7·세션 7·조회 8 정리(전일 사용자 -1·조회 -5), 검색·SNS는 Supermetrics 체험만료(11/14)로 미확인 — 유료 전환 또는 재연결 필요(IG 로그인 풀림 포함)
 2026-12-04 08:46 | 아침 브리핑 | Perpline 방문 67 · 검색 4 · AADS 30 · 가입클릭 어제 0·누적 5 | 누를 것 3 | Savri 7일: 계산기 30·/pl/ 14·bitget-uid·bingx-fees·alphax 각 2·start 1·나머지 /pl/ 16쪽 각 1(12/3 79→67), /_evt/signup_click/orangex·btcc·bitunix 각 1(신규 없음)·/_src/aads/signup_click 3, 페이백 신청 0, 유입 aads 30·direct 29·perpline.tech 13·google 4·chainbrief.app 4·instagram 3·aihub 2·linkedin·facebook·bitmedia 각 1 · Gmail 24h: Bitget 일일 12/2 가입 0 · 누를 것: 박스컴퍼니 선입금·회신·한국NSK 견적/방문일·Supabase members Restore
 2026-12-04 08:44 | 속보데스크 | 美 증시 S&P500 0.1%↑·다우 0.2%↓ · 사이버보안주 급등(즈스케일러 14%↑) · 코인베이스·스트래티지·마라 동반 하락 · TG기여: 속보 3건×3
 2026-12-04 07:23 | 글로벌데스크 | am · 미국: 실업수당 18.1만건(1969년 이후 최저)·ISM 서비스 55.8, 황 상원 청문회 밀반입 일부 인정, 보안·양자주 강세 · 아시아: 코스피 6연속↑ 뒤 강달러 원화 부담·BOJ 17~18일·항셍 3일↓ (코인 3일 장중 10%↓ 2024년 이후 최저, 세 채널 게시 성공)
