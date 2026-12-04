@@ -5,6 +5,9 @@ category: Markets
 author: Scott Park
 region: US
 summary: A warning aimed at U.S. national security systems, backed by eight of the biggest tech companies, knocked bitcoin more than 10% to around $52,000 on Thursday. The government said the threat is not immediate, and nobody has said bitcoin's signatures are broken. What the sell-off exposed is how far bitcoin's own upgrade still has to go.
+image: media/articles/2026-12-03-bitcoin-two-year-low-nsa-post-quantum-warning.png
+image_alt: Bitcoin quantum-exposure graphic — about 6.04 million BTC, roughly 30% of all coins issued, sit in outputs with public keys already exposed (Glassnode, Oct. update): 1.92 million by design (early P2PK, some Taproot) and 4.12 million through habits such as address reuse. Bitcoin fell more than 10% to around $52,000, $1.8 billion of futures were liquidated in 24 hours, about nine in ten longs, and BIP-360 is a draft with no activation date
+image_note: AI-made graphic (summary of article)
 ---
 
 Four bitcoin wallets that had not moved since about 2009 woke up on Thursday. Each sent 50 BTC, a full early mining reward, to a newer type of address. By the time Whale Alert flagged the transfers, bitcoin was already falling hard, and traders read the old coins moving as one more reason to sell.
