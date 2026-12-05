@@ -5,6 +5,9 @@ category: Policy
 author: Scott Park
 region: US
 summary: SEC Chair Paul Atkins told his investor advisory committee that staff should move toward notice-and-comment rules for onchain trading of US shares within months. The five-year sandbox he would build on has so far drawn more refusals from listed companies than takers.
+image: media/articles/2026-12-04-sec-atkins-tokenized-stock-rulemaking-issuers-opt-out.png
+image_alt: Tokenized-stock exemption graphic — OKXICE set out to tokenize 63 US-listed stocks; 9 issuers had objected by the Oct. 15 notice and 59 by the Nov. 3 notice (Cryptopolitan tally). Volume cap 0.25% of daily volume for S&P 500 and Russell 1000 names, 2.5% for smaller ones; issuers get 30 days to object. Timeline: Sept. 17 exemption by order, Dec. 3 Atkins seeks full rulemaking, Dec. 15 CFTC 24/7 roundtable, order expires Sept. 2031
+image_note: AI-made graphic (summary of article)
 ---
 
 Eleven weeks after the Securities and Exchange Commission let crypto-style venues trade tokenized versions of US stocks without registering as exchanges, its chairman says the sandbox is not enough. Paul Atkins opened the SEC Investor Advisory Committee's meeting on Thursday by calling the rules for onchain finance one of his top priorities, and said he expects agency staff to move quickly toward a formal, notice-and-comment rulemaking within months.
