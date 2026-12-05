@@ -5776,6 +5776,187 @@
     "users": -1,
     "note": "12/02(세션10·조회13·사용자8) 대비. 매출 3개: LUFT 조회 0(전일1)·Perpline 세션 1(전일2)·QURATOR 0(0) — 절대치 작아 판단 변동 아님. 금요일이라 OpenSEO 점검 생략."
    }
+  },
+  {
+   "date": "2026-12-04",
+   "tz_note": "GA4 KST 어제(12/04), 수집 2026-12-05 토요일 아침. 사이트별 값은 페이지 경로 기준 배정, 사용자는 행 합(상한), 세션은 소스·국가 쿼리 합(26)이라 사이트별 세션은 페이지 행 기준(참고용).",
+   "total": {
+    "users_all_property": 27,
+    "sessions": 26,
+    "views": 27,
+    "gsc_clicks": null,
+    "gsc_impr": null,
+    "note": "사용자는 페이지 행 합(상한). GSC 일별·사이트별은 미확인 — Supermetrics 체험만료(11/14)·일일 무료 한도로 4개 사이트(chainbrief.app·perpline.tech·luft·qurator) 12/02~12/04 합산만 읽힘(클릭 0·노출 13·평균순위 10.9), OpenSEO 서치콘솔은 11/28~12/04 0행."
+   },
+   "sites": {
+    "chainbrief": {
+     "users": 23,
+     "sessions": 23,
+     "views": 23,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "gsc_note": "미확인",
+     "split": {
+      "en": {
+       "views": 7
+      },
+      "zh": {
+       "views": 12
+      },
+      "ko": {
+       "views": 0
+      }
+     },
+     "note": "경로 기준(/en/·/zh/ 12)+루트 '/' 3행(unassigned_root 별도)"
+    },
+    "perpline": {
+     "users": 3,
+     "sessions": 3,
+     "views": 3,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "/tools/futures-fee-calculator.html 2, /partners.html 1",
+     "gsc_note": "미확인"
+    },
+    "luft": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "gsc_note": "미확인"
+    },
+    "qurator": {
+     "users": 1,
+     "sessions": 1,
+     "views": 1,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "/qurator/ 1",
+     "gsc_note": "미확인"
+    },
+    "lifejunjun": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "gsc_note": "미확인"
+    },
+    "yeobaek": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "gsc_note": "미확인"
+    },
+    "blockkey": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "gsc_note": "미확인"
+    },
+    "oriel": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "gsc_note": "미확인"
+    },
+    "unassigned_root": {
+     "users": 3,
+     "sessions": 3,
+     "views": 4,
+     "note": "경로 '/' — 호스트 구분 불가"
+    }
+   },
+   "social": {
+    "fb": {
+     "status": "미확인",
+     "note": "체험 만료(11/14)+일일 한도 소진"
+    },
+    "ig": {
+     "status": "미확인",
+     "note": "Instagram 로그인 풀림(NOT_AUTHENTICATED) — 세준 재연결 필요"
+    },
+    "li": {
+     "status": "미확인",
+     "note": "TRIAL_EXPIRED"
+    },
+    "x": {
+     "status": "미확인",
+     "note": "보드 social에 metrics_<날짜> 없음(최신 posts_20261110)"
+    }
+   },
+   "top": {
+    "pages": [
+     {
+      "path": "/ (호스트 미확인)",
+      "views": 4
+     },
+     {
+      "path": "/tools/futures-fee-calculator.html (Perpline)",
+      "views": 2
+     },
+     {
+      "path": "/en/flash/2026-12-03-1444-fireblocks-quantum-safe-btc-claim/",
+      "views": 1
+     }
+    ],
+    "countries_by_sessions": [
+     {
+      "country": "China",
+      "sessions": 16
+     },
+     {
+      "country": "United States",
+      "sessions": 5
+     },
+     {
+      "country": "Australia",
+      "sessions": 1
+     },
+     {
+      "country": "Iran",
+      "sessions": 1
+     },
+     {
+      "country": "Russia",
+      "sessions": 1
+     }
+    ],
+    "sources": [
+     {
+      "source_medium": "(direct) / (none)",
+      "sessions": 20
+     },
+     {
+      "source_medium": "aads / display",
+      "sessions": 2
+     },
+     {
+      "source_medium": "(not set)",
+      "sessions": 1
+     },
+     {
+      "source_medium": "bitmedia / banner",
+      "sessions": 1
+     },
+     {
+      "source_medium": "chatgpt.com / ai-assistant",
+      "sessions": 1
+     }
+    ],
+    "note": "중국 직접 16세션 대부분 /zh/flash 각 1뷰 — 봇·크롤러 가능성(미확인)"
+   },
+   "vs_prev": {
+    "users": "7→27",
+    "views": "8→27"
+   }
   }
  ]
 }
