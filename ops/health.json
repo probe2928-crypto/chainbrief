@@ -1,15 +1,15 @@
 {
- "at": "2026-12-04T18:28:50.557129Z",
+ "at": "2026-12-06T03:25:00+09:00",
  "repos": [
   {
    "repo": "chainbrief",
-   "lastRun": "2026-12-04T18:25:02Z success (수동)",
+   "lastRun": "2026-12-05T18:20Z 수동 success",
    "failures": [
-    "빌드 및 배포 4.5h 공백",
-    "회원 서버 깨우기 12/4 failure"
+    "빌드 및 배포 5.7h 공백",
+    "회원 서버 깨우기 12/4 failure(지속)"
    ],
    "fixed": [
-    "빌드 수동 실행"
+    "빌드 수동 실행 성공"
    ]
   },
   {
@@ -20,7 +20,7 @@
   },
   {
    "repo": "luft",
-   "lastRun": "success",
+   "lastRun": "24h 내 실행 없음",
    "failures": [],
    "fixed": []
   },
@@ -38,28 +38,34 @@
   },
   {
    "repo": "blockkey",
-   "lastRun": "2026-11-05 (24h 내 실행 없음)",
+   "lastRun": "24h 내 실행 없음",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "firstbrick",
+   "lastRun": "확인 못 함(프록시 차단)",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "lifejunjun",
-   "lastRun": "접근 불가",
+   "lastRun": "확인 못 함(권한 없음)",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "yeobaek",
-   "lastRun": "접근 불가",
+   "lastRun": "확인 못 함(권한 없음)",
    "failures": [],
    "fixed": []
   }
  ],
  "sites": [
   {
-   "url": "all",
+   "url": "전체 사이트",
    "ok": null,
-   "note": "WebFetch 권한 거부·curl 차단으로 확인 못 함"
+   "note": "프록시 403으로 직접 확인 불가"
   }
  ],
  "failedTasks": []
