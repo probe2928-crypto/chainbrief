@@ -5957,6 +5957,152 @@
     "users": "7→27",
     "views": "8→27"
    }
+  },
+  {
+   "date": "2026-12-05",
+   "tz_note": "GA4 KST 어제(12/05), 수집 2026-12-06 일요일 아침. 사이트별 값은 페이지 경로 기준 배정, 사용자는 행 합(상한)",
+   "total": {
+    "users_all_property": 11,
+    "sessions": 11,
+    "views": 11,
+    "gsc_clicks": 0,
+    "gsc_impr": 2,
+    "note": "GSC 10개 사이트 12/05 확인(Supermetrics 일일 무료 한도 내 조회 성공): 클릭 0·노출 2(chainbrief.app 평균순위 7). 전일(12/04) 대비 사용자 27→11(-59%)·조회 27→11(-59%), 중국 /zh/ 플래시 훑기 패턴 소멸"
+   },
+   "sites": {
+    "chainbrief": {
+     "users": 10,
+     "sessions": 10,
+     "views": 10,
+     "gsc_clicks": 0,
+     "gsc_impr": 2,
+     "gsc_position": 7.0,
+     "split": {
+      "en": {
+       "views": 1
+      },
+      "zh": {
+       "views": 2
+      },
+      "ko": {
+       "views": 7
+      }
+     },
+     "note": "chainbrief.app 호스트 페이지 행 합(사용자 상한). 검색어 상위 5개는 미조회(일일 한도)"
+    },
+    "perpline": {
+     "users": 1,
+     "sessions": 1,
+     "views": 1,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "note": "/tools/futures-fee-calculator.html 1. perpline.tech GSC 클릭 0·노출 0"
+    },
+    "luft": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "qurator": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "lifejunjun": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "yeobaek": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "blockkey": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "oriel": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    }
+   },
+   "social": {
+    "fb": {
+     "status": "미확인",
+     "note": "FB: 페이지 3개 연결 정상이나 쿼리가 post_media_view_fan 제약 오류, 팔로워·참여 미조회(체험 만료·일일 한도)"
+    },
+    "ig": {
+     "status": "미확인",
+     "note": "Instagram Insights 로그인 풀림(NOT_AUTHENTICATED) — 세준 재연결 필요"
+    },
+    "li": {
+     "status": "미확인",
+     "note": "TRIAL_EXPIRED(체험 만료 11/14)"
+    },
+    "x": {
+     "status": "미확인",
+     "note": "보드 social에 metrics_<날짜> 문서 없음(최신 posts_20261110)"
+    }
+   },
+   "top": {
+    "pages": [
+     [
+      "/",
+      4
+     ],
+     [
+      "/articles/2026-11-30-pm-msci-strategy-exit-13m-shares/",
+      1
+     ],
+     [
+      "/articles/2026-12-05-pm-bitcoin-41k-liquidation-rumor-denied/",
+      1
+     ]
+    ],
+    "countries": [
+     [
+      "United States",
+      6
+     ],
+     [
+      "China",
+      2
+     ],
+     [
+      "South Korea",
+      2
+     ],
+     [
+      "Australia",
+      1
+     ]
+    ],
+    "sources": [
+     [
+      "(direct) / (none)",
+      10
+     ],
+     [
+      "aads / display",
+      1
+     ]
+    ]
+   }
   }
  ]
 }
