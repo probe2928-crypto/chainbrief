@@ -1,72 +1,14 @@
-{
- "at": "2026-12-06T03:25:00+09:00",
- "repos": [
-  {
-   "repo": "chainbrief",
-   "lastRun": "2026-12-05T18:20Z 수동 success",
-   "failures": [
-    "빌드 및 배포 5.7h 공백",
-    "회원 서버 깨우기 12/4 failure(지속)"
-   ],
-   "fixed": [
-    "빌드 수동 실행 성공"
-   ]
-  },
-  {
-   "repo": "perpline",
-   "lastRun": "success",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "luft",
-   "lastRun": "24h 내 실행 없음",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "qurator",
-   "lastRun": "success",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "oriel",
-   "lastRun": "success",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "blockkey",
-   "lastRun": "24h 내 실행 없음",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "firstbrick",
-   "lastRun": "확인 못 함(프록시 차단)",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "lifejunjun",
-   "lastRun": "확인 못 함(권한 없음)",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "yeobaek",
-   "lastRun": "확인 못 함(권한 없음)",
-   "failures": [],
-   "fixed": []
-  }
- ],
- "sites": [
-  {
-   "url": "전체 사이트",
-   "ok": null,
-   "note": "프록시 403으로 직접 확인 불가"
-  }
- ],
- "failedTasks": []
-}
+{"at":"2026-12-06T18:25:17Z","repos":[
+{"repo":"chainbrief","lastRun":"빌드 및 배포 success 2026-12-06T18:08Z","failures":[],"fixed":[]},
+{"repo":"perpline","lastRun":"pages build and deployment success 2026-12-06T07:41Z","failures":[],"fixed":[]},
+{"repo":"qurator","lastRun":"pages build and deployment success 2026-12-06T14:19Z","failures":[],"fixed":[]},
+{"repo":"blockkey","lastRun":"24시간 내 실행 없음","failures":[],"fixed":[]},
+{"repo":"oriel","lastRun":"24시간 내 실행 없음","failures":[],"fixed":[]},
+{"repo":"luft","lastRun":"24시간 내 실행 없음","failures":[],"fixed":[]},
+{"repo":"firstbrick","lastRun":"확인 불가(API 403, 이름 변경 의심)","failures":[],"fixed":[]},
+{"repo":"lifejunjun","lastRun":"확인 불가(세션 권한 없음)","failures":[],"fixed":[]},
+{"repo":"yeobaek","lastRun":"확인 불가(세션 권한 없음)","failures":[],"fixed":[]}],
+"sites":[
+{"url":"chainbrief.app (KO/EN/ZH)","ok":null,"note":"라이브 접속 불가(프록시 403·WebFetch 권한 미응답). 레포 최신 속보 KO 20:45 / EN·ZH 21:33 KST(약 6시간 전, 12시간 기준 이내, 속보데스크 06:41 회차 대기)"},
+{"url":"perpline·luft·qurator·oriel·blockkey·yeobaek·lifejunjun.com","ok":null,"note":"라이브 접속 불가(프록시 403)"}],
+"failedTasks":[],"deviceAbsent":0,"tasksChecked":"enabled 전 페이지, FAILED 0건"}
