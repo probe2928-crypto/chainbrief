@@ -5,6 +5,9 @@ category: Markets
 author: Scott Park
 region: US
 summary: Four days after borrowing $450 million against its bitcoin, Trump Media reportedly had to wire $25 million to one lender as the price slid toward $42,000. The episode separates companies that owe lenders from companies that only owe shareholders, and a Fed decision on Wednesday feeds straight into one of the loans.
+image: media/articles/2026-12-05-trump-media-margin-call-bitcoin-treasury-leverage.png
+image_alt: Margin-call graphic — Reuters, citing a person familiar (unconfirmed): four days after borrowing $450 million against bitcoin, Trump Media wired $25 million to Blockchain.com. Coinbase unit lent $250 million at 70% LTV, floating, maturing Sept. 27, 2027; Blockchain.com lent $200 million at 74% LTV, fixed 8.15%, no end date. At 74%, about $135 of bitcoin is posted per $100 borrowed; at 87% the lender may sell collateral without asking
+image_note: AI-made graphic (summary of article)
 ---
 
 Four days. That is how long Trump Media & Technology Group's new bitcoin-backed loans held up before one of them asked for more money.

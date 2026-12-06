@@ -5,6 +5,9 @@ category: 市场
 author: Scott Park
 region: 海外
 summary: 香港时间周六凌晨，一条未经证实的“OpenAI破解密码”传言让比特币跌向4.2万美元；周日凌晨，OpenAI与Anthropic罕见联名表态，承认NSA警报源自它们的测试，但称不构成即时威胁。港股加密概念股和本地ETF周一开盘才第一次消化这两条消息。
+image: media/articles/2026-12-06-openai-anthropic-statement-shkreli-rumor-bitcoin-41k.png
+image_alt: 比特币周末图卡——CoinGlass 24小时强制平仓约38.7亿美元，做多33亿、做空约5.7亿，约52.5万人。香港时间：周六03:54什克雷利发帖传言（无证据），07:30前后OpenAI科学家否认，周日01:21 OpenAI与Anthropic联合声明称不构成即时威胁，声明后3分钟比特币约4.33万升至4.47万美元附近
+image_note: AI 制作图卡（文章内容整理）
 ---
 
 香港时间周六凌晨3点54分，大多数亚洲交易员还在睡觉。前对冲基金经理马丁·什克雷利（Martin Shkreli）在X上发帖，引述匿名消息说，OpenAI已向美国情报部门报告，普通计算机能高效解决量子计算机能解的一切问题。这在计算机科学里叫“P=BQP”，如果成立，比特币依赖的椭圆曲线签名就站不住了。
