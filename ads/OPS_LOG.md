@@ -1,3 +1,8 @@
+## 2026-12-07 새벽 점검
+- 밤새봄: Actions 24시간 실패 0건(chainbrief 빌드 및 배포 18:08Z 성공). 예약 작업 FAILED 0건.
+- 라이브 사이트 접속은 프록시 403으로 점검 못 함(레포 속보 시각만 확인: KO 20:45·EN/ZH 21:33 KST, 12시간 이내).
+- 이 세션은 lifejunjun·yeobaek 권한 없음, firstbrick API 403.
+
 ## 2026-12-06 새벽 점검
 - [밤새봄] 체인브리프 '빌드 및 배포' 15분 스케줄이 5.7시간 멈춰 수동 실행 → 성공(재발: GitHub 스케줄 지연)
 - Actions 실패 0 · Supabase keep-alive 12/4 실패 지속(세준 Restore 필요)
