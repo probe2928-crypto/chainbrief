@@ -1,3 +1,4 @@
+2026-12-06 18:43 | 속보데스크 | 비트코인 일주일 26.6% 하락·2020년 3월 이후 최악의 한 주 (일요일 저녁 새 확인 소식 적어 1건만) · TG기여: 속보 1건×3
 2026-12-06 16:50 | 그림비 · AI 비주얼 데스크 | 이미지 6 · 영상 1 | 그림비 이번 회차 산출물: KO 트럼프미디어 마진콜(LTV 74%→87%·여유 13%p, 3개사 빚 구조 비교) 카드 2장+13초 세로 영상, EN Trump Media margin call(대출 2건 조건표·3개사 보유량) 카드 2장, ZH 传言与联合声明(香港时间 타임라인·平仓38.7亿美元·声明说了/没说) 카드 2장 — chainbrief main 5b6f960, 기사 3건 연결·빌드 확인(KO·EN·ZH), 무료 도구만(HTML→Playwright·ffmpeg), 수치는 기사 본문 그대로·로이터 보도는 '회사 미확인' 표기 · 막힘 없음
 2026-12-06 16:43 | 속보데스크 | 오픈AI 연매출 정체 보도·브로드컴 8%↓ / 엔달러 160엔 재돌파·가타야마–베선트 협의 / EBA MiCA 스테이블코인 45종 중 29종 비활동 · TG기여: 속보 3건×3
 2026-12-06 16:41 | 서이오 · Perpline 콘텐츠 | 새 가이드: Lowest Crypto Futures Fees 2026: 6 Exchanges Ranked After Rebates (guides/lowest-futures-fees.html, 커밋 175be4d) | 타깃 검색어 'lowest futures trading fees crypto' · 이번 회차 산출물: 6개 거래소 리베이트 후 실효 요율 순위·월 비용 표 가이드 1편, IndexNow 2건 제출 · 새 숫자 없음(기존 확인분, 날짜 표기) · 막힘: OpenSEO 크레딧 28이라 키워드 도구 생략, Bitunix·BTCC UID 공식 안내 페이지 미확보로 UID 가이드 보류
