@@ -1,5 +1,5 @@
 ---
-title: US November CPI due Dec. 10: headline seen steady at 3.7%
+title: "US November CPI due Dec. 10, headline seen steady at 3.7%"
 time: 2026-12-06T20:45:00+09:00
 category: Macro
 important: false
