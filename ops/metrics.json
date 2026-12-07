@@ -6103,6 +6103,153 @@
      ]
     ]
    }
+  },
+  {
+   "date": "2026-12-06",
+   "tz_note": "GA4·GSC 어제(12/06), 수집 2026-12-07 월요일. 사이트별 값은 페이지 경로·호스트 기준 배정",
+   "total": {
+    "users_all_property": 9,
+    "sessions": 9,
+    "views": 10,
+    "gsc_clicks": 0,
+    "gsc_impr": 3,
+    "note": "전일(12/05) 대비 사용자 11→9(-18%)·조회 11→10(-9%), 검색 클릭 0→0. 매출 3개 사업(LUFT·Perpline·QURATOR) GA 방문 0·검색 0. 12/05 GSC는 최신 조회에서 chainbrief 노출 4로 보정됨(기존 기록 2)"
+   },
+   "sites": {
+    "chainbrief": {
+     "users": 9,
+     "sessions": 9,
+     "views": 10,
+     "gsc_clicks": 0,
+     "gsc_impr": 2,
+     "gsc_position": 6.5,
+     "split": {
+      "en": {
+       "views": 3
+      },
+      "zh": {
+       "views": 2
+      },
+      "ko": {
+       "views": 5
+      }
+     },
+     "note": "chainbrief.app 호스트 페이지 행 합. 사용자·세션은 국가 행 합(9), 페이지뷰는 페이지 행 합(10). 검색어 상위 5개는 노출 2건뿐이라 미조회"
+    },
+    "perpline": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "luft": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "qurator": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "lifejunjun": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "yeobaek": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "blockkey": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "oriel": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 1,
+     "gsc_position": 5.0,
+     "note": "GSC 노출 1(클릭 0), GA 방문 0"
+    }
+   },
+   "social": {
+    "fb": {
+     "status": "미확인",
+     "note": "Facebook 세션 만료(비밀번호 변경/보안 사유로 토큰 무효) — 세준 재연결 필요"
+    },
+    "ig": {
+     "status": "미확인",
+     "note": "Instagram Insights NOT_AUTHENTICATED — 세준 재연결 필요"
+    },
+    "li": {
+     "status": "미확인",
+     "note": "TRIAL_EXPIRED(체험 만료 11/14)"
+    },
+    "x": {
+     "status": "미확인",
+     "note": "보드 social에 metrics_<날짜> 문서 없음(최신 posts_20261110)"
+    }
+   },
+   "top": {
+    "pages": [
+     [
+      "/",
+      3
+     ],
+     [
+      "/en/flash/",
+      2
+     ],
+     [
+      "/contact/",
+      1
+     ]
+    ],
+    "countries": [
+     [
+      "United States",
+      5
+     ],
+     [
+      "China",
+      3
+     ],
+     [
+      "Laos",
+      1
+     ]
+    ],
+    "sources": [
+     [
+      "(direct) / (none)",
+      8
+     ],
+     [
+      "chatgpt.com / ai-assistant",
+      1
+     ]
+    ]
+   },
+   "openseo": {
+    "gsc_7d_queries": "0행(11/28~12/04)",
+    "site_audit": "건너뜀 — 크레딧 28 < 100"
+   }
   }
  ]
 }
