@@ -5,6 +5,11 @@ category: Markets
 author: Scott Park
 region: US
 summary: Markets give a quarter-point Fed hike on Dec. 9 better than nine-in-ten odds, which would lift the policy range to 4.00%-4.25%. Crypto's crash this week came from encryption fears rather than rates, but Wednesday will decide how expensive it is to carry the leverage that is still left.
+image: media/articles/2026-12-06-fed-hike-wednesday-bitcoin-worst-week-since-2020.png
+image_alt: Fed decision graphic — FOMC decision Wed., Dec. 9, 2 p.m. ET; a quarter-point hike priced at 93%-95% (CME FedWatch) and 97% (Kalshi) would lift the federal funds target range to 4.00%-4.25%, from 3.75%-4.00% (3.50%-3.75% at end-2025). Bitcoin fell 26.6% in seven days, from about $58,900 to about $40,800. Next dates: Dec. 10 November CPI, Jan. 27 first Fed meeting of 2027
+image_note: AI-made graphic (summary of article)
+video: media/videos/2026-12-06-fed-hike-wednesday-bitcoin-worst-week-since-2020.mp4
+video_note: AI-made video · ChainBrief
 ---
 
 Bitcoin was changing hands near $58,900 on Wednesday. By Saturday afternoon it had touched about $40,800 on Binance, its lowest since January 2024. That is a 26.6% fall in seven days by CoinGecko's count, the worst week since March 2020.
