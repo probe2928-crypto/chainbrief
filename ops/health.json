@@ -1,14 +1,61 @@
-{"at":"2026-12-06T18:25:17Z","repos":[
-{"repo":"chainbrief","lastRun":"빌드 및 배포 success 2026-12-06T18:08Z","failures":[],"fixed":[]},
-{"repo":"perpline","lastRun":"pages build and deployment success 2026-12-06T07:41Z","failures":[],"fixed":[]},
-{"repo":"qurator","lastRun":"pages build and deployment success 2026-12-06T14:19Z","failures":[],"fixed":[]},
-{"repo":"blockkey","lastRun":"24시간 내 실행 없음","failures":[],"fixed":[]},
-{"repo":"oriel","lastRun":"24시간 내 실행 없음","failures":[],"fixed":[]},
-{"repo":"luft","lastRun":"24시간 내 실행 없음","failures":[],"fixed":[]},
-{"repo":"firstbrick","lastRun":"확인 불가(API 403, 이름 변경 의심)","failures":[],"fixed":[]},
-{"repo":"lifejunjun","lastRun":"확인 불가(세션 권한 없음)","failures":[],"fixed":[]},
-{"repo":"yeobaek","lastRun":"확인 불가(세션 권한 없음)","failures":[],"fixed":[]}],
-"sites":[
-{"url":"chainbrief.app (KO/EN/ZH)","ok":null,"note":"라이브 접속 불가(프록시 403·WebFetch 권한 미응답). 레포 최신 속보 KO 20:45 / EN·ZH 21:33 KST(약 6시간 전, 12시간 기준 이내, 속보데스크 06:41 회차 대기)"},
-{"url":"perpline·luft·qurator·oriel·blockkey·yeobaek·lifejunjun.com","ok":null,"note":"라이브 접속 불가(프록시 403)"}],
-"failedTasks":[],"deviceAbsent":0,"tasksChecked":"enabled 전 페이지, FAILED 0건"}
+{
+ "at": "2026-12-08T03:40+09:00",
+ "repos": [
+  {
+   "repo": "chainbrief",
+   "lastRun": "2026-12-07T18:25Z 빌드 및 배포(수동) 성공",
+   "failures": [
+    "회원 서버 깨우기 Supabase keep-alive: 12/7 09:50Z 실패(12/4·11/30 반복, Restore 필요 추정)",
+    "스토어 앱 iOS qurator '앱 화면 준비 + iOS 프로젝트' 12/7 00:34Z 실패(재실행 1회 요청)",
+    "빌드 및 배포 스케줄 공백 4.5h(마지막 성공 13:44Z)"
+   ],
+   "fixed": [
+    "빌드 및 배포 workflow_dispatch 1회 → 성공(run 47890471310)"
+   ]
+  },
+  {
+   "repo": "perpline",
+   "lastRun": "2026-12-07T07:48Z pages 성공",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "luft",
+   "lastRun": "2026-12-04T05:21Z pages 성공",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "qurator",
+   "lastRun": "2026-12-07T14:19Z pages 성공",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "oriel",
+   "lastRun": "2026-12-07T10:17Z 빌드 및 배포 성공",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "blockkey",
+   "lastRun": "2026-11-05T05:00Z 성공",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "firstbrick",
+   "lastRun": "확인 불가(API 403, 개명/이전 의심)",
+   "failures": [],
+   "fixed": []
+  }
+ ],
+ "sites": [
+  {
+   "url": "all",
+   "ok": null,
+   "note": "WebFetch 권한 거부·curl 프록시 403으로 라이브 점검 못 함"
+  }
+ ],
+ "failedTasks": []
+}
