@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-06T02:27:02.727Z",
+  "at": "2026-12-07T02:40:56.196Z",
   "cmd": "status",
   "apps": [
     {
@@ -107,6 +107,14 @@
       "primaryLocale": "ko",
       "builds": [
         {
+          "id": "0a0c6aad-0f06-49b1-b1f1-869b743b3d39",
+          "build": "30",
+          "version": "1.0.0",
+          "state": "VALID",
+          "uploaded": "2026-12-06T16:41:11-08:00",
+          "expired": false
+        },
+        {
           "id": "ae17328d-3888-4ebc-8f65-7dea02d80dcb",
           "build": "28",
           "version": "1.0.0",
@@ -156,11 +164,11 @@
         }
       ],
       "latestValidBuild": {
-        "id": "ae17328d-3888-4ebc-8f65-7dea02d80dcb",
-        "build": "28",
+        "id": "0a0c6aad-0f06-49b1-b1f1-869b743b3d39",
+        "build": "30",
         "version": "1.0.0",
         "state": "VALID",
-        "uploaded": "2026-11-29T16:49:34-08:00",
+        "uploaded": "2026-12-06T16:41:11-08:00",
         "expired": false
       },
       "versions": [
@@ -182,6 +190,14 @@
       "name": "LUFT",
       "primaryLocale": "ko",
       "builds": [
+        {
+          "id": "0dad96dd-311e-4a73-b9d7-b1b3dec93fee",
+          "build": "30",
+          "version": "1.0.0",
+          "state": "VALID",
+          "uploaded": "2026-12-06T16:38:59-08:00",
+          "expired": false
+        },
         {
           "id": "34df51c9-b967-485d-b971-5ac19c78b6d8",
           "build": "28",
@@ -248,11 +264,11 @@
         }
       ],
       "latestValidBuild": {
-        "id": "34df51c9-b967-485d-b971-5ac19c78b6d8",
-        "build": "28",
+        "id": "0dad96dd-311e-4a73-b9d7-b1b3dec93fee",
+        "build": "30",
         "version": "1.0.0",
         "state": "VALID",
-        "uploaded": "2026-11-29T16:46:21-08:00",
+        "uploaded": "2026-12-06T16:38:59-08:00",
         "expired": false
       },
       "versions": [
