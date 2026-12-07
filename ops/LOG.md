@@ -1,3 +1,4 @@
+2026-12-08 08:47 | 아침 브리핑 | Perpline 방문 56 · 검색 0 · AADS 21 · 가입클릭 어제 0·누적 2 | 누를 것 3 | Savri 7일: 계산기 21·/pl/ 9·partners·maker-vs-taker 각 2·나머지 /pl/ 22쪽 각 1(12/7 61→56), /_evt/signup_click/orangex·btcc 각 1(bitunix 창 밖으로 빠짐, 신규 없음)·/_src/aads/signup_click 2, 페이백 신청 0, 유입 direct 28·aads 21·perpline.tech 11·chainbrief.app 2·facebook·instagram·aihub 각 1, google 0 · Gmail 24h: Bitget 일일 12/6 가입 0·BTCC 주간 11/30~12/6 가입 0 · AADS 2주 판정: 실가입 0 → 세준에게 'AADS 끄자' 제안 · 누를 것: AADS 끄기 OK·LUFT C&T 견적(12/10 만료)·ElevenLabs 12/10까지 해지 여부
 2026-12-08 08:43 | 속보데스크 | 연준 12월 인상 반영·1월 확률 65% / 엔비디아 10-Q 9일 마감·황 10일 하원 출석 (코인 신규 확인 건 없어 2건) · TG기여: 속보 2건×3
 2026-12-08 07:21 | 글로벌데스크 | am · 미국: 23시간 거래 첫날 기술주 약세, 테슬라-스페이스X 합병 논의 종료(8-K) · 아시아: 일본 GDP 수정치·호주 결정·중국 수출입 대기
 2026-12-08 06:53 | 속보데스크 | 뉴욕증시 월요일 나스닥 1.5%↓·테슬라 10%대 급락 (코인 신규 확인 건 없어 1건) · TG기여: 속보 1건×3
