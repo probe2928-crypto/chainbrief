@@ -33,7 +33,7 @@ CIC Alex · Gaurav · Daniel (Crypto Classics) · RAVEN · AltSignals · The CEO
 | 11/30 | @MstrTranquility | 1.65만 | 발송, 답장 대기 |
 | 12/1 | @reisnertobias | 1.95만 | 발송, 답장 대기 |
 | 12/1 | @Habibiofcrypto1 | 1.43만 | 발송, 답장 대기 |
-| 12/1 | @Crypt00catalyts | 1.53만 | 12/1 20:55(KST) 답장: '협업 시작 조건: 스테이블코인 500달러 + 레퍼럴 커미션 60%' → 유료 게시 요청, 세준 결정 대기(우리 답장 안 함) |
+| 12/1 | @Crypt00catalyts | 1.53만 | 12/1 답장: '선불 500달러 + 커미션 60%' → 12/8 20:04 세준 ㄱ로 거절 답장(선불 없음·커미션 50%·첫 달 성과 보고 유료 논의) 발송, 답장 대기 |
 | 12/2 | @0xc06 (Onur) | 10.5만 | 12/2 21:13(KST) 답장: 'hey there' / '내 텔레그램은 onurdefi' → 텔레그램으로 이어가자는 뜻, 세준 결정 대기(우리 답장 안 함) |
 | 12/2 | @Diamondweb_3 | 6.56만 | 발송, 답장 대기 |
 | 12/2 | @ChuzzyTech (Cleopatra) | 7.4천 | 발송, 답장 대기 |
