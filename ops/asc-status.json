@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-07T02:40:56.196Z",
+  "at": "2026-12-08T07:11:19.393Z",
   "cmd": "status",
   "apps": [
     {
@@ -291,6 +291,14 @@
       "primaryLocale": "ko",
       "builds": [
         {
+          "id": "565ed267-05c3-4fa9-8108-f4233e3c8167",
+          "build": "30",
+          "version": "1.0.4",
+          "state": "VALID",
+          "uploaded": "2026-12-07T10:35:08-08:00",
+          "expired": false
+        },
+        {
           "id": "36a8cf5d-d247-47ec-b381-92aee9437dce",
           "build": "29",
           "version": "1.0.4",
@@ -361,22 +369,14 @@
           "state": "VALID",
           "uploaded": "2026-10-31T20:24:59-07:00",
           "expired": false
-        },
-        {
-          "id": "12e5d9f6-32ed-43de-8718-dc9186008017",
-          "build": "12",
-          "version": "1.0.0",
-          "state": "VALID",
-          "uploaded": "2026-10-31T20:18:48-07:00",
-          "expired": false
         }
       ],
       "latestValidBuild": {
-        "id": "36a8cf5d-d247-47ec-b381-92aee9437dce",
-        "build": "29",
+        "id": "565ed267-05c3-4fa9-8108-f4233e3c8167",
+        "build": "30",
         "version": "1.0.4",
         "state": "VALID",
-        "uploaded": "2026-11-29T17:41:36-08:00",
+        "uploaded": "2026-12-07T10:35:08-08:00",
         "expired": false
       },
       "versions": [
