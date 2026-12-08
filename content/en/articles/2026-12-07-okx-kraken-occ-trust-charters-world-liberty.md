@@ -5,6 +5,9 @@ category: Policy
 author: Scott Park
 region: US
 summary: In the space of four days the OCC gave Kraken's parent a conditional national trust charter, logged a new application from OKX, and received a letter from four House Democrats asking it to hold back final approval for the Trump-linked World Liberty Financial. The federal trust charter has become the license every large crypto firm wants, and the fight over who gets one is getting louder.
+image: media/articles/2026-12-07-okx-kraken-occ-trust-charters-world-liberty.png
+image_alt: OCC trust charter graphic — Kraken (Payward National Trust Co.) conditionally approved, no launch date yet; OKX (OKX Trust Bank, N.A.) applied Dec. 1, the latest of 16 pending digital-asset applications since late March; World Liberty Trust Co. conditionally approved in August, and four House Democrats ask the OCC to pause final approval
+image_note: AI-made graphic (summary of article)
 ---
 
 On Monday, Dec. 1, OKX's US arm sent the Office of the Comptroller of the Currency an application to open a national trust bank in New York. Three days later Kraken's parent, Payward, said the same regulator had conditionally approved its own. That afternoon four House Democrats wrote to the agency asking it to stop a third crypto company, World Liberty Financial, from crossing the finish line.
