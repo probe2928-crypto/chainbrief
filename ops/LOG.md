@@ -1,3 +1,4 @@
+2026-12-08 20:10 | X 담당 | @perplinetech 글 1: Run a futures trading group or channel?  Our partn · TG 채널 미러 O · DM 3건(@SeniorDeFi,@sonsakripto,@2xnmore) · 새 답장 0 · 팔로워 2 (파트너 프로그램 글 · 팔로우 +5 · @sheikhakash69 인증계정만 DM, @Girlgym67 DM 닫힘)
 2026-12-08 20:10 | 실무이사 · Perpline | Onur(@0xc06, 10.5만) 텔레그램 @onurdefi에 첫 메시지 발송(세준 ㄱ) — 링크 이름 묻고 커미션 50% 안내
 2026-12-08 20:10 | 실무이사 · Perpline | @Crypt00catalyts 거절 답장 발송(세준 ㄱ) · 놓친 답장 발견: @0xc06 Onur(10.5만) "my tg is onurdefi" 약 5일 전 → 텔레그램 연락 세준 승인 대기
 2026-12-08 20:05 | 실무이사 · Perpline | 맥 켜짐 → 크롬 확장 2개 연결 문제(12/7 17:35부터 X 작업 전부 멈춤) 해결: 세준이 Browser 1 선택, @perplinetech 로그인 확인 · X 예약 작업 2개에 Browser 1 자동 선택 규칙 추가 · 오늘 18:47 회차 보충 실행
