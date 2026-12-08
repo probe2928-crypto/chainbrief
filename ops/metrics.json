@@ -6250,6 +6250,153 @@
     "gsc_7d_queries": "0행(11/28~12/04)",
     "site_audit": "건너뜀 — 크레딧 28 < 100"
    }
+  },
+  {
+   "date": "2026-12-07",
+   "tz_note": "GA4 어제(12/07 KST), 수집 2026-12-08 화요일. 사이트별 값은 페이지 호스트·경로 기준 배정",
+   "total": {
+    "users_all_property": 23,
+    "sessions": 23,
+    "views": 39,
+    "gsc_clicks": 0,
+    "gsc_impr": null,
+    "note": "전일 대비 사용자 9→23, 조회 10→39. 매출 사업 중 QURATOR 0→7명(beta.html, kakao_open 유입 6), Perpline 2명, LUFT 0. GSC는 chainbrief(OpenSEO)만 확인=클릭0·노출0, 나머지 사이트 미확인(Supermetrics 체험 만료)"
+   },
+   "sites": {
+    "chainbrief": {
+     "users": 14,
+     "sessions": 14,
+     "views": 14,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "split": {
+      "en": {
+       "views": 4
+      },
+      "zh": {
+       "views": 2
+      },
+      "ko": {
+       "views": 8
+      }
+     },
+     "note": "chainbrief.app 호스트 행 합. GSC는 OpenSEO(github.io/chainbrief 속성) 기준 0, chainbrief.app 속성은 미확인"
+    },
+    "perpline": {
+     "users": 2,
+     "sessions": 2,
+     "views": 2,
+     "note": "perpline.tech/ 호스트. GSC 미확인",
+     "gsc": "미확인"
+    },
+    "luft": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc": "미확인"
+    },
+    "qurator": {
+     "users": 7,
+     "sessions": 7,
+     "views": 23,
+     "note": "/qurator/beta.html 6명·22뷰 + /qurator/ 1명. 전일 0 → 급증. 유입 kakao_open/community 6",
+     "gsc": "미확인"
+    },
+    "lifejunjun": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc": "미확인"
+    },
+    "yeobaek": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc": "미확인"
+    },
+    "blockkey": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc": "미확인"
+    },
+    "oriel": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc": "미확인"
+    }
+   },
+   "social": {
+    "fb": {
+     "status": "미확인",
+     "note": "Supermetrics TRIAL_EXPIRED(11/14) — 구독 또는 재연결 필요"
+    },
+    "ig": {
+     "status": "미확인",
+     "note": "IGI NOT_AUTHENTICATED — 세준 재연결 필요"
+    },
+    "li": {
+     "status": "미확인",
+     "note": "Supermetrics TRIAL_EXPIRED"
+    },
+    "x": {
+     "status": "미확인",
+     "note": "보드 social에 metrics_<날짜> 문서 없음(최신 posts_20261110)"
+    }
+   },
+   "top": {
+    "pages": [
+     [
+      "/qurator/beta.html",
+      22
+     ],
+     [
+      "chainbrief.app/",
+      3
+     ],
+     [
+      "/en/articles/2026-12-06-fed-hike-wednesday-bitcoin-worst-week-since-2020/",
+      2
+     ]
+    ],
+    "countries": [
+     [
+      "United States",
+      13
+     ],
+     [
+      "South Korea",
+      8
+     ],
+     [
+      "China",
+      1
+     ],
+     [
+      "Türkiye",
+      1
+     ]
+    ],
+    "sources": [
+     [
+      "(direct) / (none)",
+      14
+     ],
+     [
+      "kakao_open / community",
+      6
+     ],
+     [
+      "chatgpt.com / ai-assistant",
+      3
+     ]
+    ]
+   },
+   "openseo": {
+    "gsc_7d_queries": "화요일이라 건너뜀(월요일만)",
+    "site_audit": "건너뜀 — 크레딧 28 < 100"
+   }
   }
  ]
 }
