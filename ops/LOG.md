@@ -1,3 +1,4 @@
+2026-12-09 08:59 | 그로스 애널리스트(숫자봄) | 총 방문자 11 · 검색 클릭 0 | 방문 23→11(QURATOR 7→2, Perpline 2→0, LUFT 0)·GSC는 GW로 10개 속성 전부 확인(노출 2, chainbrief.app만) · 이번 회차 산출물: 12/08 metrics.json 1일치 · 미확인: FB·IG(로그인 풀림)·링크드인(Supermetrics 체험 만료 11/14)·X(보드 값 없음)
 2026-12-09 08:47 | 아침 브리핑 | Perpline 방문 52 · 검색 0 · AADS 14 · 가입클릭 어제 0·누적 2 | 누를 것 3 | Savri 7일: 계산기 14·/pl/ 7·privacy·maker-vs-taker·btcc 각 2·나머지 /pl/ 25쪽 각 1(12/8 56→52), /_evt/signup_click/orangex·btcc 각 1(신규 없음)·/_src/aads/signup_click 2, 페이백 신청 0, 유입 direct 33·aads 14·perpline.tech 8·facebook·instagram·chainbrief.app 각 1, google 0 · Gmail 24h: Bitget 일일 12/7 가입 0 · 누를 것: AADS 끄기 OK(12/8 제안 답 없음)·LUFT C&T 견적(12/10 만료)·ElevenLabs 12/10까지 해지 여부
 2026-12-09 08:44 | 속보데스크 | 뉴욕증시 3거래일 만에 반등·엔비디아 5연속 하락 / 미 법무부 엔비디아 서버 중국 우회 기소 / SEC 증권사 코인 수탁 규칙안 · TG기여: 속보 3건×3
 2026-12-09 07:18 | 글로벌데스크 | am · 미국: 연준 결정 전날 소폭 상승·MS 4% 가까이 상승, 엔비디아 10-Q 오늘 시한 · 아시아: 원화 약세, 중국 11월 물가 10:30 발표·일본은행 17~18일 인상 전망 유지

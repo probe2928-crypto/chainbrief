@@ -6397,6 +6397,151 @@
     "gsc_7d_queries": "화요일이라 건너뜀(월요일만)",
     "site_audit": "건너뜀 — 크레딧 28 < 100"
    }
+  },
+  {
+   "date": "2026-12-08",
+   "tz_note": "GA4 어제(12/08 KST), 수집 2026-12-09 수요일. 사이트별 값은 페이지 호스트·경로 기준 배정",
+   "total": {
+    "users_all_property": 11,
+    "sessions": 11,
+    "views": 19,
+    "gsc_clicks": 0,
+    "gsc_impr": 2,
+    "note": "전일 대비 사용자 23→11, 조회 39→19. 매출 3사업: QURATOR 7→2명(beta.html 10뷰, kakao_open 유입 2), Perpline 2→0, LUFT 0→0. 급증·급감 판단 필요한 수준 아님(표본 한 자릿수). GSC는 GW로 10개 속성 모두 확인: 클릭 0, 노출은 chainbrief.app 2뿐(전일 12)"
+   },
+   "sites": {
+    "chainbrief": {
+     "users": 9,
+     "sessions": 9,
+     "views": 9,
+     "gsc_clicks": 0,
+     "gsc_impr": 2,
+     "split": {
+      "en": {
+       "views": 2
+      },
+      "zh": {
+       "views": 1
+      },
+      "ko": {
+       "views": 6
+      }
+     },
+     "note": "chainbrief.app 호스트 행 합(루트 '/' 6, en flash 2, zh flash 1). GSC chainbrief.app 속성 기준, github.io/chainbrief 속성은 0/0"
+    },
+    "perpline": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "note": "GA 0. GSC perpline.tech·github.io/perpline 모두 0/0 (12/6 노출 1)"
+    },
+    "luft": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "qurator": {
+     "users": 2,
+     "sessions": 2,
+     "views": 10,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "note": "/qurator/beta.html 2명·10뷰. 전일 7명 → 감소"
+    },
+    "lifejunjun": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "yeobaek": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "blockkey": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "oriel": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    }
+   },
+   "social": {
+    "fb": {
+     "status": "미확인",
+     "note": "FA NOT_AUTHENTICATED + Supermetrics 체험 만료(11/14)"
+    },
+    "ig": {
+     "status": "미확인",
+     "note": "IGI NOT_AUTHENTICATED — 세준 재연결 필요"
+    },
+    "li": {
+     "status": "미확인",
+     "note": "LIP 쿼리 TRIAL_EXPIRED(Supermetrics 체험 만료(11/14))"
+    },
+    "x": {
+     "status": "미확인",
+     "note": "보드 social에 metrics_<날짜> 문서 없음(최신 posts_20261110)"
+    }
+   },
+   "top": {
+    "pages": [
+     [
+      "/qurator/beta.html",
+      10
+     ],
+     [
+      "chainbrief.app/",
+      6
+     ],
+     [
+      "chainbrief.app/en/flash/",
+      1
+     ]
+    ],
+    "countries": [
+     [
+      "United States",
+      8
+     ],
+     [
+      "South Korea",
+      2
+     ],
+     [
+      "Israel",
+      1
+     ]
+    ],
+    "sources": [
+     [
+      "(direct) / (none)",
+      9
+     ],
+     [
+      "kakao_open / community",
+      2
+     ]
+    ]
+   },
+   "openseo": {
+    "status": "월요일만 실행 — 오늘(화) 생략"
+   }
   }
  ]
 }
