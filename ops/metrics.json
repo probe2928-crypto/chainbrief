@@ -6542,6 +6542,166 @@
    "openseo": {
     "status": "월요일만 실행 — 오늘(화) 생략"
    }
+  },
+  {
+   "date": "2026-12-09",
+   "tz_note": "GA4 어제(12/09 KST), 수집 2026-12-10 목요일(08:5x KST). 사이트별 값은 페이지 호스트·경로 기준 배정",
+   "total": {
+    "users_all_property": 27,
+    "sessions": 28,
+    "views": 28,
+    "gsc_clicks": 0,
+    "gsc_impr": 6,
+    "note": "GA4 전체 속성 합계(KST 12/09): 사용자 11→27, 세션 11→28, 조회 19→28. 증가분 대부분 chainbrief.app/en/market/ 미국 direct 12명(봇성 의심, 판단 필요한 수준 아님). 매출 3사업: QURATOR 2→0, Perpline 0→2, LUFT 0→0 — 표본 한 자릿수라 급증·급감 판단 대상 아님. GSC는 GW 10개 속성 확인: 클릭 0, 노출 chainbrief.app 6뿐"
+   },
+   "sites": {
+    "chainbrief": {
+     "users": 25,
+     "sessions": 26,
+     "views": 26,
+     "gsc_clicks": 0,
+     "gsc_impr": 6,
+     "split": {
+      "en": {
+       "views": 18
+      },
+      "zh": {
+       "views": 4
+      },
+      "ko": {
+       "views": 4
+      }
+     },
+     "note": "chainbrief.app 호스트 행 합(사용자는 페이지별 합이라 상한값). /en/market/ 12명·12뷰가 전부 미국 direct. GSC chainbrief.app 노출 6·클릭 0·평균순위 5.83, github.io/chainbrief 속성 0/0"
+    },
+    "perpline": {
+     "users": 2,
+     "sessions": 2,
+     "views": 2,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "note": "perpline.tech/exchanges/deepcoin.html 2명(싱가포르, direct). GSC 0/0"
+    },
+    "luft": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "qurator": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "lifejunjun": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "yeobaek": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "blockkey": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "oriel": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    }
+   },
+   "social": {
+    "fb": {
+     "status": "미확인",
+     "note": "FA NOT_AUTHENTICATED(로그인 풀림) + Supermetrics 체험 만료(11/14)"
+    },
+    "ig": {
+     "status": "미확인",
+     "note": "IGI NOT_AUTHENTICATED — 세준 재연결 필요"
+    },
+    "li": {
+     "status": "미확인",
+     "note": "LIP 쿼리 TRIAL_EXPIRED(Supermetrics 체험 만료 11/14)"
+    },
+    "x": {
+     "status": "미확인",
+     "note": "보드 social에 metrics_<날짜> 문서 없음(최신 posts_20261110, 11/10 이후 기록 없음)"
+    }
+   },
+   "top": {
+    "pages": [
+     [
+      "chainbrief.app/en/market/",
+      12
+     ],
+     [
+      "chainbrief.app/",
+      2
+     ],
+     [
+      "chainbrief.app/market/",
+      2
+     ],
+     [
+      "chainbrief.app/zh/market/",
+      2
+     ],
+     [
+      "perpline.tech/exchanges/deepcoin.html",
+      2
+     ]
+    ],
+    "countries": [
+     [
+      "United States",
+      23
+     ],
+     [
+      "Singapore",
+      2
+     ],
+     [
+      "China",
+      1
+     ],
+     [
+      "South Korea",
+      1
+     ]
+    ],
+    "sources": [
+     [
+      "(direct) / (none)",
+      26
+     ],
+     [
+      "chatgpt.com / ai-assistant",
+      1
+     ],
+     [
+      "linkedin.com / referral",
+      1
+     ]
+    ]
+   },
+   "openseo": {
+    "status": "월요일만 실행 — 오늘(목) 생략"
+   }
   }
  ]
 }
