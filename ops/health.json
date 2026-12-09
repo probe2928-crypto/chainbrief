@@ -1,12 +1,71 @@
-{"at":"2026-12-09T03:30:00+09:00",
-"repos":[
-{"repo":"chainbrief","lastRun":"2026-12-08T18:26:08Z (수동 실행 성공)","failures":["빌드 및 배포 마지막 성공 13:44Z 이후 4.5시간 공백(15분 스케줄 미작동)"],"fixed":["workflow_dispatch 1회 실행 → build·deploy·telegram 모두 성공"]},
-{"repo":"perpline","lastRun":"2026-12-08T07:42:20Z","failures":[],"fixed":[]},
-{"repo":"luft","lastRun":"2026-12-08T10:35:28Z","failures":[],"fixed":[]},
-{"repo":"qurator","lastRun":"2026-12-08T14:22:41Z","failures":[],"fixed":[]},
-{"repo":"oriel","lastRun":"2026-12-08T11:10:22Z","failures":[],"fixed":[]},
-{"repo":"blockkey","lastRun":"2026-11-05T05:00:49Z","failures":[],"fixed":[]},
-{"repo":"lifejunjun","lastRun":null,"failures":["이번 세션에 저장소 접근 권한 없음 — 점검 못 함"],"fixed":[]},
-{"repo":"yeobaek","lastRun":null,"failures":["이번 세션에 저장소 접근 권한 없음 — 점검 못 함"],"fixed":[]}],
-"sites":[{"url":"전체 라이브 사이트","ok":null,"note":"확인 불가: curl은 프록시 차단, WebFetch는 권한 응답 없음. 속보 시각 3시간·12시간 기준 판정 못 함"}],
-"failedTasks":[]}
+{
+ "at": "2026-12-10T03:30+09:00",
+ "repos": [
+  {
+   "repo": "chainbrief",
+   "lastRun": "2026-12-09T13:44Z 성공 → 12-10 03:25 수동 성공",
+   "failures": [
+    "빌드 및 배포 스케줄 4.7시간 공백"
+   ],
+   "fixed": [
+    "workflow_dispatch로 재실행 성공"
+   ]
+  },
+  {
+   "repo": "perpline",
+   "lastRun": "2026-12-09T07:42Z 성공",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "luft",
+   "lastRun": "2026-12-08T10:35Z 성공",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "qurator",
+   "lastRun": "2026-12-09T14:18Z 성공",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "oriel",
+   "lastRun": "2026-12-09T11:21Z 성공",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "blockkey",
+   "lastRun": "2026-11-05T05:00Z 성공(최근 30일 push 없음)",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "lifejunjun",
+   "lastRun": "확인 불가(권한 없음)",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "yeobaek",
+   "lastRun": "확인 불가(권한 없음)",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "firstbrick",
+   "lastRun": "확인 불가(권한 없음)",
+   "failures": [],
+   "fixed": []
+  }
+ ],
+ "sites": [
+  {
+   "url": "chainbrief KO/EN/ZH·perpline·luft·qurator·oriel·blockkey·yeobaek·lifejunjun.com",
+   "ok": null,
+   "note": "HTTP 점검 불가(셸 프록시 403, WebFetch 권한 미응답). 대신 data 파일 존재 확인: perpline api/venues.json 3671B, luft catalog.js 24446B, qurator data/works.json 1.16MB. 속보 최신 커밋 12-09 13:44Z(KST 22:44), 약 4.7시간 전으로 12시간 기준 이내"
+  }
+ ],
+ "failedTasks": []
+}
