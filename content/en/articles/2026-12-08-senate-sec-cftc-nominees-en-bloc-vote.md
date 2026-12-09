@@ -5,6 +5,9 @@ category: Policy
 author: Scott Park
 region: US
 summary: The Senate voted 51-43 on Monday to bundle 103 nominees, including two SEC and two CFTC commissioners, into a single package. Outlets disagree on whether the four are now confirmed, and neither agency has sworn anyone in. If they are seated, the CFTC goes from one commissioner to three just as its crypto rulebook takes shape.
+image: media/articles/2026-12-08-senate-sec-cftc-nominees-en-bloc-vote.png
+image_alt: Senate nominee graphic — Dec. 3 cloture on S.Res. 979 passed 51-36 and Monday package vote 51-43, final confirmation step not yet scheduled. If seated, the SEC goes from two to four commissioners (3 Republicans, 1 Democrat) and the CFTC from one to three (2 Republicans, 1 Democrat), each one seat short of five
+image_note: AI-made graphic (summary of article)
 ---
 
 For more than 15 months, one person has run the agency that oversees America's futures markets. Mike Selig, chairman of the Commodity Futures Trading Commission, has had no fellow commissioners to vote with or against him. On Monday the Senate took a step that would give him two.
