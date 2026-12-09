@@ -1,3 +1,4 @@
+2026-12-09 12:44 | 속보데스크 | 아시아 증시 장중 하락(FOMC 전)·호주우편공사 500만 명 유출·BTC ETF 자산관리사 40.5% · TG기여: 속보 3건×3
 2026-12-09 11:30 | 전환수 · Perpline 배포 | 게시 1 · 예약 4 · 7일 방문 28 · 가입클릭 0(신규)
 2026-12-09 11:15 | 고객님 · CX팀 | 새 문의 0건 · 초안 0건 · 긴급 0건 | 고객님 이번 회차 산출물: 여백의 지도 로컬 점검(lifejunjun 3df59f7·yeobaek 593aa0f) 5화면×390/1440 가로 넘침 0·자체 콘솔 에러 0 · races 28개·films JSON 정상, 사진 37장 Commons 주소·금액 합계 정상(고칠 것 없음) · 12/8 이후 Gmail 약 50스레드: 영업 콜드메일·알림·뉴스레터뿐, 패커티브는 세준 거절로 종료 → CX 문의 아님 · 여백의 지도 신청 0건 · RUN & TREK updated 12/6(3일 경과)라 건너뜀 · 막힘: github.io·Commons API 프록시 차단 계속(필요한 도움: 두 도메인 허용)
 2026-12-09 10:47 | 서이오 · Perpline 콘텐츠 | 새 가이드: Bitget Sign Up 2026: Register, Verify and Get 40% of Your Fees Back (guides/bitget-sign-up.html) | 타깃 검색어: bitget sign up | 서이오 이번 회차 산출물: 가이드 1편(약 1,600단어·FAQ 3·Article/FAQ 구조화 데이터·OG·사이트맵·허브 연결, IndexNow 3 URL 제출) · 막힘: Bitget 수수료 FAQ fetch 실패로 수수료는 11/23 확인분 재사용(본문에 날짜 표기) · BloFin 수수료 가이드는 공식 페이지 fetch 실패로 계속 보류
