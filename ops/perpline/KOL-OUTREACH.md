@@ -38,9 +38,12 @@ CIC Alex · Gaurav · Daniel (Crypto Classics) · RAVEN · AltSignals · The CEO
 | 12/2 | @Diamondweb_3 | 6.56만 | 발송, 답장 대기 |
 | 12/2 | @ChuzzyTech (Cleopatra) | 7.4천 | 발송, 답장 대기 |
 | 12/3 | @Coachkcrypto (Coach K, 태국 푸껫) | 13.2만 | 발송, 답장 대기 |
-| 12/8 | @SeniorDeFi (Senior, 디파이 리서치) | 3.87만 | 발송, 답장 대기 |
+| 12/8 | @SeniorDeFi (Senior, 디파이 리서치) | 3.87만 | 12/8 20:25(KST) 답장: '좋아요, 먼저 홍보 글부터 하고 그다음 얘기해요. 트윗 1개에 400달러' → 유료 게시 단가 보고, 세준 결정 대기(우리 답장 안 함) |
 | 12/8 | @sonsakripto (Arkham 앰배서더) | 1.03만 | 발송, 답장 대기 |
 | 12/8 | @2xnmore | 4.57만 | 발송, 답장 대기 |
+| 12/9 | @Elikrypt (ΞLIKRYPTO, 현물·선물 설명 글) | 4.07만 | 발송, 답장 대기 |
+| 12/9 | @Hey_karl (Karl, 트레이더·'콜라보 DM') | 2.49만 | 발송, 답장 대기 |
+| 12/9 | @haiderlevi (HLevi, 퍼프 글) | 5.35천 | 발송, 답장 대기 |
 
 ## 메모
 - 11/25: 글 게시 직후 X가 'Unlock more on X'(graduated access) 안내 — 새 계정이라 사람 확인 전까지 노출 제한, 팔로우하지 않은 사람에게 보내는 DM은 자동 필터링(요청함으로 감). 규칙대로 이날 새 DM 0건, 세준 확인 대기.
@@ -56,3 +59,4 @@ CIC Alex · Gaurav · Daniel (Crypto Classics) · RAVEN · AltSignals · The CEO
 - 12/2 21:08(KST): 새 답장 1(@Crypt00catalyts 유료 조건: 500달러 스테이블 + 커미션 60%). DM 3건(@0xc06,@Diamondweb_3,@ChuzzyTech). @_ZaricX(1.99만)·@tiur_eth(8.2천)는 '인증 계정만 DM 요청 가능', @moricrypto1(5.7천)은 DM 닫힘 → 못 보냄(상대 설정). 팔로우 4(@_ZaricX,@0xc06,@Diamondweb_3,@ChuzzyTech). X 경고·제한 없음.
 - 12/3 20:52(KST): 새 답장 1(@0xc06 Onur: 텔레그램 아이디 onurdefi 알려줌). DM 1건(@Coachkcrypto). @CryptosBatman(8.83만)·@Arshia972(7.6천)는 DM 닫힘, @0xKeng(2.75만)·@Cryptoinsightuk(5.37만)는 '인증 계정만 DM 요청 가능' → 못 보냄(상대 설정, X 제한 아님). 팔로우 5(@Coachkcrypto,@CryptosBatman,@0xKeng,@Cryptoinsightuk,@Arshia972)로 오늘 팔로우 한도 채워 추가 탐색 중단. X 경고·제한 없음.
 - 12/8 20:10(KST): 새 답장 0(상대방 새 메시지 없음; @Crypt00catalyts 대화의 20:04 메시지는 실무이사가 세준 승인으로 보낸 우리 답장). DM 3건(@SeniorDeFi,@sonsakripto,@2xnmore). @sheikhakash69(5.57만)는 '인증 계정만 DM 요청 가능', @Girlgym67(2.51만)는 DM 닫힘 → 못 보냄(상대 설정, X 제한 아님). 팔로우 5(@SeniorDeFi,@sonsakripto,@2xnmore,@sheikhakash69,@Girlgym67). X 경고·제한 없음.
+- 12/9 20:25(KST): 새 답장 1(@SeniorDeFi 트윗 1개 400달러 유료 게시 제안). DM 3건(@Elikrypt,@Hey_karl,@haiderlevi) → 오늘 3명 한도 채움. 팔로우 3(DM 3명). X 경고·제한 없음. 지정 브라우저 41efa2a9 'Browser 1'로 선택됨.
