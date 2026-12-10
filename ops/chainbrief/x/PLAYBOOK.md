@@ -41,6 +41,7 @@
 - 2026-12-07: 확인 못 함 — Typefully MCP 지표 도구 없음. 게시 상태: 12/6 이후 체인브리프 published 새로 0(예약 0), 12/7 10:13 Perpline P published(x.com/chainbrief_hq/status/2129745960595243176). publishing_quota used 7·remaining 3. TG via=x 가입 0(data/tg-joins.json joins 비어 있음). 2주 판정: 브리핑+TG는 게시 2건(12/1·12/2)뿐이라 '중단' 판정 보류.
 - 2026-12-08: 확인 못 함 — Typefully MCP 지표 도구 없음. 게시 상태: 12/7 이후 체인브리프 published 새로 0(예약 0), 12/8 10:13 Perpline Q는 큐에서 빠짐(게시된 것으로 보임, URL 미확인). publishing_quota used 8·remaining 2인데 Perpline R·S·T·U(12/9~12) 예약 4 → 2건 초과(T·U error 예상, 다른 직원 예약이라 미변경). TG via=x 가입 0(data/tg-joins.json joins 비어 있음).
 - 2026-12-09: 확인 못 함 — Typefully MCP 지표 도구 없음. 게시 상태: 12/9 10:13 Perpline R published(x.com/chainbrief_hq/status/2130470736070595017), 체인브리프 글 새 게시 0. publishing_quota used 9·remaining 1, Perpline S·T·U(12/10~12) 예약 3 → 2건 초과(다른 직원 예약이라 미변경). TG via=x 가입 0(data/tg-joins.json joins 비어 있음). 2주 무변동 판정: 11/26 이후 체인브리프 형식은 게시 자체가 0이라 '지표 무변동'이 아니라 '측정 불가' → 중단 없음.
+- 2026-12-10: 확인 못 함 — Typefully MCP 지표 도구 없음. 게시 상태: 12/10 10:13 Perpline S 1·2번 트윗만 게시(x.com/chainbrief_hq/status/2130833124858933259, 3번 284자 실패), 체인브리프 글 새 게시 0. publishing_quota used 9·remaining 1(S는 카운트 안 됨), Perpline T·U·V·W·X(12/11~15) 예약 5 → 4건 초과(다른 직원 예약이라 미변경). TG via=x 가입 0(data/tg-joins.json joins 비어 있음).
 
 ## 한도 대기 (11/26~)
 - ORDERS 12행(밤이사→세준): Typefully 월 한도 풀릴 때까지 X 예약을 더 쌓지 않는다. 11/26 회차 예약 0. 한도 초기화일·업그레이드 결정은 세준 대기.
@@ -91,3 +92,6 @@
 | 12/9 | 초안 | 브리핑+TG(2트윗) 12373618 갱신 — 12/9 am 브리핑 3줄(연준 결정일·점도표가 핵심 / MS 4% 가까이↑·엔비디아 10-Q 시한 / 中 11월 CPI·PPI·BOJ 12/17-18 / BTC ETF 월요일 순유입) + en.x, 한도로 미예약 | briefing en 2026-12-09-am | 12373618 |
 | 12/9 | 초안 | 뉴스(단일) — 뉴질랜드 RBNZ 25bp 인상 3.00%(10월 2.75% 4-3 동결 뒤)·이코노미스트 24명 중 16명 3월 말까지 추가 인상 | flash en 2026-12-09-1449-rbnz-hikes-ocr-to-3-00 | 12524751 |
 | 12/9 | 초안 | 실험·질문형 훅+TG 12373616 갱신 — '달러 21개월 고점, 다음은 뭐가 움직이나?' 점도표·워시 회견·엔 161·유로 1.086 | flash en 2026-12-09-1449-dollar-21-month-high-euro-yen | 12373616 |
+| 12/10 | 초안 | 브리핑+TG(2트윗) 12373618 갱신 — 12/10 am 브리핑 3줄(연준 4.00~4.25% 12-0·2027 점도표 4.6%·증시 보합·반도체 +3% / BOJ 12/17-18 1.5% 기본 시나리오 / 현물 BTC ETF 이틀 연속 순유입) + en.x, 1번 트윗 273자, 한도로 미예약 | briefing en 2026-12-10-am | 12373618 |
+| 12/10 | 초안 | 뉴스(단일) 12469405 교체 — 연준 점도표 2026년 말 4.1%·2027년 말 4.6%·근원 PCE 전망 2.7%(지난 스왑 글은 시효 지남) | flash en 2026-12-10-0843-fed-dot-plot-2027-median-4-6 | 12469405 |
+| 12/10 | 초안 | 실험·질문형 훅+TG(2트윗) 12373616 갱신 — '연준이 올렸는데 왜 엔이 밀리나?' 엔 161.1·美10년 4.96%·로이터 BOJ 이달 인상 | flash en 2026-12-10-1443-yen-161-boj-hike-poll | 12373616 |
