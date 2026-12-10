@@ -6702,6 +6702,178 @@
    "openseo": {
     "status": "월요일만 실행 — 오늘(목) 생략"
    }
+  },
+  {
+   "date": "2026-12-10",
+   "tz_note": "GA4 어제(12/10 KST), 수집 2026-12-11 금요일(08:5x KST). 사이트별 값은 페이지 호스트·경로 기준 배정(사용자는 페이지별 합이라 상한값)",
+   "total": {
+    "users_all_property": 22,
+    "sessions": 22,
+    "views": 21,
+    "gsc_clicks": 0,
+    "gsc_impr": 38,
+    "note": "GA4 전체 속성(KST 12/10): 사용자 27→22, 세션 28→22, 조회 28→21. 매출 3사업: QURATOR 0→0, Perpline 2→1(perpline.tech/ 1명), LUFT 0→0 — 표본 한 자릿수라 급증·급감 판단 대상 아님. GSC: chainbrief.app 노출 6→38(클릭 0, 평균순위 9.39, 최근 확정 전 잠정치일 수 있음), 나머지 9개 속성 0/0"
+   },
+   "sites": {
+    "chainbrief": {
+     "users": 21,
+     "sessions": 21,
+     "views": 20,
+     "gsc_clicks": 0,
+     "gsc_impr": 38,
+     "split": {
+      "en": {
+       "users": 11,
+       "sessions": 11,
+       "views": 10
+      },
+      "zh": {
+       "users": 3,
+       "sessions": 3,
+       "views": 3
+      },
+      "ko": {
+       "users": 7,
+       "sessions": 7,
+       "views": 7
+      }
+     },
+     "note": "chainbrief.app 호스트 행 합. GSC chainbrief.app 노출 38·클릭 0·평균순위 9.39, 상위 검색어는 (unknown) 37·chainflix 1(순위 95). github.io/chainbrief 속성 0/0"
+    },
+    "perpline": {
+     "users": 1,
+     "sessions": 1,
+     "views": 1,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "note": "perpline.tech/ 1명. GSC perpline.tech 0/0, github.io/perpline 0/0"
+    },
+    "luft": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "qurator": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "lifejunjun": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "yeobaek": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "blockkey": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "oriel": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    }
+   },
+   "social": {
+    "fb": {
+     "status": "미확인",
+     "note": "FB 로그인은 살아 있으나 data_query가 TRIAL_EXPIRED(Supermetrics 체험 만료 11/14, 오늘 무료 조회분은 GA4·GSC에서 소진)"
+    },
+    "ig": {
+     "status": "미확인",
+     "note": "IGI NOT_AUTHENTICATED — 세준 재연결 필요"
+    },
+    "li": {
+     "status": "미확인",
+     "note": "LIP 로그인은 살아 있으나 data_query가 TRIAL_EXPIRED(Supermetrics 체험 만료 11/14)"
+    },
+    "x": {
+     "status": "미확인",
+     "note": "보드 social에 metrics_<날짜> 문서 없음(최신 posts_20261110, 11/10 이후 기록 없음)"
+    }
+   },
+   "top": {
+    "pages": [
+     [
+      "chainbrief.app/en/market/",
+      4
+     ],
+     [
+      "chainbrief.app/",
+      2
+     ],
+     [
+      "chainbrief.app/flash/2026-12-06-2045-us-nov-cpi-preview-dec10/",
+      2
+     ]
+    ],
+    "countries": [
+     [
+      "United States",
+      18
+     ],
+     [
+      "Germany",
+      1
+     ],
+     [
+      "South Korea",
+      1
+     ],
+     [
+      "Taiwan",
+      1
+     ],
+     [
+      "Vietnam",
+      1
+     ]
+    ],
+    "sources": [
+     [
+      "(direct) / (none)",
+      19
+     ],
+     [
+      "chatgpt.com / ai-assistant",
+      2
+     ],
+     [
+      "telegram / channel",
+      1
+     ]
+    ],
+    "gsc_queries_chainbrief": [
+     [
+      "(unknown)",
+      37
+     ],
+     [
+      "chainflix",
+      1
+     ]
+    ]
+   },
+   "openseo": {
+    "status": "월요일만 실행 — 오늘(금) 생략"
+   }
   }
  ]
 }
