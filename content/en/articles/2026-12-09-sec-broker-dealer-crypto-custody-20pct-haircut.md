@@ -5,6 +5,9 @@ category: Policy
 author: Scott Park
 region: US
 summary: The SEC on Tuesday proposed rules that would let one registered broker-dealer hold stocks, tokenized securities and non-security crypto such as bitcoin for customers. Bitcoin that passes a new liquidity test would count for 80 cents on the dollar in capital; a compliant payment stablecoin, 98 cents. The 60-day comment clock has not started yet.
+image: media/articles/2026-12-09-sec-broker-dealer-crypto-custody-20pct-haircut.png
+image_alt: SEC broker-dealer proposal graphic — what $100 counts for in capital: many firms today treat crypto with no ready market as $0; bitcoin passing the new liquidity test counts as $80 (20% haircut); a GENIUS Act payment stablecoin counts as $98 (2% haircut). New Rules 15c3-6 and 15c3-6a, no SIPC cover (UCC Article 8 claim instead), comments due 60 days after Federal Register publication
+image_note: AI-made graphic (summary of article)
 ---
 
 Put $100 of bitcoin on a brokerage's balance sheet today and, for capital purposes, many firms would treat it as worth nothing. Under a plan the Securities and Exchange Commission released on Tuesday, that same $100 could count as $80. A dollar stablecoin that meets federal rules would count as $98.
