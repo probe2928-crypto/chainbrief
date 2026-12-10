@@ -331,6 +331,7 @@ ${float && (CH || TG) ? (CH ? `<a class="tg-float tg-join" href="${CH.href}" tar
 <script src="${asset("xsheet.js")}?v=${BUILD_ID}" defer></script>
 ${extraScript ? `<script src="${asset(extraScript)}?v=${BUILD_ID}" defer></script>` : ""}
 <script src="https://chainbrief.app/network.js" data-site="chainbrief" defer></script>
+<script src="${asset("partner/promo.js")}?v=${BUILD_ID}" data-site="chainbrief" data-lang="${L.code}" defer></script>
 </body>
 </html>`;
   }
