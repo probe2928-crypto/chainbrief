@@ -1,71 +1,10 @@
-{
- "at": "2026-12-10T03:30+09:00",
- "repos": [
-  {
-   "repo": "chainbrief",
-   "lastRun": "2026-12-09T13:44Z 성공 → 12-10 03:25 수동 성공",
-   "failures": [
-    "빌드 및 배포 스케줄 4.7시간 공백"
-   ],
-   "fixed": [
-    "workflow_dispatch로 재실행 성공"
-   ]
-  },
-  {
-   "repo": "perpline",
-   "lastRun": "2026-12-09T07:42Z 성공",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "luft",
-   "lastRun": "2026-12-08T10:35Z 성공",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "qurator",
-   "lastRun": "2026-12-09T14:18Z 성공",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "oriel",
-   "lastRun": "2026-12-09T11:21Z 성공",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "blockkey",
-   "lastRun": "2026-11-05T05:00Z 성공(최근 30일 push 없음)",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "lifejunjun",
-   "lastRun": "확인 불가(권한 없음)",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "yeobaek",
-   "lastRun": "확인 불가(권한 없음)",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "firstbrick",
-   "lastRun": "확인 불가(권한 없음)",
-   "failures": [],
-   "fixed": []
-  }
- ],
- "sites": [
-  {
-   "url": "chainbrief KO/EN/ZH·perpline·luft·qurator·oriel·blockkey·yeobaek·lifejunjun.com",
-   "ok": null,
-   "note": "HTTP 점검 불가(셸 프록시 403, WebFetch 권한 미응답). 대신 data 파일 존재 확인: perpline api/venues.json 3671B, luft catalog.js 24446B, qurator data/works.json 1.16MB. 속보 최신 커밋 12-09 13:44Z(KST 22:44), 약 4.7시간 전으로 12시간 기준 이내"
-  }
- ],
- "failedTasks": []
-}
+{"at":"2026-12-11T03:30:00+09:00","repos":[
+{"repo":"chainbrief","lastRun":"deploy push success 2026-12-10T13:44Z","failures":["Supabase keep-alive: 5연속 실패(12/10 15:23Z 최신, 마지막 성공 11/26)","빌드 및 배포: 마지막 성공 4.5시간 전(스케줄 cron 지연)"],"fixed":["deploy workflow_dispatch 1회 실행(in_progress )"]},
+{"repo":"perpline","lastRun":"pages success 12/10 07:42Z","failures":[],"fixed":[]},
+{"repo":"luft","lastRun":"pages success 12/08","failures":[],"fixed":[]},
+{"repo":"qurator","lastRun":"pages success 12/10 14:22Z","failures":[],"fixed":[]},
+{"repo":"oriel","lastRun":"빌드 및 배포 success 12/09","failures":[],"fixed":[]},
+{"repo":"blockkey","lastRun":"success 11/05","failures":[],"fixed":[]},
+{"repo":"lifejunjun/yeobaek/firstbrick","lastRun":"접근 불가","failures":["이 세션에 저장소 권한 없음"],"fixed":[]}],
+"sites":[{"url":"all","ok":null,"note":"샌드박스 네트워크 허용목록이 사이트 도메인을 차단해 라이브 점검 불가(미확인)"}],
+"failedTasks":[]}
