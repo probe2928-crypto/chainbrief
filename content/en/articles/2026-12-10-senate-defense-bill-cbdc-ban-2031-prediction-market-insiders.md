@@ -5,6 +5,9 @@ category: Policy
 author: Scott Park
 region: US
 summary: The Senate's $1.15 trillion defense authorization text would keep the Federal Reserve from issuing a digital dollar until June 12, 2031, five and a half months longer than current law, and would bar troops, Pentagon staff and contractors from trading swaps or futures on inside information. The House version has neither the CBDC extension nor the intelligence-agency trading curb, so both now go to negotiators.
+image: media/articles/2026-12-10-senate-defense-bill-cbdc-ban-2031-prediction-market-insiders.png
+image_alt: Senate FY2027 defense bill graphic — the digital-dollar ban, now set to end at the close of 2030, would run to June 12, 2031 under the Senate text, 163 days longer (timeline drawn to scale). Section 1053 bars troops, Pentagon staff and contractors from trading swaps or futures on material nonpublic information. The House text has neither the CBDC extension nor the intelligence-agency trading curb
+image_note: AI-made graphic (summary of article)
 ---
 
 A soldier who knows when a strike is coming could, in theory, open an account on a prediction market and bet on it. The Senate wants to make that a federal offense, and it has tucked the rule into the same bill that funds the soldier's paycheck.
