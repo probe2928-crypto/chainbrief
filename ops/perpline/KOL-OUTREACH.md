@@ -40,9 +40,9 @@ CIC Alex · Gaurav · Daniel (Crypto Classics) · RAVEN · AltSignals · The CEO
 | 12/3 | @Coachkcrypto (Coach K, 태국 푸껫) | 13.2만 | 발송, 답장 대기 |
 | 12/8 | @SeniorDeFi (Senior, 디파이 리서치) | 3.87만 | 12/8 20:25(KST) 답장: '좋아요, 먼저 홍보 글부터 하고 그다음 얘기해요. 트윗 1개에 400달러' → 유료 게시 단가 보고, 세준 결정 대기(우리 답장 안 함) |
 | 12/8 | @sonsakripto (Arkham 앰배서더) | 1.03만 | 발송, 답장 대기 |
-| 12/8 | @2xnmore | 4.57만 | 발송, 답장 대기 |
-| 12/9 | @Elikrypt (ΞLIKRYPTO, 현물·선물 설명 글) | 4.07만 | 발송, 답장 대기 |
-| 12/9 | @Hey_karl (Karl, 트레이더·'콜라보 DM') | 2.49만 | 발송, 답장 대기 |
+| 12/8 | @2xnmore | 4.57만 | 12/10 21:32(KST) 답장: '연락 고마워요, 흥미롭네요. 좀 더 자세히 알려줄 수 있나요' → 관심 표시, 세준 결정 대기(우리 답장 안 함) |
+| 12/9 | @Elikrypt (ΞLIKRYPTO, 현물·선물 설명 글) | 4.07만 | 12/9 20:50(KST) 답장: '유료 홍보는 500달러 받아요' → 유료 게시 단가 보고(형식·팔로워 국가 미언급), 세준 결정 대기(우리 답장 안 함) |
+| 12/9 | @Hey_karl (Karl, 트레이더·'콜라보 DM') | 2.49만 | 12/9 23:18(KST) 답장: '제안 고마워요. 커미션으로는 일 안 하고 고정 가격 유료 게시만 해요. 원하면 예산과 다룰 내용을 보내주면 가능한지 알려줄게요' → 커미션 거절·유료만, 단가 미제시, 세준 결정 대기(우리 답장 안 함) |
 | 12/9 | @haiderlevi (HLevi, 퍼프 글) | 5.35천 | 발송, 답장 대기 |
 
 ## 메모
@@ -60,3 +60,4 @@ CIC Alex · Gaurav · Daniel (Crypto Classics) · RAVEN · AltSignals · The CEO
 - 12/3 20:52(KST): 새 답장 1(@0xc06 Onur: 텔레그램 아이디 onurdefi 알려줌). DM 1건(@Coachkcrypto). @CryptosBatman(8.83만)·@Arshia972(7.6천)는 DM 닫힘, @0xKeng(2.75만)·@Cryptoinsightuk(5.37만)는 '인증 계정만 DM 요청 가능' → 못 보냄(상대 설정, X 제한 아님). 팔로우 5(@Coachkcrypto,@CryptosBatman,@0xKeng,@Cryptoinsightuk,@Arshia972)로 오늘 팔로우 한도 채워 추가 탐색 중단. X 경고·제한 없음.
 - 12/8 20:10(KST): 새 답장 0(상대방 새 메시지 없음; @Crypt00catalyts 대화의 20:04 메시지는 실무이사가 세준 승인으로 보낸 우리 답장). DM 3건(@SeniorDeFi,@sonsakripto,@2xnmore). @sheikhakash69(5.57만)는 '인증 계정만 DM 요청 가능', @Girlgym67(2.51만)는 DM 닫힘 → 못 보냄(상대 설정, X 제한 아님). 팔로우 5(@SeniorDeFi,@sonsakripto,@2xnmore,@sheikhakash69,@Girlgym67). X 경고·제한 없음.
 - 12/9 20:25(KST): 새 답장 1(@SeniorDeFi 트윗 1개 400달러 유료 게시 제안). DM 3건(@Elikrypt,@Hey_karl,@haiderlevi) → 오늘 3명 한도 채움. 팔로우 3(DM 3명). X 경고·제한 없음. 지정 브라우저 41efa2a9 'Browser 1'로 선택됨.
+- 12/11 16:58(KST, 12/10 회차 지연 실행): 새 답장 3(@2xnmore 관심·추가 설명 요청, @Hey_karl 커미션 거절·고정가 유료만·예산 요청, @Elikrypt 유료 홍보 500달러). 작업 지시상 답장은 세준 결정이라 우리 답장 안 함. 글·텔레그램 미러 후 DM 후보 탐색 중(후보: @DucCryptoX 3.48만, @perpsonx 9.5천, @0xbenz95 1.61만 — 모두 DM 버튼 있음, 미발송) Chrome 확장 연결 끊김 → 재연결 후 목록에 지정 기기 41efa2a9 없고 Windows 기기(b352c73f, 이름 'Browser 1')만 있어 중단. DM 0건·팔로우 0. X 경고·제한 없음.
