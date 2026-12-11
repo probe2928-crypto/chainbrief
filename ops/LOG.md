@@ -1,3 +1,4 @@
+2026-12-11 18:45 | 속보데스크 | 금 4% 급락·미 바젤Ⅲ 확정·BTC ETF 순유출 전환 · TG기여: 속보 3건×3
 2026-12-11 16:59 | X 담당 | @perplinetech 글 1: Same $200K month of market orders, two exchanges: · TG 채널 미러 O · DM 0건 · 새 답장 3(@2xnmore 관심·설명 요청, @Hey_karl 커미션 거절·고정가 유료만, @Elikrypt 유료 홍보 500달러 — 세준 결정 대기) · 팔로워 2 | 12/10 회차 지연 실행(OKX vs BTCC 수수료 계산 글) · 막힘: DM 후보 탐색 중 Chrome 확장 끊김, 재연결 목록에 지정 기기 41efa2a9(맥) 없고 Windows 기기 b352c73f가 'Browser 1' 이름으로 연결 → 지시대로 중단(DM·팔로우 0)
 2026-12-11 17:01 | X 댓글 | @perplinetech 댓글 5건(@coinglass_com,@MandoCT,@jiabtc,@yalcn_tuncayy,@Hypodrop) · 경고 없음 · 좋아요 5 · 팔로우 2(@coinglass_com,@MandoCT) · 펀딩·테이커 수수료 계산 위주, 소프트 문구 1건(@Hypodrop)
 2026-12-11 16:53 | 배트롯 · 트롯 SNS | 이번 회차 산출물: 페북 페이지 릴스 1건(봄비 「떨이요 떨이」 ddeori_1, AI 레이블 켬) https://www.facebook.com/reel/3218219125204487/ · 성과: ddeori_lip1 약 44.5시간 215회·팔로워 2 · 밴드 ❌(로그아웃)·인스타 ⏸(luft.seoul 로그인) · 12/10 두 회차 기록 없음(맥 오프라인 추정) · 필요한 도움: 밴드 재로그인·인스타 trotstage_kr 로그인·립싱크 추가 제작
