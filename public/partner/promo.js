@@ -69,20 +69,20 @@
 
   /* ---------------- copy ---------------- */
   var T = ZH ? {
-    eye: '合作伙伴 · 2026', hero: '链报 <em>×</em> 币安', heroP: '在链报读懂市场，在币安交易。新用户注册后，可在奖励中心完成任务领取新人奖励。',
-    cta: '注册币安', fine: '部分地区不可用 · 加密货币交易有风险', partner: '合作伙伴',
-    rectH: '读懂行情，<br>就去交易。', rectP: '链报读者通过合作链接注册币安。',
-    leadB: '链报 × 币安 合作伙伴', leadS: '现货与合约，一个账户全搞定。',
-    popTag: '新合作 · 链报 × 币安', popH: '链报现已与币安合作', popT: '新用户可领取<span>新人奖励</span>', later: '稍后再说',
-    pts: ['现货与合约，一个账户完成', '在奖励中心完成任务，领取新人奖励', '链报 7×24 快讯，交易前先看清市场'],
+    eye: '合作伙伴 · 2026', hero: '链报 <em>×</em> 币安', heroP: '在链报读懂市场，在币安交易。符合条件的新用户完成任务，最高可领取价值 19,800 美元的奖励券。',
+    cta: '注册币安', fine: '符合条件的新用户 · 需完成任务 · 部分地区不可用 · 交易有风险', partner: '合作伙伴',
+    rectH: '新用户最高<br>$19,800 奖励', rectP: '通过链报合作链接注册币安，完成任务领取奖励券。',
+    leadB: '链报 × 币安 合作伙伴', leadS: '新用户完成任务最高可领 $19,800 奖励券。',
+    popTag: '新合作 · 链报 × 币安', popH: '链报现已与币安合作', popT: '新用户最高可领 <span>$19,800 奖励券</span>', later: '稍后再说',
+    pts: ['首批任务最高 $100，完成认证后解锁更多', '在奖励中心完成任务并领取奖励券', '现货与合约，一个账户完成'],
     wm: 'CHAINBRIEF'
   } : {
-    eye: 'Partner · 2026', hero: 'ChainBrief <em>×</em> Binance', heroP: 'Read the market on ChainBrief. Trade it on Binance. New users can unlock welcome rewards by completing tasks in the Rewards Hub.',
-    cta: 'Join Binance', fine: 'Not available in all regions · Crypto trading involves risk', partner: 'Partner',
-    rectH: 'Trade what<br>you read.', rectP: 'ChainBrief readers can open a Binance account through our partner link.',
-    leadB: 'ChainBrief × Binance', leadS: 'Spot and futures in one account. Join through our partner link.',
-    popTag: 'New · ChainBrief × Binance', popH: 'ChainBrief is now partnered with Binance', popT: 'New to Binance? Start with <span>welcome rewards</span>.', later: 'Maybe later',
-    pts: ['Spot and futures in one account', 'Unlock welcome rewards by completing tasks in the Rewards Hub', 'Read ChainBrief’s 24/7 news before you trade'],
+    eye: 'Partner · 2026', hero: 'ChainBrief <em>×</em> Binance', heroP: 'Read the market on ChainBrief. Trade it on Binance. Eligible new users can unlock up to $19,800 in reward vouchers by completing tasks in the Rewards Hub.',
+    cta: 'Join Binance', fine: 'Eligible new users · Tasks required · Not available in all regions · Crypto trading involves risk', partner: 'Partner',
+    rectH: 'Up to $19,800<br>for new users.', rectP: 'Sign up through ChainBrief and unlock Binance reward vouchers by completing tasks.',
+    leadB: 'ChainBrief × Binance', leadS: 'New users can unlock up to $19,800 in reward vouchers.',
+    popTag: 'New · ChainBrief × Binance', popH: 'ChainBrief is now partnered with Binance', popT: 'New to Binance? Unlock up to <span>$19,800 in reward vouchers</span>.', later: 'Maybe later',
+    pts: ['First tasks pay up to $100, more after you verify your account', 'Complete tasks and claim vouchers in the Rewards Hub', 'Spot and futures in one account'],
     wm: 'CHAINBRIEF'
   };
   var lockSmall = '<div class="bnp-lock"><img class="mk" src="' + MARK + '" alt="ChainBrief" width="44" height="44"><span class="x">×</span><img class="bn" src="' + BN + '" alt="Binance" height="22"></div>';
