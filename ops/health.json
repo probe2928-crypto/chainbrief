@@ -1,10 +1,70 @@
-{"at":"2026-12-11T03:30:00+09:00","repos":[
-{"repo":"chainbrief","lastRun":"deploy push success 2026-12-10T13:44Z","failures":["Supabase keep-alive: 5연속 실패(12/10 15:23Z 최신, 마지막 성공 11/26)","빌드 및 배포: 마지막 성공 4.5시간 전(스케줄 cron 지연)"],"fixed":["deploy workflow_dispatch 1회 실행(in_progress )"]},
-{"repo":"perpline","lastRun":"pages success 12/10 07:42Z","failures":[],"fixed":[]},
-{"repo":"luft","lastRun":"pages success 12/08","failures":[],"fixed":[]},
-{"repo":"qurator","lastRun":"pages success 12/10 14:22Z","failures":[],"fixed":[]},
-{"repo":"oriel","lastRun":"빌드 및 배포 success 12/09","failures":[],"fixed":[]},
-{"repo":"blockkey","lastRun":"success 11/05","failures":[],"fixed":[]},
-{"repo":"lifejunjun/yeobaek/firstbrick","lastRun":"접근 불가","failures":["이 세션에 저장소 권한 없음"],"fixed":[]}],
-"sites":[{"url":"all","ok":null,"note":"샌드박스 네트워크 허용목록이 사이트 도메인을 차단해 라이브 점검 불가(미확인)"}],
-"failedTasks":[]}
+{
+ "at": "2026-12-12T03:35+09:00",
+ "repos": [
+  {
+   "repo": "chainbrief",
+   "lastRun": "빌드 및 배포 success (수동 실행)",
+   "failures": [
+    "Supabase keep-alive 12/04·12/07·12/10 등 연속 failure(인증 서버 응답 없음)",
+    "빌드 및 배포 스케줄 2시간 공백(마지막 성공 16:23Z)"
+   ],
+   "fixed": [
+    "빌드 및 배포 workflow_dispatch 1회 → success"
+   ]
+  },
+  {
+   "repo": "perpline",
+   "lastRun": "success",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "luft",
+   "lastRun": "success",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "qurator",
+   "lastRun": "success",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "oriel",
+   "lastRun": "success",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "blockkey",
+   "lastRun": "실행 없음(11/05 이후 push 없음)",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "lifejunjun",
+   "lastRun": "확인 불가",
+   "failures": [
+    "세션에 저장소 접근 권한 없음"
+   ],
+   "fixed": []
+  },
+  {
+   "repo": "yeobaek",
+   "lastRun": "확인 불가",
+   "failures": [
+    "세션에 저장소 접근 권한 없음"
+   ],
+   "fixed": []
+  }
+ ],
+ "sites": [
+  {
+   "url": "https://chainbrief.app/ 외 11곳",
+   "ok": null,
+   "note": "프록시 403(허용 도메인 아님) + WebFetch 권한 미응답 → 미확인"
+  }
+ ],
+ "failedTasks": []
+}
