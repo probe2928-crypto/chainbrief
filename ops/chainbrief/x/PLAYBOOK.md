@@ -43,6 +43,7 @@
 - 2026-12-09: 확인 못 함 — Typefully MCP 지표 도구 없음. 게시 상태: 12/9 10:13 Perpline R published(x.com/chainbrief_hq/status/2130470736070595017), 체인브리프 글 새 게시 0. publishing_quota used 9·remaining 1, Perpline S·T·U(12/10~12) 예약 3 → 2건 초과(다른 직원 예약이라 미변경). TG via=x 가입 0(data/tg-joins.json joins 비어 있음). 2주 무변동 판정: 11/26 이후 체인브리프 형식은 게시 자체가 0이라 '지표 무변동'이 아니라 '측정 불가' → 중단 없음.
 - 2026-12-10: 확인 못 함 — Typefully MCP 지표 도구 없음. 게시 상태: 12/10 10:13 Perpline S 1·2번 트윗만 게시(x.com/chainbrief_hq/status/2130833124858933259, 3번 284자 실패), 체인브리프 글 새 게시 0. publishing_quota used 9·remaining 1(S는 카운트 안 됨), Perpline T·U·V·W·X(12/11~15) 예약 5 → 4건 초과(다른 직원 예약이라 미변경). TG via=x 가입 0(data/tg-joins.json joins 비어 있음).
 - 2026-12-11: 확인 못 함 — Typefully MCP 지표 도구 없음. 게시 상태: 12/11 10:13 Perpline T published(x.com/chainbrief_hq/status/2131195513181733374) → **publishing_quota used 10·remaining 0(12월 소진, 리셋 2027-01-01 00:00 KST)**. 예약 중 Perpline U·V·W·X·Y(12/12~16) 5건은 전부 한도 초과 error 예상(다른 직원 예약이라 미변경). 체인브리프 글 새 게시 0. TG via=x 가입 0(data/tg-joins.json joins 비어 있음).
+- 2026-12-12: 확인 못 함 — Typefully MCP 지표 도구 없음. 게시 상태: 12/12 10:13 Perpline U 한도 초과 실패(본부순찰 14:40 메일 확인), 체인브리프 글 새 게시 0. publishing_quota used 10·remaining 0(리셋 2027-01-01 00:00 KST), 남은 Perpline 예약은 본부가 1/2~1/7로 이동. TG via=x 가입 0(data/tg-joins.json joins 비어 있음).
 
 ## 한도 대기 (11/26~)
 - ORDERS 12행(밤이사→세준): Typefully 월 한도 풀릴 때까지 X 예약을 더 쌓지 않는다. 11/26 회차 예약 0. 한도 초기화일·업그레이드 결정은 세준 대기.
@@ -100,3 +101,6 @@
 | 12/11 | 초안 | 브리핑+TG(2트윗) 12373618 갱신 — 12/11 am 브리핑 3줄(S&P -2.9%·다우 -3.1%·나스닥 -3.0%·CPI 3.7%/근원 2.9% / 코스피·BOJ 12/17-18 1.5% / BTC 동반 하락) + en.x, 1번 트윗 276자, 한도로 미예약 | briefing en 2026-12-11-am | 12373618 |
 | 12/11 | 초안 | 뉴스(단일) 12469405 교체 — S&P 종목 90%+ 하락·7,046.57·고점 대비 -9.9%·다우 -1,586.58·10년물 4.99% 터치 | flash en 2026-12-11-0849-wall-street-sinks-sp-2-9pct-dow-1587 | 12469405 |
 | 12/11 | 초안 | 실험·질문형 훅+TG(2트윗) 12373616 갱신 — '홍콩 대형 은행이 왜 프라임을 올렸나?' HSBC·SC 2023년 이후 첫 인상·HKMA 기준금리 4.5% | flash en 2026-12-11-1450-hsbc-standard-chartered-raise-hk-prime | 12373616 |
+| 12/12 | 초안 | 브리핑+TG(2트윗) 12373618 갱신 — 12/12 am 브리핑 3줄(나스닥 반등·3대 지수 주간 하락·월러/굴스비 매파 / BOJ 12/17-18 1.5% 인상 예상 / BTC 반등 못 해 연준 전 수준 아래) + en.x, 1번 트윗 278자, 한도로 미예약 | briefing en 2026-12-12-am | 12373618 |
+| 12/12 | 초안 | 뉴스(단일) 12469405 교체 — WTI 약 6% 하락 약 77달러 4개월 최저·브렌트 85달러 하회(8월 이후 처음)·에너지주 약 5%↓·항공주↑ | flash en 2026-12-12-0644-wti-crude-drops-6pct-to-about-77-four-month-low | 12469405 |
+| 12/12 | 초안 | 실험·질문형 훅+TG(2트윗) 12373616 갱신 — '세 중앙은행 이틀, 누가 인상을 건너뛰나?' ECB 2.75% 73명 전원·38명 3월 추가·BoE 목·BoJ 금 | flash en 2026-12-12-0848-ecb-thursday-hike-73-economists-unanimous | 12373616 |
