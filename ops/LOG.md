@@ -1,3 +1,4 @@
+2026-12-12 16:51 | 속보데스크 | FSOC 비은행 지정 지침 확정·BTC 현물 ETF 주간 5.7억달러 순유입 · TG기여: 속보 2건×3 (주말이라 새 소식 부족)
 2026-12-12 16:43 | Perpline 콘텐츠 | 서이오 이번 회차 산출물 — 새 가이드: Deepcoin futures fees, worked out in dollars (guides/deepcoin-futures-fees.html, perpline 3cade9a) | 타깃 검색어 'deepcoin fees' · 공식 원문으로 Deepcoin 메이커 0.04%→0.02% 사실 정정(VENUES, 링크·페이백 그대로) · IndexNow 3 URL 제출 · 막힘: OpenSEO 크레딧 28(키워드 도구 못 씀, 충전 필요 시 세준 판단)
 2026-12-12 15:12 | 텔레오 · 체인브리프 X | 예약 0(Typefully 12월 한도 used 10·remaining 0, 리셋 1/1) · 초안 3 갱신(브리핑+TG 12/12 am 12373618 · WTI 6% 급락 4개월 최저 뉴스 12469405 · 질문형 훅 '세 중앙은행 이틀'+TG 12373616) · 실험: 질문형 훅(판정 12/15, 게시 0) · 지표: 확인 못 함(Typefully 지표 도구 없음) · TG기여: x경로 가입 0
 2026-12-12 14:44 | 속보데스크 | 미 상원 임시예산안 82대 14 통과·워싱턴주 코인베이스 스테이킹 비증권 판단 · TG기여: 속보 2건×3
