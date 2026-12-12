@@ -6874,6 +6874,153 @@
    "openseo": {
     "status": "월요일만 실행 — 오늘(금) 생략"
    }
+  },
+  {
+   "date": "2026-12-11",
+   "tz_note": "GA4 어제(12/11 KST), 수집 2026-12-12 토요일(08:5x KST). 사이트별 값은 페이지 호스트·경로 기준(페이지별 합이라 상한값)",
+   "total": {
+    "users_all_property": 14,
+    "sessions": 23,
+    "views": 47,
+    "gsc_clicks": 0,
+    "gsc_impr": 2,
+    "note": "GA4 전체 속성(KST 12/11) 사용자 22→14, 세션 22→23. 매출 3사업: QURATOR 0, Perpline 1→10(페이지합, 테스트성 파라미터 방문 섞임), LUFT 0 — 표본 한 자릿수~두 자릿수 초반이라 급증 판단 대상 아님. GSC: chainbrief.app 노출 38→2(잠정치), 나머지 9개 속성 0/0"
+   },
+   "sites": {
+    "chainbrief": {
+     "users": 13,
+     "sessions": 17,
+     "views": 24,
+     "gsc_clicks": 0,
+     "gsc_impr": 2,
+     "split": {
+      "en": {
+       "users": 3,
+       "sessions": 4,
+       "views": 9
+      },
+      "zh": {
+       "users": 2,
+       "sessions": 2,
+       "views": 3
+      },
+      "ko": {
+       "users": 8,
+       "sessions": 11,
+       "views": 12
+      }
+     },
+     "note": "chainbrief.app 호스트 행 합(페이지별 합이라 사용자 상한값). GSC chainbrief.app 노출 2·클릭 0·순위 5.5 — 12/11은 잠정치일 수 있음"
+    },
+    "perpline": {
+     "users": 10,
+     "sessions": 14,
+     "views": 23,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "note": "perpline.tech 페이지별 합(상한값). ?nopop·?showpop·v=2/3 파라미터 방문이 섞여 있어 점검·테스트성 방문 가능성. GSC 0/0"
+    },
+    "luft": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "qurator": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "lifejunjun": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "yeobaek": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "blockkey": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "oriel": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    }
+   },
+   "social": {
+    "fb": {
+     "status": "미확인",
+     "note": "Supermetrics 체험 만료(11/14)로 data_query 거부 추정 — 12/9~11 동일, 이번엔 조회 안 함"
+    },
+    "ig": {
+     "status": "미확인",
+     "note": "IGI NOT_AUTHENTICATED — 세준 재연결 필요(12/12 재확인)"
+    },
+    "li": {
+     "status": "미확인",
+     "note": "Supermetrics 체험 만료(11/14)"
+    },
+    "x": {
+     "status": "미확인",
+     "note": "보드 social에 metrics_<날짜> 문서 없음(최신 posts_20261110)"
+    }
+   },
+   "top": {
+    "pages": [
+     [
+      "perpline.tech/",
+      10
+     ],
+     [
+      "chainbrief.app/articles/2026-12-10-pm-digital-asset-act-misses-regular-session/",
+      8
+     ],
+     [
+      "chainbrief.app/en/",
+      8
+     ]
+    ],
+    "countries": [
+     [
+      "South Korea",
+      10
+     ],
+     [
+      "United States",
+      4
+     ]
+    ],
+    "sources": [
+     [
+      "(direct) / (none)",
+      13
+     ],
+     [
+      "chatgpt.com / ai-assistant",
+      1
+     ]
+    ],
+    "gsc_queries_chainbrief": []
+   },
+   "openseo": {
+    "status": "월요일만 실행 — 오늘(토) 생략"
+   }
   }
  ]
 }
