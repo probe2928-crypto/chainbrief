@@ -5,6 +5,9 @@ category: Policy
 author: Scott Park
 region: US
 summary: The FDIC board approved its final GENIUS Act rule on Dec. 10, setting reserve, redemption and capital standards for stablecoins issued by subsidiaries of the state-chartered banks it supervises. With the OCC already done and the NCUA's rule at the White House, the Federal Reserve is the one federal bank regulator that has said it may miss the law's Jan. 18 start date.
+image: media/articles/2026-12-11-fdic-final-genius-rule-bank-stablecoin-subsidiaries.png
+image_alt: GENIUS Act rule status graphic — OCC final rule Oct. 21, FDIC final rule Dec. 10, NCUA rule at White House review since Dec. 4 (up to 90 days), Federal Reserve proposals from Sept. 24 with Vice Chair Bowman saying it may miss the Jan. 18, 2027 start date. Bank-owned coins need $5 million minimum capital, one-to-one reserves and payout within two business days; no deposit insurance passes through to holders
+image_note: AI-made graphic (summary of article)
 ---
 
 A community bank in Ohio or Texas that wants to issue its own dollar token now knows the price of entry: at least $5 million of capital in a separate company, a dollar of safe assets behind every coin, and a promise to pay holders back within two business days.
