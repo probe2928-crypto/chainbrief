@@ -1,3 +1,9 @@
+## 2026-12-13 새벽 점검
+- 장애 1건: 체인브리프 빌드 및 배포가 12:37Z 이후 약 5시간 45분 멈춤(15분 스케줄 실행이 GitHub에서 누락됨, 워크플로 코드 오류 아님). 03:25 수동 실행(workflow_dispatch) 1회로 복구, 성공 확인.
+- Actions 실패 0건(chainbrief·perpline·luft·qurator·oriel·blockkey). 예약 작업 FAILED 0건.
+- 라이브 사이트 14곳은 이 세션 네트워크 허용 목록 때문에 직접 못 열어 못 봄(미확인). 저장소 커밋 시각으로만 간접 확인.
+- lifejunjun·yeobaek 저장소는 이번 세션에 GitHub 권한이 없어 점검 못 함.
+
 ## 2026-12-12 새벽 점검
 - [밤새봄] 빌드 및 배포 스케줄 2시간 공백(마지막 성공 16:23Z) → 수동 실행 1회 성공(고침 1)
 - 장애: Supabase keep-alive 연속 실패(11/30~) — 세준이 Supabase 대시보드에서 Restore 필요(일시정지 의심)
