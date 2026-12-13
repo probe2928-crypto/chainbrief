@@ -5,6 +5,9 @@ category: Policy
 author: Scott Park
 region: US
 summary: A final Labor Department rule says employers that weigh six factors when picking 401(k) options are deemed to have acted prudently, whether the fund holds bonds, private equity or bitcoin. It takes effect 65 days after it appears in the Federal Register, with bitcoin down sharply and Democrats still pushing back.
+image: media/articles/2026-12-12-labor-department-401k-safe-harbor-crypto-funds.png
+image_alt: Labor Department 401(k) safe harbor graphic — a final rule released Dec. 8 deems plan sponsors prudent if they weigh six factors: performance, fees, liquidity, valuation, a benchmark and complexity. Assets in U.S. defined contribution plans at the end of June: $15 trillion in all, $10.8 trillion of it in 401(k) plans (Investment Company Institute)
+image_note: AI-made graphic (summary of article)
 ---
 An employer that wants to put a fund holding bitcoin on its 401(k) menu now has a checklist that, if followed, counts as a defense in court. The Labor Department released the final version on Tuesday, Dec. 8, and its six items are plain: performance, fees, liquidity, valuation, a performance benchmark and complexity.
 
