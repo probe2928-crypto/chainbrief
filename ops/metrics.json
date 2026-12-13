@@ -7021,6 +7021,150 @@
    "openseo": {
     "status": "월요일만 실행 — 오늘(토) 생략"
    }
+  },
+  {
+   "date": "2026-12-12",
+   "tz_note": "GA4 어제(12/12 KST), 수집 2026-12-13 일요일 08:5x KST. 오늘 Supermetrics 무료 조회분이 GA4 4회+GSC 1회에 소진돼 호스트별 재조회 불가 — 사이트 배정은 경로 추정, 사용자·세션 사이트별은 미확인",
+   "total": {
+    "users_all_property": 11,
+    "sessions": 11,
+    "views": 76,
+    "gsc_clicks": 0,
+    "gsc_impr": 3,
+    "note": "GA4 전체 속성(KST 12/12): 사용자 14→11, 세션 23→11, 조회 47→76. 조회 증가는 인도 방문자 1명이 ~62개 페이지를 1뷰씩 훑은 봇/크롤러성 패턴. 매출 3사업: Perpline 경로 64뷰(크롤 포함·실사용자 판단 불가), QURATOR 0, LUFT 0 — 표본 작아 급증·급감 판단 대상 아님. GSC 최근 확정일 12/11: 클릭 0, 노출 chainbrief.app 3(그 외 10개 속성 합 0, github.io/qurator 12/10 노출 3)"
+   },
+   "sites": {
+    "chainbrief": {
+     "users": 0,
+     "sessions": 0,
+     "views": 2,
+     "gsc_clicks": 0,
+     "gsc_impr": 3,
+     "note": "경로 추정(호스트 조회 불가): /en/flash 1·/market/ 1뷰. 사용자·세션 사이트별 분리 미확인. GSC chainbrief.app 12/11 노출 3·클릭 0·순위 5.0(잠정)"
+    },
+    "perpline": {
+     "users": 0,
+     "sessions": 0,
+     "views": 64,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "note": "경로 추정(/exchanges·/guides 등): 64뷰. 인도 단일 사용자가 약 62쪽을 1뷰씩 훑은 크롤러성 패턴 의심. 사용자·세션 분리 미확인. GSC 0/0"
+    },
+    "luft": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "note": "GA4에 luft 경로 행 없음(0으로 봄)"
+    },
+    "qurator": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "note": "GA4에 qurator 경로 행 없음(0으로 봄)"
+    },
+    "lifejunjun": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "yeobaek": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "blockkey": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "oriel": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    }
+   },
+   "social": {
+    "fb": {
+     "status": "미확인",
+     "note": "Supermetrics 체험 만료(11/14)·무료 조회 소진"
+    },
+    "ig": {
+     "status": "미확인",
+     "note": "IGI NOT_AUTHENTICATED — 세준 재연결 필요"
+    },
+    "li": {
+     "status": "미확인",
+     "note": "Supermetrics 체험 만료(11/14)"
+    },
+    "x": {
+     "status": "미확인",
+     "note": "이번 회차 보드 미조회(직전 확인: metrics_<날짜> 문서 없음)"
+    }
+   },
+   "top": {
+    "pages": [
+     [
+      "/",
+      10
+     ],
+     [
+      "/privacy.html",
+      2
+     ],
+     [
+      "/terms.html",
+      2
+     ]
+    ],
+    "countries": [
+     [
+      "India",
+      62
+     ],
+     [
+      "United States",
+      3
+     ],
+     [
+      "Iran",
+      1
+     ],
+     [
+      "Philippines",
+      1
+     ],
+     [
+      "South Korea",
+      1
+     ]
+    ],
+    "sources": [
+     [
+      "(direct) / (none)",
+      9
+     ],
+     [
+      "producthunt / (없음)",
+      3
+     ]
+    ],
+    "note": "국가는 페이지별 세션 합(India 약 62쪽 = 1명 크롤 추정). 소스는 landingPage 기준 세션: direct 9·producthunt 3(합 12, 페이지 단위 중복 가능)"
+   },
+   "openseo": {
+    "status": "월요일만 실행 — 오늘(일) 생략"
+   }
   }
  ]
 }
