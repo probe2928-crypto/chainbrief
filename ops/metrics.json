@@ -7165,6 +7165,126 @@
    "openseo": {
     "status": "월요일만 실행 — 오늘(일) 생략"
    }
+  },
+  {
+   "date": "2026-12-13",
+   "tz_note": "GA4 어제(12/13 KST), 수집 2026-12-14 월요일 09:0x KST. Supermetrics 체험 만료(11/14)에도 무료 일일 조회분으로 GA4 2회+GSC 1회 성공, FB·LI 조회 불가, IG 미연결",
+   "total": {
+    "users_rows_sum_upper": 49,
+    "sessions": 50,
+    "views": 56,
+    "gsc_clicks": 0,
+    "gsc_impr": 0,
+    "note": "GA4 전체(행 합, KST 12/13): 세션 11→50, 조회 76→56. 세션 증가의 ~29는 perpline.tech 일반 스캔 경로 1뷰씩(크롤러 의심, 12/12와 동일 패턴), 실사용자 추정은 producthunt 유입 6 + 직접 4 + chainbrief.app 약 10. 매출 3사업: Perpline 40뷰(전일 64), QURATOR 0, LUFT 0 — 표본 작아 급증·급감 판단 대상 아님. GSC 12/12(최근 가용일) 10개 속성 전부 클릭 0·노출 0(잠정, 최근 3일은 미확정)"
+   },
+   "sites": {
+    "chainbrief": {
+     "users": 10,
+     "sessions": 11,
+     "views": 16,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "note": "호스트 chainbrief.app(경로 /zh/ 계열 7쪽·영어 이슈 1·flash 1). 사용자는 행 합(비집계, 상한)"
+    },
+    "perpline": {
+     "users": 39,
+     "sessions": 39,
+     "views": 40,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "note": "호스트 perpline.tech. /?ref=producthunt 6세션·7뷰(전일 producthunt 3세션) + /about-us·/impressum·/imprint·/privacy-policy 등 일반 스캔 경로 29쪽을 1뷰씩 — 12/12 패턴과 같은 크롤러 의심(국가 미조회). 사용자는 행 합(상한)"
+    },
+    "luft": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "qurator": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "lifejunjun": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "yeobaek": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "blockkey": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "oriel": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    }
+   },
+   "social": {
+    "fb": {
+     "status": "미확인",
+     "note": "QUERY_AUTH_FAILED — Facebook Insights 로그인 풀림, 세준 재연결 필요"
+    },
+    "ig": {
+     "status": "미확인",
+     "note": "IGI가 연결 소스 목록에 없음 — 세준 재연결 필요"
+    },
+    "li": {
+     "status": "미확인",
+     "note": "Supermetrics 체험 만료(TRIAL_EXPIRED, 11/14)"
+    },
+    "x": {
+     "status": "미확인",
+     "note": "보드 social 컬렉션에 metrics_<날짜> 문서 없음(playbook·posts_1031~1110만 있음)"
+    }
+   },
+   "top": {
+    "pages": [
+     [
+      "perpline.tech/?ref=producthunt",
+      7
+     ],
+     [
+      "perpline.tech/",
+      4
+     ],
+     [
+      "chainbrief.app/",
+      4
+     ],
+     [
+      "chainbrief.app/zh/",
+      4
+     ],
+     [
+      "chainbrief.app/zh/issue/etf/",
+      3
+     ]
+    ],
+    "countries": "미조회(쿼터 아끼려 생략)",
+    "sources": "미조회(쿼터 아끼려 생략); 페이지로 본 유입 단서: ?ref=producthunt 6세션",
+    "note": "상위 페이지는 fullPageUrl 기준 조회수"
+   },
+   "openseo": {
+    "status": "월요일 실행: GSC 지난 7일(12/05~12/11) 쿼리 행 0건 — 검색 클릭·노출 사실상 없음. 사이트 점검은 크레딧 잔액 28(<100)이라 건너뜀"
+   }
   }
  ]
 }
