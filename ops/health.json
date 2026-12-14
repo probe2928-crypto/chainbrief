@@ -1,1 +1,79 @@
-{"at":"2026-12-14T03:35+09:00","repos":[{"repo":"chainbrief","lastRun":"2026-12-13T18:26Z dispatch","failures":["schedule 13:49Z 이후 중단(~4.5h)"],"fixed":["workflow_dispatch 재실행: build success"]},{"repo":"perpline","failures":[],"fixed":[]},{"repo":"luft","failures":[],"fixed":[]},{"repo":"qurator","failures":[],"fixed":[]},{"repo":"oriel","failures":[],"fixed":[]},{"repo":"blockkey","failures":[],"fixed":[]},{"repo":"lifejunjun","failures":["접근 권한 없음(점검 못 함)"],"fixed":[]},{"repo":"yeobaek","failures":["접근 권한 없음(점검 못 함)"],"fixed":[]}],"sites":[{"url":"all","ok":null,"note":"이 세션 네트워크 허용목록 밖이라 라이브 점검 못 함"}],"failedTasks":["확인한 2페이지에서는 FAILED 없음; 나머지 페이지 미확인"]}
+{
+ "at": "2026-12-15 03:35 KST",
+ "repos": [
+  {
+   "repo": "chainbrief",
+   "lastRun": "2026-12-14T18:19:44Z",
+   "failures": [
+    "회원 서버 깨우기(Supabase keep-alive) 15:39Z 실패·재실행도 실패",
+    "빌드 및 배포 마지막 성공 13:44Z(4.5시간 공백, 스케줄 미실행)"
+   ],
+   "fixed": [
+    "빌드 및 배포 수동 실행 → 성공(18:19Z)"
+   ]
+  },
+  {
+   "repo": "perpline",
+   "lastRun": "2026-12-14T07:46:29Z",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "luft",
+   "lastRun": "2026-12-11T15:24:09Z",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "qurator",
+   "lastRun": "2026-12-14T14:26:38Z",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "oriel",
+   "lastRun": "2026-12-14T01:45:01Z",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "blockkey",
+   "lastRun": "2026-11-05T05:00:49Z",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "lifejunjun",
+   "lastRun": null,
+   "failures": [
+    "이 세션에 저장소 접근권 없음"
+   ],
+   "fixed": []
+  },
+  {
+   "repo": "yeobaek",
+   "lastRun": null,
+   "failures": [
+    "이 세션에 저장소 접근권 없음"
+   ],
+   "fixed": []
+  },
+  {
+   "repo": "firstbrick",
+   "lastRun": null,
+   "failures": [
+    "Actions 조회 실패(프록시)"
+   ],
+   "fixed": []
+  }
+ ],
+ "sites": [
+  {
+   "url": "all",
+   "ok": null,
+   "note": "샌드박스 네트워크 허용 목록에 없어 라이브 점검 불가(curl 403, WebFetch 권한 미응답)"
+  }
+ ],
+ "failedTasks": [],
+ "note": "예약 작업은 enabled 목록 앞 15개만 확인, FAILED 없음. 나머지 페이지는 응답이 커서 미확인"
+}
