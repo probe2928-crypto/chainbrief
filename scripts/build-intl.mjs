@@ -119,6 +119,7 @@ const ED = {
         sUpDn: "Up · Down", sAvg: "Average change", sVol: "24h volume", sTop: "Top gainer today", coins: "{n} coins", krwMkt: "{ex} KRW market", gapNeed: "Both exchanges are needed — retrying one of them.", gapSub: "Upbit {a} · Bithumb {b}", noGap: "No meaningful gaps right now.",
         lsLoading: "Loading listing history…", lsFail: "Couldn't load prices for recent listings.", lsSub: "Listed {d} · {ex} · peak {m}" } },
     ads: {
+      pepe: { title: "The cat robot that knows when you're petting it", text: "PEPE, a companion robot from Korea's KITECH and ETRI, tells five kinds of touch apart with 95% accuracy and answers with body language.", cta: "Read the project story", short: "A cat robot that reads touch", top: "Sponsored", url: "https://chainbrief.app/en/projects/pepe-companion-robot/" },
       blockkey: { title: "AI marketing · AI development · Blockchain integration", text: "One team from diagnosis to build and operations — a technology partner for Web3 projects.", cta: "Discover BLOCKKEY", short: "AI marketing · Web3 dev", top: "Partner" },
       perpline: { title: "Your trading fees, returned.", text: "Compare fees across 11 futures exchanges and get 40–60% of your trading fees back in USDT every week.", cta: "Visit Perpline", short: "Trading fees, returned.", note: "Not available to residents of Korea or the United States.", top: "Partner" },
     },
@@ -170,6 +171,7 @@ const ED = {
         sUpDn: "上涨 · 下跌", sAvg: "平均涨跌", sVol: "24 小时成交额", sTop: "今日最大涨幅", coins: "{n} 个币种", krwMkt: "{ex} 韩元市场", gapNeed: "需要两家交易所行情 — 正在重试。", gapSub: "Upbit {a} · Bithumb {b}", noGap: "暂无明显价差。",
         lsLoading: "正在加载上币记录…", lsFail: "无法加载近期新币行情。", lsSub: "{d} 上线 · {ex} · 最高 {m}" } },
     ads: {
+      pepe: { title: "摸一摸就懂你的猫型机器人", text: "韩国生技院与 ETRI 打造的陪伴机器人 PEPE，以 95% 准确率区分 5 种触摸，并用肢体动作回应。", cta: "查看项目介绍", short: "读懂触摸的猫型机器人", top: "Sponsored", url: "https://chainbrief.app/zh/projects/pepe-companion-robot/" },
       blockkey: { title: "AI 营销 · AI 开发 · 区块链对接", text: "从诊断、搭建到运营，一个团队全程负责的 Web3 技术伙伴。", cta: "了解 BLOCKKEY", short: "AI 营销 · 开发 · 区块链", top: "Partner" },
       perpline: { title: "交易手续费，返还给你。", text: "比较 11 家合约交易所的手续费，每周以 USDT 返还 40–60% 的交易手续费。", cta: "访问 Perpline", short: "Trading fees, returned.", note: "不面向韩国及美国居民。", top: "Partner" },
     },

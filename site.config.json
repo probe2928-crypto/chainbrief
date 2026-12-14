@@ -243,16 +243,16 @@
   ],
   "ads": [
     {
-      "id": "blockkey",
-      "wordmark": "BLOCKKEY",
-      "eyebrow": "Partner",
-      "title": "AI 마케팅 · AI 개발 · 블록체인 연동",
-      "text": "진단부터 구축, 운영까지 한 팀이 맡는 기술 파트너. 블록체인 프로젝트의 마케팅과 개발을 함께 설계해요.",
-      "cta": "BLOCKKEY 알아보기",
-      "url": "https://probe2928-crypto.github.io/blockkey/",
+      "id": "pepe",
+      "wordmark": "PEPE",
+      "eyebrow": "Sponsored",
+      "title": "쓰다듬으면 알아채는 고양이 로봇",
+      "text": "생기원·ETRI가 만든 고양이형 반려로봇 '페페'. 손길 5가지를 95% 정확도로 구분하고, 표정을 읽어 몸짓으로 답해요.",
+      "cta": "프로젝트 소개 보기",
+      "url": "https://chainbrief.app/projects/pepe-companion-robot/",
       "note": "",
-      "short": "AI 마케팅 · 개발 · 블록체인",
-      "topEyebrow": "Partner"
+      "short": "손길을 읽는 고양이 로봇",
+      "topEyebrow": "Sponsored"
     },
     {
       "id": "perpline",
@@ -265,6 +265,18 @@
       "note": "해외 거주자 대상 서비스예요. 한국·미국 거주자는 이용할 수 없어요.",
       "short": "Trading fees, returned.",
       "topEyebrow": "Partner · Global only"
+    },
+    {
+      "id": "blockkey",
+      "wordmark": "BLOCKKEY",
+      "eyebrow": "Partner",
+      "title": "AI 마케팅 · AI 개발 · 블록체인 연동",
+      "text": "진단부터 구축, 운영까지 한 팀이 맡는 기술 파트너. 블록체인 프로젝트의 마케팅과 개발을 함께 설계해요.",
+      "cta": "BLOCKKEY 알아보기",
+      "url": "https://probe2928-crypto.github.io/blockkey/",
+      "note": "",
+      "short": "AI 마케팅 · 개발 · 블록체인",
+      "topEyebrow": "Partner"
     }
   ],
   "impact": {
