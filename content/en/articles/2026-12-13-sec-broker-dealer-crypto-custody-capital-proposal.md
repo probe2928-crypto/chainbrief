@@ -5,6 +5,9 @@ category: Policy
 author: Scott Park
 region: US
 summary: A Dec. 8 SEC proposal would let a single registered broker-dealer custody securities, tokenized securities and crypto that is not a security, under new reserve rules modeled on the ones that protect stock customers. Only coins that clear volume, venue and market-value tests would get a 20% capital haircut; GENIUS Act stablecoins would get 2%.
+image: media/articles/2026-12-13-sec-broker-dealer-crypto-custody-capital-proposal.png
+image_alt: SEC broker-dealer crypto proposal graphic — under the Dec. 8 proposal, GENIUS Act payment stablecoins would take a 2% net capital haircut, other non-security crypto that passes all three tests 20%, and anything that fails a test or non-GENIUS stablecoins 100%. The tests: at least three regulated spot venues, a median of $10 million a day over 30 days, and an average market value of at least $5 billion
+image_note: AI-made graphic (summary of article)
 ---
 In five years, three broker-dealers used the Securities and Exchange Commission's special-purpose route for holding crypto. The reason was simple: to take it, a firm largely had to give up holding ordinary stocks and bonds for customers. Few brokers wanted to run a business that could hold bitcoin but not Apple shares.
 
