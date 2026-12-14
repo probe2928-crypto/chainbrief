@@ -345,5 +345,19 @@
   "ko:2026-12-14-pm": 845,
   "en:2026-12-14-pm": 692,
   "zh:2026-12-14-pm": 665
+ },
+ "projPosted": {
+  "pepe-companion-robot:ko": {
+   "id": 851,
+   "at": "2026-12-14T21:44:37.323Z"
+  },
+  "pepe-companion-robot:en": {
+   "id": 701,
+   "at": "2026-12-14T21:44:37.973Z"
+  },
+  "pepe-companion-robot:zh": {
+   "id": 673,
+   "at": "2026-12-14T21:44:38.381Z"
+  }
  }
 }
