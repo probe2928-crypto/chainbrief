@@ -46,7 +46,10 @@ def overlay_static(singer, title, color, label):
     d = ImageDraw.Draw(im)
     d.rectangle((0, 120, W, 300), fill=(0, 0, 0, 150))
     text_c(d, 138, label, F(34), (255, 255, 255), stroke=3)
-    text_c(d, 190, f'{singer} 「{title}」', F(82), color, stroke=6)
+    tt, sz = f'{singer} 「{title}」', 82
+    while sz > 50 and d.textlength(tt, font=F(sz)) > W - 70:
+        sz -= 2
+    text_c(d, 190 + (82 - sz) // 2, tt, F(sz), color, stroke=6)
     d.rectangle((0, H - 170, W, H), fill=(12, 8, 10, 245))
     text_c(d, H - 140, '▶ 풀버전은 트롯스테이지 채널에서', F(46), (255, 255, 255), stroke=0)
     text_c(d, H - 78, '※ AI로 만든 가상 가수의 노래입니다', F(30), (200, 200, 200), stroke=0)
