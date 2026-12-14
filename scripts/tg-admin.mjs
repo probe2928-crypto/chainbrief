@@ -93,6 +93,27 @@ if (cmd === "fix-alphax") {
   process.exit(0);
 }
 
+// 프로젝트 소개(협찬) 글을 3채널에 사진+요약+기사 링크로 한 번씩 올린다: node scripts/tg-admin.mjs project <slug>
+if (cmd === "project") {
+  const posts = readJ(path.join(ROOT, "data/tg-project-posts.json"), {});
+  const P = posts[arg]; if (!P) { console.log("글 없음:", arg); process.exit(1); }
+  const st = readJ(STATE, {}); st.projPosted = st.projPosted || {};
+  const pre = { ko: "", en: "en/", zh: "zh/" }, btn = { ko: "기사 보기", en: "Read the story", zh: "查看介绍" };
+  for (const lang of ["ko", "en", "zh"]) {
+    const h = CH[lang]; const key = `${arg}:${lang}`;
+    if (!h || !P[lang] || st.projPosted[key]) { console.log("건너뜀", key); continue; }
+    const url = `${SITE}${pre[lang]}projects/${arg}/`;
+    try {
+      const m = await tg("sendPhoto", { chat_id: h, photo: `${SITE}projects/${arg}/square.jpg`, caption: `${P[lang]}
+
+👉 ${url}`, parse_mode: "HTML", reply_markup: { inline_keyboard: [[{ text: btn[lang], url }]] } });
+      st.projPosted[key] = { id: m.message_id, at: new Date().toISOString() }; console.log("게시", key, m.message_id);
+    } catch (e) { console.log("실패", key, e.message); }
+  }
+  fs.writeFileSync(STATE, JSON.stringify(st, null, 1));
+  process.exit(0);
+}
+
 if (cmd === "invites") {
   const inv = readJ(INVITES, {});
   for (const lang of ["ko", "en", "zh"]) {

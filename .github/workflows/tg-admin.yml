@@ -41,7 +41,7 @@ jobs:
             node scripts/tg-admin.mjs count
             if [ "$(date -u +%H)" = "00" ]; then node scripts/tg-admin.mjs brief zh; else node scripts/tg-admin.mjs brief en; fi
           else
-            case "$C" in brief-*) node scripts/tg-admin.mjs brief "${C#brief-}";; *) node scripts/tg-admin.mjs "$C";; esac
+            case "$C" in brief-*) node scripts/tg-admin.mjs brief "${C#brief-}";; project-*) node scripts/tg-admin.mjs project "${C#project-}";; *) node scripts/tg-admin.mjs "$C";; esac
             node scripts/tg-admin.mjs count
           fi
       - name: 기록 저장
