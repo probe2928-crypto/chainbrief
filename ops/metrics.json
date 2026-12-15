@@ -7285,6 +7285,141 @@
    "openseo": {
     "status": "월요일 실행: GSC 지난 7일(12/05~12/11) 쿼리 행 0건 — 검색 클릭·노출 사실상 없음. 사이트 점검은 크레딧 잔액 28(<100)이라 건너뜀"
    }
+  },
+  {
+   "date": "2026-12-14",
+   "tz_note": "GA4 어제(12/14 KST), OpenSEO(GA4·GSC 연동, 크레딧 0 소모)로 수집 2026-12-15 08:5x KST. Supermetrics 체험 만료로 data_query 일부만 성공(호스트 필터 0행, 합계 쿼리 TRIAL_EXPIRED), FB·IG·LI 조회 불가",
+   "total": {
+    "users_rows_sum_upper": 15,
+    "sessions": 17,
+    "views": 25,
+    "gsc_clicks": 0,
+    "gsc_impr": 0,
+    "note": "세션 50→17, 조회 56→25. 전일 증가분이던 perpline.tech 스캔성 경로가 사라진 영향. 매출 3사업: Perpline 1뷰(전일 40), QURATOR 0, LUFT 0 — 표본 작아 급증·급감 판단 대상 아님"
+   },
+   "sites": {
+    "luft": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "GA 호스트 행 없음(0)"
+    },
+    "qurator": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "GA 호스트 행 없음(0)"
+    },
+    "lifejunjun": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "yeobaek": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "blockkey": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "oriel": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "chainbrief": {
+     "users": 15,
+     "sessions": null,
+     "views": 24,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "note": "호스트 chainbrief.app. 유입 소스 행 합 기준 사용자 상한 15(전체), 세션은 사이트별 분리 미확인. GSC는 12/11·12/12 0(최근 3일 미확정)"
+    },
+    "perpline": {
+     "users": null,
+     "sessions": null,
+     "views": 1,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "호스트 perpline.tech '/' 1뷰만(전일 40뷰 중 29는 스캔 경로). producthunt 유입 소스 행 없음(전일 6세션). 표본 작아 판단 대상 아님"
+    }
+   },
+   "social": {
+    "fb": {
+     "status": "미확인",
+     "note": "Supermetrics 체험 만료(TRIAL_EXPIRED)"
+    },
+    "ig": {
+     "status": "미확인",
+     "note": "IGI 미연결"
+    },
+    "li": {
+     "status": "미확인",
+     "note": "Supermetrics 체험 만료"
+    },
+    "x": {
+     "status": "미확인",
+     "note": "보드 social 컬렉션에 metrics_<날짜> 문서 없음(playbook·posts_1031~1110만)"
+    }
+   },
+   "top": {
+    "pages": [
+     [
+      "chainbrief.app/",
+      5
+     ],
+     [
+      "chainbrief.app/en/flash/2026-12-14-0924-bitcoin-weekly-close-ends-nine-week-losing-streak/",
+      4
+     ],
+     [
+      "chainbrief.app/en/issue/regulation/",
+      2
+     ],
+     [
+      "chainbrief.app/zh/",
+      2
+     ],
+     [
+      "perpline.tech/",
+      1
+     ]
+    ],
+    "countries": "미조회",
+    "sources": [
+     [
+      "(direct) / (none)",
+      15
+     ],
+     [
+      "chatgpt.com / ai-assistant",
+      1
+     ],
+     [
+      "m.facebook.com / referral",
+      1
+     ]
+    ],
+    "note": "조회수 기준, 소스는 세션 수"
+   },
+   "openseo": {
+    "status": "화요일이라 점검 없음. 크레딧 잔액 28"
+   }
   }
  ]
 }
