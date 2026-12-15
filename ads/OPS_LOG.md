@@ -1,3 +1,9 @@
+## 2026-12-16 새벽 점검
+- Actions 지난 24시간 실패 0 (qurator Pages 1건 cancelled → 후속 성공), 예약 작업 FAILED 0·device_absent 0
+- Supabase keep-alive 스케줄 11/30부터 연속 실패(마지막 12/14) → Supabase 복원/비밀값은 세준 확인 필요
+- '빌드 및 배포' 스케줄 실행이 8~16시간 간격(15분 주기 아님, 마지막 성공 12/15 15:44Z) — push 빌드는 정상
+- 속보 최신 21:39 KST(12시간 이내). 라이브 사이트는 네트워크 차단(403)으로 못 봄, lifejunjun·yeobaek·firstbrick 권한 없음
+
 ## 2026-12-15 새벽 점검
 - 체인브리프 '빌드 및 배포' 4.5시간 공백(스케줄 누락) → 수동 실행으로 재가동, 성공
 - 회원 서버 keep-alive(Supabase) 실패, 재실행도 실패 → Restore 필요 의심, 세준 확인 필요
