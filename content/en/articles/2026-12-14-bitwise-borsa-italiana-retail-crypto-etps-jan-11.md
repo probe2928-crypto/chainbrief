@@ -5,6 +5,9 @@ category: Markets
 author: Scott Park
 region: EU
 summary: Borsa Italiana said Thursday that from Jan. 11, 2027 ordinary investors can buy exchange-traded products and certificates tied to crypto, as long as the underlying coins fall under MiCA. Bitwise followed on Monday with a plan to move 10 products into the retail market, subject to admission.
+image: media/articles/2026-12-14-bitwise-borsa-italiana-retail-crypto-etps-jan-11.png
+image_alt: Bitwise retail ETP fee chart — from Jan. 11, 2027 Borsa Italiana opens crypto ETPs to retail if the underlying coin falls under MiCA. Annual management fees: BTC1 0.08% from Jan. 1 (0.05% through Dec. 31), ether staking 0.65%, Solana and HYPE staking 0.85%, BTCE 2.00%. On €10,000 that is €8 versus €200 a year
+image_note: AI-made graphic (summary of article)
 ---
 For most of 2026, a saver in Milan who wanted a bitcoin product listed on the home exchange ran into a wall. Bitwise had put five crypto exchange-traded products on Borsa Italiana in February, but only on the professional segment of ETFplus, the market's listing venue for ETFs and ETPs. Retail clients who wanted the same exposure had to route orders to Frankfurt's Xetra or to Euronext in Paris and Amsterdam through brokers such as Fineco, Directa or Scalable.
 
