@@ -1,79 +1,100 @@
 {
- "at": "2026-12-15 03:35 KST",
+ "at": "2026-12-15T18:30:00Z",
  "repos": [
   {
    "repo": "chainbrief",
-   "lastRun": "2026-12-14T18:19:44Z",
+   "lastRun": "2026-12-15T15:44:31Z 빌드 및 배포 success (schedule)",
    "failures": [
-    "회원 서버 깨우기(Supabase keep-alive) 15:39Z 실패·재실행도 실패",
-    "빌드 및 배포 마지막 성공 13:44Z(4.5시간 공백, 스케줄 미실행)"
+    "Supabase keep-alive 스케줄 실패(마지막 2026-12-14T15:39Z, 11/30부터 반복) — 24h 밖, Secrets/Supabase 복원은 세준 몫"
    ],
-   "fixed": [
-    "빌드 및 배포 수동 실행 → 성공(18:19Z)"
-   ]
+   "fixed": []
   },
   {
    "repo": "perpline",
-   "lastRun": "2026-12-14T07:46:29Z",
+   "lastRun": "pages build success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "luft",
-   "lastRun": "2026-12-11T15:24:09Z",
+   "lastRun": "pages build success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "qurator",
-   "lastRun": "2026-12-14T14:26:38Z",
+   "lastRun": "pages build success (1건 cancelled, 후속 성공)",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "oriel",
-   "lastRun": "2026-12-14T01:45:01Z",
+   "lastRun": "24h 내 실행 없음",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "blockkey",
-   "lastRun": "2026-11-05T05:00:49Z",
+   "lastRun": "24h 내 실행 없음",
    "failures": [],
    "fixed": []
   },
   {
-   "repo": "lifejunjun",
-   "lastRun": null,
+   "repo": "lifejunjun/yeobaek/firstbrick",
+   "lastRun": "확인 못 함",
    "failures": [
-    "이 세션에 저장소 접근권 없음"
-   ],
-   "fixed": []
-  },
-  {
-   "repo": "yeobaek",
-   "lastRun": null,
-   "failures": [
-    "이 세션에 저장소 접근권 없음"
-   ],
-   "fixed": []
-  },
-  {
-   "repo": "firstbrick",
-   "lastRun": null,
-   "failures": [
-    "Actions 조회 실패(프록시)"
+    "이 예약 작업에 저장소 접근 권한 없음"
    ],
    "fixed": []
   }
  ],
  "sites": [
   {
-   "url": "all",
+   "url": "chainbrief.app",
    "ok": null,
-   "note": "샌드박스 네트워크 허용 목록에 없어 라이브 점검 불가(curl 403, WebFetch 권한 미응답)"
+   "note": "확인 못 함 — 이 세션 네트워크가 해당 도메인 차단(403)"
+  },
+  {
+   "url": "perpline.com",
+   "ok": null,
+   "note": "확인 못 함 — 이 세션 네트워크가 해당 도메인 차단(403)"
+  },
+  {
+   "url": "lifejunjun.com",
+   "ok": null,
+   "note": "확인 못 함 — 이 세션 네트워크가 해당 도메인 차단(403)"
+  },
+  {
+   "url": "probe2928-crypto.github.io/luft",
+   "ok": null,
+   "note": "확인 못 함 — 이 세션 네트워크가 해당 도메인 차단(403)"
+  },
+  {
+   "url": "probe2928-crypto.github.io/qurator",
+   "ok": null,
+   "note": "확인 못 함 — 이 세션 네트워크가 해당 도메인 차단(403)"
+  },
+  {
+   "url": "probe2928-crypto.github.io/oriel",
+   "ok": null,
+   "note": "확인 못 함 — 이 세션 네트워크가 해당 도메인 차단(403)"
+  },
+  {
+   "url": "probe2928-crypto.github.io/blockkey",
+   "ok": null,
+   "note": "확인 못 함 — 이 세션 네트워크가 해당 도메인 차단(403)"
+  },
+  {
+   "url": "probe2928-crypto.github.io/yeobaek",
+   "ok": null,
+   "note": "확인 못 함 — 이 세션 네트워크가 해당 도메인 차단(403)"
+  },
+  {
+   "url": "chainbrief main 저장소 기준",
+   "ok": true,
+   "note": "최신 속보 커밋 2026-12-15T12:39Z(KST 21:39), 12시간 이내"
   }
  ],
  "failedTasks": [],
- "note": "예약 작업은 enabled 목록 앞 15개만 확인, FAILED 없음. 나머지 페이지는 응답이 커서 미확인"
+ "deviceAbsent": 0
 }
