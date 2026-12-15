@@ -7420,6 +7420,141 @@
    "openseo": {
     "status": "화요일이라 점검 없음. 크레딧 잔액 28"
    }
+  },
+  {
+   "date": "2026-12-15",
+   "tz_note": "GA4 어제(12/15 KST), 수집 2026-12-16 수요일 08:5x KST. Supermetrics 체험 만료(11/14)라 무료 일일분 1회(호스트별 합계)만 성공, 상위 페이지·유입은 OpenSEO GA4(크레딧 0)로 수집. 국가·GSC 사이트별은 미조회/미확인",
+   "total": {
+    "users_rows_sum_upper": 29,
+    "sessions": 29,
+    "views": 35,
+    "gsc_clicks": 0,
+    "gsc_impr": 0,
+    "note": "세션 17→29, 조회 25→35(chainbrief.app 24→34). 증가분은 /projects/pepe-companion-robot/ 17뷰(16명)·linkedin.com 유입 5세션 영향. 매출 3사업: Perpline(github.io/perpline) 1뷰(전일 1), QURATOR 0, LUFT 0 — 표본 작아 급증·급감 판단 대상 아님. 사용자는 호스트 합(상한). GSC는 OpenSEO 연결 속성(github.io/chainbrief) 12/10~12/15 전부 0(최근 3일 미확정)"
+   },
+   "sites": {
+    "chainbrief": {
+     "users": 28,
+     "sessions": 28,
+     "views": 34,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "note": "호스트 chainbrief.app. GSC는 OpenSEO 속성 기준(chainbrief.app 도메인 속성은 미조회)"
+    },
+    "perpline": {
+     "users": 1,
+     "sessions": 1,
+     "views": 1,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "github.io/perpline/ 1뷰(호스트 probe2928-crypto.github.io 전체 1세션). perpline.tech 호스트 행 없음(0)"
+    },
+    "luft": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "GA 호스트 행 없음(0)"
+    },
+    "qurator": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "GA 호스트 행 없음(0)"
+    },
+    "lifejunjun": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "yeobaek": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "blockkey": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "oriel": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    }
+   },
+   "social": {
+    "fb": {
+     "status": "미확인",
+     "note": "Supermetrics 체험 만료(TRIAL_EXPIRED)"
+    },
+    "ig": {
+     "status": "미확인",
+     "note": "IGI 미연결"
+    },
+    "li": {
+     "status": "미확인",
+     "note": "Supermetrics 체험 만료"
+    },
+    "x": {
+     "status": "미확인",
+     "note": "보드 social 컬렉션에 metrics_<날짜> 문서 없음(playbook·posts_1031~1110만)"
+    }
+   },
+   "top": {
+    "pages": [
+     [
+      "chainbrief.app/projects/pepe-companion-robot/",
+      17
+     ],
+     [
+      "chainbrief.app/",
+      5
+     ],
+     [
+      "chainbrief.app/en/issue/",
+      3
+     ],
+     [
+      "chainbrief.app/zh/projects/pepe-companion-robot/",
+      2
+     ],
+     [
+      "chainbrief.app/(기타 8쪽 각 1뷰)",
+      8
+     ]
+    ],
+    "countries": "미조회(무료 조회 소진)",
+    "sources": [
+     [
+      "(direct) / (none)",
+      23
+     ],
+     [
+      "linkedin.com / referral",
+      5
+     ],
+     [
+      "t.co / referral",
+      1
+     ]
+    ],
+    "note": "조회수 기준, 소스는 세션 수. 채널: Direct 23·Organic Social 6"
+   },
+   "openseo": {
+    "status": "수요일이라 점검 없음"
+   }
   }
  ]
 }
