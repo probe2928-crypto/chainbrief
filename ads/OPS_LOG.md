@@ -1,3 +1,9 @@
+## 2026-12-17 새벽 점검
+- Actions 24시간 실패 0, 예약 작업 FAILED 0
+- Supabase keep-alive 12/4~12/14 연속 실패, 이후 실행 없음 → Supabase 복원/비밀값 세준 확인 필요
+- '빌드 및 배포' 스케줄 13:49Z 이후 4.5시간 공백, 18:17Z 재개·성공(GitHub cron 지연)
+- 속보 최신 12/16 22:48 KST(12시간 이내). 라이브 사이트는 프록시 403·열람 권한 미응답으로 못 봄, lifejunjun·yeobaek·firstbrick 접근권 없음
+
 ## 2026-12-16 새벽 점검
 - Actions 지난 24시간 실패 0 (qurator Pages 1건 cancelled → 후속 성공), 예약 작업 FAILED 0·device_absent 0
 - Supabase keep-alive 스케줄 11/30부터 연속 실패(마지막 12/14) → Supabase 복원/비밀값은 세준 확인 필요
