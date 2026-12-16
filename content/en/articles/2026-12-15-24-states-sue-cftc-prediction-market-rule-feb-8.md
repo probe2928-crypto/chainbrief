@@ -5,6 +5,9 @@ category: Policy
 author: Scott Park
 region: US
 summary: A bipartisan group of 24 states asked a federal court in Ohio on Monday to freeze and then throw out the CFTC's new framework for event contracts, arguing that sports bets are gambling and that a one-member commission could not adopt the rule. The same day, Massachusetts' top court ruled against Kalshi.
+image: media/articles/2026-12-15-24-states-sue-cftc-prediction-market-rule-feb-8.png
+image_alt: CFTC prediction-market rule graphic — the commission has five seats with only Chairman Selig's filled, and the states read the CEA as requiring at least three commissioners to act. The rule flags injury-only contracts, single actions by one named player, fights, officiating calls and games below the college level as likely to fail, while final scores, point margins, win-loss records, tournament advancement and player or team statistics are unlikely to be found contrary. Effective Feb. 8, 2027
+image_note: AI-made graphic (summary of article)
 ---
 Michael Selig has run the Commodity Futures Trading Commission alone for most of this year. Four of the agency's five seats are empty, so when the CFTC adopted its rule on prediction markets on Dec. 4, his was the only vote it needed.
 
