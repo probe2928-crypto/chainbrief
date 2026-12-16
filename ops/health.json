@@ -1,100 +1,65 @@
 {
- "at": "2026-12-15T18:30:00Z",
+ "at": "2026-12-17T03:25+09:00",
  "repos": [
   {
    "repo": "chainbrief",
-   "lastRun": "2026-12-15T15:44:31Z 빌드 및 배포 success (schedule)",
+   "lastRun": "2026-12-16T18:17Z 빌드 및 배포 success",
    "failures": [
-    "Supabase keep-alive 스케줄 실패(마지막 2026-12-14T15:39Z, 11/30부터 반복) — 24h 밖, Secrets/Supabase 복원은 세준 몫"
+    "supabase-keepalive 연속 실패(12/4~12/14)",
+    "빌드 및 배포 스케줄 4.5h 공백(13:49Z→18:17Z)"
    ],
    "fixed": []
   },
   {
    "repo": "perpline",
-   "lastRun": "pages build success",
+   "lastRun": "pages success 12/16 07:47Z",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "luft",
-   "lastRun": "pages build success",
+   "lastRun": "pages success 12/15 10:36Z",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "qurator",
-   "lastRun": "pages build success (1건 cancelled, 후속 성공)",
+   "lastRun": "pages success 12/16 14:25Z",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "oriel",
-   "lastRun": "24h 내 실행 없음",
+   "lastRun": "success 12/16 05:23Z",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "blockkey",
-   "lastRun": "24h 내 실행 없음",
+   "lastRun": "success 11/05",
    "failures": [],
    "fixed": []
   },
   {
-   "repo": "lifejunjun/yeobaek/firstbrick",
-   "lastRun": "확인 못 함",
+   "repo": "firstbrick/lifejunjun/yeobaek",
+   "lastRun": "접근 불가",
    "failures": [
-    "이 예약 작업에 저장소 접근 권한 없음"
+    "권한 없음/이름 변경"
    ],
    "fixed": []
   }
  ],
  "sites": [
   {
-   "url": "chainbrief.app",
+   "url": "all",
    "ok": null,
-   "note": "확인 못 함 — 이 세션 네트워크가 해당 도메인 차단(403)"
+   "note": "프록시 403·열람 권한 미응답으로 라이브 확인 못 함"
   },
   {
-   "url": "perpline.com",
-   "ok": null,
-   "note": "확인 못 함 — 이 세션 네트워크가 해당 도메인 차단(403)"
-  },
-  {
-   "url": "lifejunjun.com",
-   "ok": null,
-   "note": "확인 못 함 — 이 세션 네트워크가 해당 도메인 차단(403)"
-  },
-  {
-   "url": "probe2928-crypto.github.io/luft",
-   "ok": null,
-   "note": "확인 못 함 — 이 세션 네트워크가 해당 도메인 차단(403)"
-  },
-  {
-   "url": "probe2928-crypto.github.io/qurator",
-   "ok": null,
-   "note": "확인 못 함 — 이 세션 네트워크가 해당 도메인 차단(403)"
-  },
-  {
-   "url": "probe2928-crypto.github.io/oriel",
-   "ok": null,
-   "note": "확인 못 함 — 이 세션 네트워크가 해당 도메인 차단(403)"
-  },
-  {
-   "url": "probe2928-crypto.github.io/blockkey",
-   "ok": null,
-   "note": "확인 못 함 — 이 세션 네트워크가 해당 도메인 차단(403)"
-  },
-  {
-   "url": "probe2928-crypto.github.io/yeobaek",
-   "ok": null,
-   "note": "확인 못 함 — 이 세션 네트워크가 해당 도메인 차단(403)"
-  },
-  {
-   "url": "chainbrief main 저장소 기준",
+   "url": "chainbrief flash(저장소 기준)",
    "ok": true,
-   "note": "최신 속보 커밋 2026-12-15T12:39Z(KST 21:39), 12시간 이내"
+   "note": "KO/EN/ZH 최신 속보 12/16 22:48 KST(약 4.5h)"
   }
  ],
- "failedTasks": [],
- "deviceAbsent": 0
+ "failedTasks": []
 }
