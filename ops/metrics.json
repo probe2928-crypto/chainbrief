@@ -7707,6 +7707,147 @@
     ],
     "note": "국가·소스는 세션 수, 페이지는 조회수(호스트 합산)"
    }
+  },
+  {
+   "date": "2026-12-17",
+   "tz_note": "GA4 어제(12/17 KST), 수집 2026-12-18 금 09:0x KST. Supermetrics 체험 만료(11/14) — 무료 일일 한도로 GAWA 3쿼리(경로·국가·소스)만 성공, 호스트 분리·GSC는 한도 소진(TRIAL_EXPIRED)으로 OpenSEO GA4(호스트별 페이지, 크레딧 불필요)·OpenSEO 서치콘솔(체인브리프 github.io 속성만)로 보충. 호스트별 users·sessions는 페이지행 합(상한).",
+   "total": {
+    "users_rows_sum_upper": 21,
+    "sessions": 21,
+    "views": 22,
+    "gsc_clicks": 0,
+    "gsc_impr": 0,
+    "note": "세션 39→21(-46%), 조회 68→22(-68%). 감소분 대부분 chainbrief.app 홈(15→4뷰)·pepe-companion-robot(6→0). 매출 3사업: Perpline(perpline.tech 3세션·3뷰 + github.io/perpline 1) 전일 상한 7→4, QURATOR 1→1, LUFT 0→0 — 표본이 작아 급증·급감 판단 대상 아님. GSC: 체인브리프 github.io 속성만 확인(클릭 0·노출 0), 나머지 9개는 미확인."
+   },
+   "sites": {
+    "chainbrief": {
+     "users": 16,
+     "sessions": 16,
+     "views": 17,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "note": "호스트 chainbrief.app 페이지행 합(상한). GSC는 github.io/chainbrief 속성 0, chainbrief.app 속성 미확인"
+    },
+    "perpline": {
+     "users": 4,
+     "sessions": 4,
+     "views": 4,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "perpline.tech 3행(/ · projects.html · returns.html) + github.io/perpline/ 1. GSC 미확인"
+    },
+    "luft": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "GSC 미확인"
+    },
+    "qurator": {
+     "users": 1,
+     "sessions": 1,
+     "views": 1,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "github.io/qurator/ 1뷰. GSC 미확인"
+    },
+    "lifejunjun": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "GSC 미확인"
+    },
+    "yeobaek": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "GSC 미확인"
+    },
+    "blockkey": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "GSC 미확인"
+    },
+    "oriel": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "GSC 미확인"
+    }
+   },
+   "social": {
+    "fb": {
+     "status": "미확인",
+     "note": "Supermetrics 체험 만료로 조회 불가(이전: FB 토큰 무효)"
+    },
+    "ig": {
+     "status": "미확인",
+     "note": "Supermetrics 체험 만료로 조회 불가"
+    },
+    "li": {
+     "status": "미확인",
+     "note": "Supermetrics 체험 만료로 조회 불가"
+    },
+    "x": {
+     "status": "미확인",
+     "note": "보드 social 컬렉션 미조회(이번 회차 시간 제약) — 최신 metrics_<날짜> 없음으로 이어짐"
+    }
+   },
+   "top": {
+    "pages": [
+     [
+      "chainbrief.app/",
+      4
+     ],
+     [
+      "chainbrief.app/en/articles/2026-12-16-finra-clears-nantx-blockchain-venue-real-shares/",
+      4
+     ],
+     [
+      "chainbrief.app/flash/2026-12-16-1252-global-boe-sterling-stablecoin-final-rules/",
+      2
+     ]
+    ],
+    "countries": [
+     [
+      "United States",
+      13
+     ],
+     [
+      "China",
+      5
+     ],
+     [
+      "South Korea",
+      2
+     ],
+     [
+      "Iran",
+      1
+     ]
+    ],
+    "sources": [
+     [
+      "(direct) / (none)",
+      17
+     ],
+     [
+      "chatgpt.com / ai-assistant",
+      4
+     ]
+    ],
+    "note": "국가·소스는 세션 수, 페이지는 조회수"
+   }
   }
  ]
 }
