@@ -5,6 +5,9 @@ category: Exchanges
 author: Scott Park
 region: US
 summary: Nant Global Finance, co-founded by Los Angeles Times owner Patrick Soon-Shiong, says FINRA has approved its plan for a blockchain trading system that moves actual listed shares, not tokens that point to them. It still needs its SEC filing to take effect before a planned first-quarter start.
+image: media/articles/2026-12-16-finra-clears-nantx-blockchain-venue-real-shares.png
+image_alt: NantX versus OKXICE graphic — FINRA approved NantX's plan to trade the share itself on a blockchain subledger of the issuer's register, with real-time USD settlement, but its Form ATS-N must take effect before trading. OKXICE trades tokens entitled to broker-held shares under the SEC innovation exemption and opened Nov. 23 with six stocks; of the original 62 names, 56 issuers objected within the 30-day window
+image_note: AI-made graphic (summary of article)
 ---
 A Nasdaq-listed share traded on NantX would carry the same CUSIP number, the same vote and the same dividend as the one sitting in a brokerage account today. That is the pitch Nant Global Finance put out on Tuesday, Dec. 15, when it said the Financial Industry Regulatory Authority had approved its application to run an alternative trading system for national market system stocks on a blockchain.
 
