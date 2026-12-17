@@ -7,5 +7,3 @@ important: false
 Crypto hacks, scams and exploits have cost a record $9.6 billion this year, security firm CertiK said, with the Binance breach alone accounting for about two-thirds, or $6.4 billion.
 
 Excluding the Binance incident, losses were still up from a year earlier, CertiK said.
-
-Binance has said it will cover affected customers.
