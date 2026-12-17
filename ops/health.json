@@ -1,65 +1,62 @@
 {
- "at": "2026-12-17T03:25+09:00",
+ "at": "2026-12-18T03:30:00+09:00",
  "repos": [
   {
    "repo": "chainbrief",
-   "lastRun": "2026-12-16T18:17Z 빌드 및 배포 success",
+   "lastRun": "텔레그램 채널 운영 success 12/18 02:55 KST",
    "failures": [
-    "supabase-keepalive 연속 실패(12/4~12/14)",
-    "빌드 및 배포 스케줄 4.5h 공백(13:49Z→18:17Z)"
+    "회원 서버 깨우기(Supabase keep-alive) 12/04 이후 매번 실패 — 12/17 16:18 KST도 실패, 서버 응답 없음(일시정지/삭제 의심)",
+    "빌드 및 배포 마지막 성공 12/17 22:49 KST, 15분 크론이 22:40 이후 안 돎(5시간 가까이)"
    ],
-   "fixed": []
+   "fixed": [
+    "빌드 및 배포 수동 실행 1회(12/18 03:25) — 완료 여부는 다음 회차 확인"
+   ]
   },
   {
    "repo": "perpline",
-   "lastRun": "pages success 12/16 07:47Z",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "luft",
-   "lastRun": "pages success 12/15 10:36Z",
+   "lastRun": "pages build success 12/17 16:48 KST",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "qurator",
-   "lastRun": "pages success 12/16 14:25Z",
+   "lastRun": "pages build success 12/17 23:23 KST (cancelled 1건 후 성공)",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "luft",
+   "lastRun": "pages build success 12/15",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "oriel",
-   "lastRun": "success 12/16 05:23Z",
+   "lastRun": "빌드 및 배포 success 12/16",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "blockkey",
-   "lastRun": "success 11/05",
+   "lastRun": "빌드 및 배포 success 11/05",
    "failures": [],
    "fixed": []
   },
   {
-   "repo": "firstbrick/lifejunjun/yeobaek",
-   "lastRun": "접근 불가",
-   "failures": [
-    "권한 없음/이름 변경"
-   ],
+   "repo": "firstbrick",
+   "lastRun": "확인 못 함(프록시가 저장소 경로 거부)",
+   "failures": [],
    "fixed": []
   }
  ],
  "sites": [
   {
-   "url": "all",
+   "url": "probe2928-crypto.github.io/* , lifejunjun.com",
    "ok": null,
-   "note": "프록시 403·열람 권한 미응답으로 라이브 확인 못 함"
-  },
-  {
-   "url": "chainbrief flash(저장소 기준)",
-   "ok": true,
-   "note": "KO/EN/ZH 최신 속보 12/16 22:48 KST(약 4.5h)"
+   "note": "이번 회차 확인 못 함 — 샌드박스 네트워크가 github.io·lifejunjun.com 차단(403), WebFetch 권한 미응답. 피드 속보 시각도 미확인"
   }
  ],
- "failedTasks": []
+ "failedTasks": [],
+ "deviceAbsent": 0,
+ "notes": "예약 작업 enabled 전체 훑음, FAILED 0건. lifejunjun·yeobaek 저장소는 이 세션 권한 밖이라 Actions 점검 못 함."
 }
