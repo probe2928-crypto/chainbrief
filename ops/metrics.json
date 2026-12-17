@@ -7555,6 +7555,158 @@
    "openseo": {
     "status": "수요일이라 점검 없음"
    }
+  },
+  {
+   "date": "2026-12-16",
+   "tz_note": "GA4·GSC 어제(12/16 KST), 수집 2026-12-17 목 08:5x KST. Supermetrics 체험 만료(11/14)라 무료 일일 한도 내 GAWA·GW만 성공, 나머지는 OpenSEO GA4(크레딧 0)로 보충. 호스트별 sessions는 페이지행 합(상한, 한 세션이 여러 페이지면 중복) — 총 세션은 소스/매체·국가 합 39로 교차확인.",
+   "total": {
+    "users_rows_sum_upper": 37,
+    "sessions": 39,
+    "views": 68,
+    "gsc_clicks": 0,
+    "gsc_impr": 0,
+    "note": "세션 29→39(+34%), 조회 35→68(+94%), 사용자(activeUsers 소스합) 37. 증가분: chainbrief.app 홈(/) 15뷰·/projects/pepe-companion-robot/ 6뷰, perpline.tech 호스트 첫 행(페이지행 7세션·9뷰, producthunt 1세션 포함)·github.io/qurator 1뷰. 매출 3사업: Perpline 1→(상한)7세션, QURATOR 1뷰(전일 0), LUFT 0 — 표본이 작아 급증·급감 판단 대상 아님. GSC 8개 사이트+chainbrief.app+perpline.tech 전부 클릭 0·노출 0(12/13 chainbrief.app 클릭 1·노출 4가 최근 마지막 값)."
+   },
+   "sites": {
+    "chainbrief": {
+     "users": null,
+     "sessions": 39,
+     "views": 58,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "note": "호스트 chainbrief.app 페이지행 합. 사용자는 호스트별 미조회"
+    },
+    "perpline": {
+     "users": null,
+     "sessions": 7,
+     "views": 9,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "note": "호스트 perpline.tech(상한). github.io/perpline/ 행 0. GSC perpline.tech·github.io 모두 0"
+    },
+    "luft": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "qurator": {
+     "users": 1,
+     "sessions": 1,
+     "views": 1,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "note": "github.io/qurator/ 1세션·1뷰"
+    },
+    "lifejunjun": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "yeobaek": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "blockkey": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "oriel": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    }
+   },
+   "social": {
+    "fb": {
+     "status": "미확인",
+     "note": "Supermetrics FB 토큰 무효(Meta 세션 만료·비밀번호 변경) — 세준이 FB 연결 재인증 필요"
+    },
+    "ig": {
+     "status": "미확인",
+     "note": "IGI 미연결"
+    },
+    "li": {
+     "status": "미확인",
+     "note": "Supermetrics 체험 만료(무료 한도 소진)"
+    },
+    "x": {
+     "status": "미확인",
+     "note": "보드 social 컬렉션에 metrics_<날짜> 문서 없음(playbook·posts_1031~1110만)"
+    }
+   },
+   "top": {
+    "pages": [
+     [
+      "chainbrief.app/",
+      15
+     ],
+     [
+      "chainbrief.app/projects/pepe-companion-robot/",
+      6
+     ],
+     [
+      "chainbrief.app/(여러 쪽 각 3뷰 이하)",
+      3
+     ]
+    ],
+    "countries": [
+     [
+      "China",
+      15
+     ],
+     [
+      "United States",
+      13
+     ],
+     [
+      "South Korea",
+      9
+     ],
+     [
+      "Japan",
+      1
+     ],
+     [
+      "Vietnam",
+      1
+     ]
+    ],
+    "sources": [
+     [
+      "(direct) / (none)",
+      34
+     ],
+     [
+      "linkedin.com / referral",
+      2
+     ],
+     [
+      "chatgpt.com / ai-assistant",
+      1
+     ],
+     [
+      "producthunt",
+      1
+     ],
+     [
+      "web.telegram.org / referral",
+      1
+     ]
+    ],
+    "note": "국가·소스는 세션 수, 페이지는 조회수(호스트 합산)"
+   }
   }
  ]
 }
