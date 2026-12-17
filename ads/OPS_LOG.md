@@ -1,3 +1,9 @@
+## 2026-12-18 새벽 점검
+- Actions 24시간 실패: Supabase keep-alive 1건(12/04부터 계속 실패) 외 없음, 예약 작업 FAILED 0
+- Supabase 회원 서버 응답 없음 → 대시보드 Restore는 세준 몫
+- '빌드 및 배포' 크론이 22:40 KST 이후 5시간 가까이 안 돌아 수동 실행 1회(결과는 다음 회차 확인)
+- 라이브 사이트·속보 시각은 네트워크 차단으로 못 봄, lifejunjun·yeobaek·firstbrick 접근권 없음
+
 ## 2026-12-17 새벽 점검
 - Actions 24시간 실패 0, 예약 작업 FAILED 0
 - Supabase keep-alive 12/4~12/14 연속 실패, 이후 실행 없음 → Supabase 복원/비밀값 세준 확인 필요
