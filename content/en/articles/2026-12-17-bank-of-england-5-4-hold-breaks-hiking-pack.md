@@ -5,6 +5,9 @@ category: Markets
 author: Scott Park
 region: EU
 summary: The Bank of England left Bank Rate at 4% on Thursday by a single vote, after markets had priced a quarter-point rise. It is the first major central bank in this week's run of decisions to pause, with the ECB due within hours and the Bank of Japan on Friday.
+image: media/articles/2026-12-17-bank-of-england-5-4-hold-breaks-hiking-pack.png
+image_alt: Bank of England graphic — the MPC voted 5-4 to hold Bank Rate at 4%, with four members wanting 4.25%, after futures priced a hike at roughly 73% to 80%. Policy rates this week: Fed 4.00%-4.25% after last week's hike, BoE 4.00% held, ECB expected 2.50% to 2.75%, BOJ expected 1.5% on Friday
+image_note: AI-made graphic (summary of article)
 ---
 One vote kept Britain's borrowing costs where they were. The Bank of England's Monetary Policy Committee split 5-4 on Thursday, Dec. 17, with the majority choosing to hold Bank Rate at 4% and four members wanting a quarter-point rise to 4.25%.
 

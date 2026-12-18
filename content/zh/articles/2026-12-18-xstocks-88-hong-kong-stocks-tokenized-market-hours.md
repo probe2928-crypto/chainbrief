@@ -5,6 +5,9 @@ category: 交易所
 author: Scott Park
 region: 香港
 summary: Kraken母公司Payward旗下的xStocks推出88只代币化港股，腾讯、小米、泡泡玛特在列，每枚代币由托管的正股1比1支持。和币安全天候交易的港股代币不同，这批代币初期只在港交所开市时段交易，持有人也没有投票权。
+image: media/articles/2026-12-18-xstocks-88-hong-kong-stocks-tokenized-market-hours.png
+image_alt: xStocks港股代币图解——Payward旗下xStocks推出88只代币化港股，初期只在港交所交易时段9:30–12:00、13:00–16:00交易，一天5个半小时，美股代币则一周五天、一天24小时。每枚代币由托管正股1比1支持，持有人无投票权。腾讯代币存量约50万美元，英伟达代币约1.28亿美元
+image_note: AI 制作图卡（文章内容整理）
 ---
 
 腾讯、小米、泡泡玛特，如今在以太坊、Solana等九条公链上都有了一个“影子”。美东时间12月16日，加密交易所Kraken的母公司Payward宣布，旗下代币化股票品牌xStocks推出首批88只港股代币。它们和链上其他代币一样可以转账，但交易时钟和港交所对齐：上午9时30分到中午12时，下午1时到4时。
