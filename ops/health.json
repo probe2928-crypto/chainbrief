@@ -1,62 +1,13 @@
-{
- "at": "2026-12-18T03:30:00+09:00",
- "repos": [
-  {
-   "repo": "chainbrief",
-   "lastRun": "텔레그램 채널 운영 success 12/18 02:55 KST",
-   "failures": [
-    "회원 서버 깨우기(Supabase keep-alive) 12/04 이후 매번 실패 — 12/17 16:18 KST도 실패, 서버 응답 없음(일시정지/삭제 의심)",
-    "빌드 및 배포 마지막 성공 12/17 22:49 KST, 15분 크론이 22:40 이후 안 돎(5시간 가까이)"
-   ],
-   "fixed": [
-    "빌드 및 배포 수동 실행 1회(12/18 03:25) — 완료 여부는 다음 회차 확인"
-   ]
-  },
-  {
-   "repo": "perpline",
-   "lastRun": "pages build success 12/17 16:48 KST",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "qurator",
-   "lastRun": "pages build success 12/17 23:23 KST (cancelled 1건 후 성공)",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "luft",
-   "lastRun": "pages build success 12/15",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "oriel",
-   "lastRun": "빌드 및 배포 success 12/16",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "blockkey",
-   "lastRun": "빌드 및 배포 success 11/05",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "firstbrick",
-   "lastRun": "확인 못 함(프록시가 저장소 경로 거부)",
-   "failures": [],
-   "fixed": []
-  }
- ],
- "sites": [
-  {
-   "url": "probe2928-crypto.github.io/* , lifejunjun.com",
-   "ok": null,
-   "note": "이번 회차 확인 못 함 — 샌드박스 네트워크가 github.io·lifejunjun.com 차단(403), WebFetch 권한 미응답. 피드 속보 시각도 미확인"
-  }
- ],
- "failedTasks": [],
- "deviceAbsent": 0,
- "notes": "예약 작업 enabled 전체 훑음, FAILED 0건. lifejunjun·yeobaek 저장소는 이 세션 권한 밖이라 Actions 점검 못 함."
-}
+{"at":"2026-12-19T03:35+09:00",
+"repos":[
+{"repo":"chainbrief","lastRun":"빌드 및 배포 성공 2026-12-18T14:26Z → 4시간 멈춤 확인 후 수동 실행 50360108886 성공(18:29Z)","failures":["빌드 및 배포 schedule(*/15)이 4~6시간 간격으로만 실행됨"],"fixed":["workflow_dispatch로 수동 빌드 1회"]},
+{"repo":"perpline","lastRun":"pages build 성공 2026-12-18T07:48Z","failures":[],"fixed":[]},
+{"repo":"luft","lastRun":"pages build 성공 2026-12-18T14:30Z","failures":[],"fixed":[]},
+{"repo":"qurator","lastRun":"pages build 성공 2026-12-18T14:22Z","failures":["Docent narration 실패 2026-12-17T22:19Z (이후 00:38Z 성공으로 해결)"],"fixed":[]},
+{"repo":"oriel","lastRun":"빌드 및 배포 성공 2026-12-18T14:28Z","failures":[],"fixed":[]},
+{"repo":"blockkey","lastRun":"빌드 및 배포 성공 2026-11-05 (최근 push 없음)","failures":[],"fixed":[]},
+{"repo":"firstbrick","lastRun":"미확인(API 거부)","failures":[],"fixed":[]},
+{"repo":"lifejunjun","lastRun":"미확인(이 실행에 저장소 권한 없음)","failures":[],"fixed":[]},
+{"repo":"yeobaek","lastRun":"미확인(이 실행에 저장소 권한 없음)","failures":[],"fixed":[]}],
+"sites":[{"url":"github.io 전체·lifejunjun.com","ok":null,"note":"프록시가 도메인 차단, WebFetch 권한 미응답 — 점검 못 함(미확인)"}],
+"failedTasks":[]}
