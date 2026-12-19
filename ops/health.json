@@ -1,13 +1,84 @@
-{"at":"2026-12-19T03:35+09:00",
-"repos":[
-{"repo":"chainbrief","lastRun":"빌드 및 배포 성공 2026-12-18T14:26Z → 4시간 멈춤 확인 후 수동 실행 50360108886 성공(18:29Z)","failures":["빌드 및 배포 schedule(*/15)이 4~6시간 간격으로만 실행됨"],"fixed":["workflow_dispatch로 수동 빌드 1회"]},
-{"repo":"perpline","lastRun":"pages build 성공 2026-12-18T07:48Z","failures":[],"fixed":[]},
-{"repo":"luft","lastRun":"pages build 성공 2026-12-18T14:30Z","failures":[],"fixed":[]},
-{"repo":"qurator","lastRun":"pages build 성공 2026-12-18T14:22Z","failures":["Docent narration 실패 2026-12-17T22:19Z (이후 00:38Z 성공으로 해결)"],"fixed":[]},
-{"repo":"oriel","lastRun":"빌드 및 배포 성공 2026-12-18T14:28Z","failures":[],"fixed":[]},
-{"repo":"blockkey","lastRun":"빌드 및 배포 성공 2026-11-05 (최근 push 없음)","failures":[],"fixed":[]},
-{"repo":"firstbrick","lastRun":"미확인(API 거부)","failures":[],"fixed":[]},
-{"repo":"lifejunjun","lastRun":"미확인(이 실행에 저장소 권한 없음)","failures":[],"fixed":[]},
-{"repo":"yeobaek","lastRun":"미확인(이 실행에 저장소 권한 없음)","failures":[],"fixed":[]}],
-"sites":[{"url":"github.io 전체·lifejunjun.com","ok":null,"note":"프록시가 도메인 차단, WebFetch 권한 미응답 — 점검 못 함(미확인)"}],
-"failedTasks":[]}
+{
+ "at": "2026-12-20T03:35+09:00",
+ "repos": [
+  {
+   "repo": "chainbrief",
+   "lastRun": "빌드 및 배포 success 2026-12-19T17:49Z",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "perpline",
+   "lastRun": "pages build success 2026-12-19T07:46Z",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "luft",
+   "lastRun": "pages build success 2026-12-18T14:30Z",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "qurator",
+   "lastRun": "pages build success 2026-12-19T14:27Z",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "oriel",
+   "lastRun": "빌드 및 배포 success 2026-12-18T14:28Z",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "blockkey",
+   "lastRun": "빌드 및 배포 success 2026-11-05T05:00Z (최근 변경 없음)",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "lifejunjun",
+   "lastRun": "확인 불가",
+   "failures": [
+    "이 세션에 저장소 접근 권한 없음"
+   ],
+   "fixed": []
+  },
+  {
+   "repo": "yeobaek",
+   "lastRun": "확인 불가",
+   "failures": [
+    "이 세션에 저장소 접근 권한 없음"
+   ],
+   "fixed": []
+  },
+  {
+   "repo": "firstbrick",
+   "lastRun": "확인 불가",
+   "failures": [
+    "API 경로 거부(저장소 이름 변경 가능성)"
+   ],
+   "fixed": []
+  }
+ ],
+ "sites": [
+  {
+   "url": "chainbrief.app (KO/EN/ZH, feed.json)",
+   "ok": null,
+   "note": "확인 불가: 프록시 403(허용 도메인 아님) · WebFetch 권한 미응답. 저장소 기준 마지막 속보 커밋 2026-12-19T11:51Z(약 6.5시간 전, 야간 속보 회차 없음)"
+  },
+  {
+   "url": "perpline/luft/qurator 핵심 데이터",
+   "ok": null,
+   "note": "확인 불가(위와 같음). 저장소 파일은 존재: venues.json 3955B, catalog.js 24446B, works.json 1299400B"
+  },
+  {
+   "url": "oriel·blockkey·yeobaek Pages, lifejunjun.com",
+   "ok": null,
+   "note": "확인 불가(위와 같음)"
+  }
+ ],
+ "failedTasks": [],
+ "deviceAbsent": 0
+}
