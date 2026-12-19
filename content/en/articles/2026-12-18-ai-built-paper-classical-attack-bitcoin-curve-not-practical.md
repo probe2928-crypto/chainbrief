@@ -5,6 +5,9 @@ category: Technology
 author: Scott Park
 region: US
 summary: A Tsinghua postdoc has posted a 37-page preprint, written largely with OpenAI's Codex, that claims a faster way to solve the math behind bitcoin and ether signatures on ordinary computers. By the paper's own estimate, it is still about 8 million times slower than the best existing attack on a 256-bit key. The urgency comes from elsewhere: roughly a third of all ether already sits behind public keys anyone can read.
+image: media/articles/2026-12-18-ai-built-paper-classical-attack-bitcoin-curve-not-practical.png
+image_alt: Chart comparing operations needed to break a 256-bit elliptic-curve key: Pollard's rho at 2^128 versus the new preprint's own estimate of 2^151, about 8 million times slower. About 34.4% of ETH supply, roughly 42 million ETH, sits behind public keys already visible on-chain
+image_note: AI-made graphic (summary of this article)
 ---
 Two numbers sit at the center of this week's scare: 2 to the power of 151, and 2 to the power of 128.
 
