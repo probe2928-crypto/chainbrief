@@ -1,3 +1,8 @@
+## 2026-12-21 새벽 점검
+- Actions 실패 0건. 빌드 및 배포 스케줄 마지막 성공 12/20 14:52Z(3.6h 공백, GitHub cron 누락 추정) → 수동 실행 1회
+- 라이브 사이트 점검은 네트워크 차단으로 못 함, 저장소 기준 속보 KO/EN/ZH 모두 12시간 이내
+- 예약 작업 실패 0건
+
 ## 2026-12-20 새벽 점검
 - Actions 지난 24시간 실패 0건(chainbrief·perpline·luft·qurator·oriel·blockkey), 빌드 및 배포 마지막 성공 17:49Z(UTC)
 - 예약 작업 전 페이지 확인: FAILED 0건
