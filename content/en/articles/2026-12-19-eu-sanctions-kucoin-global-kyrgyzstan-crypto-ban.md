@@ -5,6 +5,9 @@ category: Global
 author: Scott Park
 region: EU
 summary: The EU's 22nd sanctions package bars European firms and residents from dealing with KuCoin Global, an exchange that moved $133.8 billion on-chain last year, and for the first time switches off a whole country's crypto sector. KuCoin says it was never shown the evidence and plans to sue. EU users have until Jan. 7 to get their money out.
+image: media/articles/2026-12-19-eu-sanctions-kucoin-global-kyrgyzstan-crypto-ban.png
+image_alt: Chart of KuCoin flows traced to sanctioned services by TRM Labs: $703 million in 2023, $404 million in 2024 and $775 million in 2025, well under 1% of its $133.8 billion 2025 on-chain volume. The EU's 22nd sanctions package imposes a transaction ban, not an asset freeze; EU users have until Jan. 7, when the Kyrgyz country-wide ban also applies
+image_note: AI-made graphic (summary of this article)
 ---
 European customers of KuCoin Global have 19 days left to move their coins. After Jan. 7, the wind-down window in the EU's newest Russia sanctions closes, and any company or person bound by EU law is barred from transacting with the exchange at all.
 

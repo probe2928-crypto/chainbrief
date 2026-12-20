@@ -5,6 +5,9 @@ category: 产业
 author: Scott Park
 region: 海外
 summary: 与特朗普家族相关的稳定币USD1流通量两个月里从约40.5亿美元降到约20亿美元。波场创始人孙宇晨12月18日公开劝持有人换走，理由是发行方可以随时冻结代币；World Liberty方面则坚称每枚USD1都有美债和现金等价物1比1支持。
+image: media/articles/2026-12-20-usd1-supply-halves-justin-sun-freeze-power.png
+image_alt: USD1流通市值图解——10月18日约40.5亿美元，12月18日约20亿美元（DefiLlama），两个月缩水一半；CoinGecko 12月18日报价0.9985美元，挂钩基本稳住
+image_note: AI 制作图卡（文章内容整理）
 ---
 
 10月18日，USD1的市值还有约40.5亿美元。到12月18日，DefiLlama的数据只剩20亿美元上下，两个月少了一半多。就在这一天，波场创始人孙宇晨在X上发帖，劝所有持有人尽快把USD1换成别的稳定币。
