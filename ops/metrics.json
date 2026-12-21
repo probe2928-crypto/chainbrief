@@ -8125,6 +8125,136 @@
     ],
     "note": "국가·소스는 세션 수, 페이지는 조회수"
    }
+  },
+  {
+   "date": "2026-12-20",
+   "tz_note": "GA4 어제(12/20 KST), 수집 2026-12-21 월 08:5x KST. Supermetrics 체험 만료(11/14) — 무료 일일 한도로 GAWA 3쿼리만 성공, GSC·FB·LIP는 TRIAL_EXPIRED, IGI 로그인 안 됨. GA 호스트·소스는 OpenSEO(GA4 속성 263527390, 크레딧 0)로 확인. 사용자=페이지행 합(11, 세션과 같음)",
+   "total": {
+    "users_rows_sum_upper": 11,
+    "sessions": 11,
+    "views": 11,
+    "gsc_clicks": 0,
+    "gsc_impr": 0,
+    "note": "세션 7→11(+57%), 조회 7→11(+57%), 사용자 7→11. 전부 chainbrief.app(호스트 확인). 매출 3사업: Perpline 1→0, QURATOR 1→0, LUFT 0→0 — 표본 극소, 급증·급감 판단 대상 아님. GSC: OpenSEO 체인브리프 github.io 속성 12/11~12/17 전부 클릭 0·노출 0(12/18 이후 구글 미확정), 나머지 사이트·12/20분은 미확인. 월요일 주간: 7일 검색 클릭 0·노출 0. 사이트 감사는 OpenSEO 크레딧 28(<100)이라 건너뜀."
+   },
+   "sites": {
+    "chainbrief": {
+     "users": 11,
+     "sessions": 11,
+     "views": 11,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "chainbrief.app 11세션(/ 4·/en/flash 3·그 외 4). en 5·zh 0·그 외(ko) 6"
+    },
+    "perpline": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "luft": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "qurator": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "lifejunjun": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "yeobaek": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "blockkey": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "oriel": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    }
+   },
+   "social": {
+    "fb": {
+     "status": "미확인",
+     "note": "Supermetrics TRIAL_EXPIRED(한도 소진)"
+    },
+    "ig": {
+     "status": "미확인",
+     "note": "Supermetrics IGI 인증 안 됨 — 세준 재연결 필요"
+    },
+    "li": {
+     "status": "미확인",
+     "note": "Supermetrics TRIAL_EXPIRED"
+    },
+    "x": {
+     "status": "미확인",
+     "note": "보드 social 컬렉션에 metrics_<날짜> 문서 없음"
+    }
+   },
+   "top": {
+    "pages": [
+     [
+      "chainbrief.app/",
+      4
+     ],
+     [
+      "chainbrief.app/en/flash/2026-12-19-2134-spot-bitcoin-etfs-friday-inflow-ends-outflow-run/",
+      3
+     ],
+     [
+      "chainbrief.app/en/issue/fed/",
+      1
+     ]
+    ],
+    "countries": [
+     [
+      "United States",
+      7
+     ],
+     [
+      "China",
+      2
+     ],
+     [
+      "South Korea",
+      2
+     ]
+    ],
+    "sources": [
+     [
+      "(direct) / (none)",
+      10
+     ],
+     [
+      "daum / organic",
+      1
+     ]
+    ],
+    "note": "국가·소스는 세션 수, 페이지는 조회수"
+   }
   }
  ]
 }
