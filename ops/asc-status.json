@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-19T23:57:26.352Z",
+  "at": "2026-12-21T00:31:07.324Z",
   "cmd": "status",
   "apps": [
     {
@@ -107,6 +107,14 @@
       "primaryLocale": "ko",
       "builds": [
         {
+          "id": "855d2393-9173-4e90-8caa-2308536a12b4",
+          "build": "32",
+          "version": "1.0.0",
+          "state": "VALID",
+          "uploaded": "2026-12-20T14:00:43-08:00",
+          "expired": false
+        },
+        {
           "id": "5539cf08-07af-492c-bcb2-e945346e76ec",
           "build": "31",
           "version": "1.0.0",
@@ -172,11 +180,11 @@
         }
       ],
       "latestValidBuild": {
-        "id": "5539cf08-07af-492c-bcb2-e945346e76ec",
-        "build": "31",
+        "id": "855d2393-9173-4e90-8caa-2308536a12b4",
+        "build": "32",
         "version": "1.0.0",
         "state": "VALID",
-        "uploaded": "2026-12-14T00:22:14-08:00",
+        "uploaded": "2026-12-20T14:00:43-08:00",
         "expired": false
       },
       "versions": [
@@ -198,6 +206,14 @@
       "name": "LUFT",
       "primaryLocale": "ko",
       "builds": [
+        {
+          "id": "0666dd6a-3eda-4fc2-a678-09735e113ba2",
+          "build": "32",
+          "version": "1.0.0",
+          "state": "VALID",
+          "uploaded": "2026-12-20T13:56:19-08:00",
+          "expired": false
+        },
         {
           "id": "2b664ed4-8902-428e-bf22-2bc7cbbf8370",
           "build": "31",
@@ -269,22 +285,14 @@
           "state": "VALID",
           "uploaded": "2026-10-30T19:06:56-07:00",
           "expired": false
-        },
-        {
-          "id": "fc5b151b-4524-443a-96d9-fc8e0c956970",
-          "build": "9",
-          "version": "1.0.0",
-          "state": "VALID",
-          "uploaded": "2026-10-30T19:00:07-07:00",
-          "expired": false
         }
       ],
       "latestValidBuild": {
-        "id": "2b664ed4-8902-428e-bf22-2bc7cbbf8370",
-        "build": "31",
+        "id": "0666dd6a-3eda-4fc2-a678-09735e113ba2",
+        "build": "32",
         "version": "1.0.0",
         "state": "VALID",
-        "uploaded": "2026-12-14T00:22:54-08:00",
+        "uploaded": "2026-12-20T13:56:19-08:00",
         "expired": false
       },
       "versions": [
@@ -306,6 +314,14 @@
       "name": "QURATOR — Daily Art",
       "primaryLocale": "ko",
       "builds": [
+        {
+          "id": "916241f4-0c99-4498-bf31-074719df792c",
+          "build": "32",
+          "version": "1.0.4",
+          "state": "VALID",
+          "uploaded": "2026-12-20T13:59:32-08:00",
+          "expired": false
+        },
         {
           "id": "d57a0e98-f008-4e25-bd4b-81e0209363fc",
           "build": "31",
@@ -377,22 +393,14 @@
           "state": "VALID",
           "uploaded": "2026-10-31T20:53:03-07:00",
           "expired": false
-        },
-        {
-          "id": "7afee45c-cf4c-4d8b-a118-7f97bc36b56a",
-          "build": "14",
-          "version": "1.0.0",
-          "state": "VALID",
-          "uploaded": "2026-10-31T20:39:46-07:00",
-          "expired": false
         }
       ],
       "latestValidBuild": {
-        "id": "d57a0e98-f008-4e25-bd4b-81e0209363fc",
-        "build": "31",
+        "id": "916241f4-0c99-4498-bf31-074719df792c",
+        "build": "32",
         "version": "1.0.4",
         "state": "VALID",
-        "uploaded": "2026-12-14T00:24:40-08:00",
+        "uploaded": "2026-12-20T13:59:32-08:00",
         "expired": false
       },
       "versions": [
