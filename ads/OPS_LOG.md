@@ -1,3 +1,9 @@
+## 2026-12-22 새벽 점검
+- Actions: 빌드 및 배포 정상(최근 성공 12/21 17:35Z), perpline·luft·qurator·oriel·firstbrick 정상
+- 장애 1: 회원 서버 깨우기(Supabase keep-alive) 12/4부터 6회 연속 실패 — members 프로젝트 정지/삭제 의심, 세준이 Supabase에서 Restore 필요
+- 라이브 점검 못 함(프록시가 도메인 차단). 속보 마지막 커밋 12/21 22:51 KST로 12시간 이내
+- 예약 작업 FAILED 0건 · lifejunjun·yeobaek 저장소는 접근 권한 없어 점검 불가
+
 ## 2026-12-21 새벽 점검
 - Actions 실패 0건. 빌드 및 배포 스케줄 마지막 성공 12/20 14:52Z(3.6h 공백, GitHub cron 누락 추정) → 수동 실행 1회
 - 라이브 사이트 점검은 네트워크 차단으로 못 함, 저장소 기준 속보 KO/EN/ZH 모두 12시간 이내
