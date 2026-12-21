@@ -265,7 +265,7 @@ for (const L of [ED.en, ED.zh]) {
   const IA = { groups: IG, S: IS, u, esc, lang: L.code };
   let hl = allHL.filter((h) => h.lang === (L.code === "zh" ? "zh" : "en"));
   if (L.code === "zh" && hl.length < 6) hl = [...hl, ...allHL.filter((h) => h.lang === "en")];
-  const ADS = (cfg.ads || []).map((a) => ({ ...a, ...(L.ads[a.id] || {}), topEyebrow: L.ads[a.id]?.top || a.topEyebrow, eyebrow: "Partner" }));
+  const ADS = (cfg.ads || []).filter((a) => !a.until || Date.now() <= Date.parse(a.until + "T23:59:59+09:00")).map((a) => ({ ...a, ...(L.ads[a.id] || {}), topEyebrow: L.ads[a.id]?.top || a.topEyebrow, eyebrow: "Partner" }));
 
   const langSwitch = (active) => `<span class="langs" aria-label="Language">${LANGS.map(([c, lab, pre]) => {
     const path = SHARED_PAGES.includes(active) ? active : "";

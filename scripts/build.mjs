@@ -257,7 +257,8 @@ const sentiment = `<section class="block">
     <div><small>BTC 도미넌스</small><strong class="num" id="btcDom">—</strong></div>
   </div>
 </section>`;
-const ADS = cfg.ads || [];
+const adLive = (a) => !a.until || Date.now() <= Date.parse(a.until + "T23:59:59+09:00");
+const ADS = (cfg.ads || []).filter(adLive);
 const adCard = (ad, cls = "") => `<a class="ad ${cls}" data-ad="${esc(ad.id)}" href="${esc(ad.url)}" target="_blank" rel="noopener sponsored">
   <span class="ad-eye"><span>${esc(ad.eyebrow || "Partner")}</span><span>AD</span></span>
   <span class="ad-wm">${esc(ad.wordmark)}</span>
@@ -898,7 +899,7 @@ if (SITE_URL) {
 } else write("robots.txt", "User-agent: *\nAllow: /\n");
 const PUBLIC_ORIGIN = SITE_URL || "https://probe2928-crypto.github.io";
 writeAppFeed({ write, lang: "ko", flashes, articles, markdown, now: NOW, link: (p) => PUBLIC_ORIGIN + u(p), artOf: (a, i) => ART[a.category] || ART_POOL[i % ART_POOL.length] });
-write("api/config.json", JSON.stringify({ updated: NOW.toISOString(), artV: ART_V, telegram: cfg.telegram, email: cfg.email || "", coins: cfg.coins, ads: (cfg.ads || []).map(({ id, wordmark, url, title, short, text, cta, note }) => ({ id, wordmark, url, title, short, text, cta, note })) }));
+write("api/config.json", JSON.stringify({ updated: NOW.toISOString(), artV: ART_V, telegram: cfg.telegram, email: cfg.email || "", coins: cfg.coins, ads: (cfg.ads || []).filter(adLive).map(({ id, wordmark, url, title, short, text, cta, note }) => ({ id, wordmark, url, title, short, text, cta, note })) }));
 write("listings.json", JSON.stringify(lsItems.slice(0, 200).map(({ date, ...i }) => i)));
 write("global-listings.json", JSON.stringify({ updatedAt: globalLs?.updatedAt || null, items: (globalLs?.items || []).filter((i) => !NON_COIN.test(i.title)).slice(0, 80) }));
 write("manifest.webmanifest", JSON.stringify({
