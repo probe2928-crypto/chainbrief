@@ -5,6 +5,9 @@ category: Policy
 author: Scott Park
 region: US
 summary: From Jan. 1, 2027, Coinbase will hold back 24% of crypto sale proceeds for the IRS, or block the sale outright, for US customers without verified tax paperwork. The tax is taken from the whole sale amount, not the profit, which is why a $10,000 sale made at a loss can still leave $2,400 with the IRS until a return is filed in 2028.
+image: media/articles/2026-12-20-coinbase-24-percent-backup-withholding-jan-1-2027.png
+image_alt: Graphic on Coinbase backup withholding from Jan. 1, 2027. On a $10,000 bitcoin sale without a verified W-9, $2,400 goes to the IRS and $7,600 is left for the seller, even if the coins cost $15,000. The money can come back in 2028 as a credit on the 2027 return
+image_note: AI-made graphic based on this article
 ---
 Sell $10,000 of bitcoin on Coinbase in the first days of January without a verified tax form on file, and $2,400 of it could go straight to the Internal Revenue Service. That holds even if the coins cost you $15,000 and the sale locked in a loss.
 

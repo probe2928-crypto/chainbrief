@@ -5,6 +5,9 @@ category: 技术
 author: Scott Park
 region: 新加坡
 summary: 美国联邦调查局12月17日点名虚构公司CITA Lab，称它由朝鲜黑客组织TraderTraitor操作。币安随后向彭博确认，10月底63亿美元被盗案的突破口就是这家公司。它自称设在新加坡，商业登记册上却没有它，网站代码里的地址指向一处组屋，现场找不到对应单位。
+image: media/articles/2026-12-21-cita-lab-fake-singapore-firm-binance-hack.png
+image_alt: CITA Lab与币安失窃案图解——脉脉私信、两轮面试、藏有恶意软件的编程题、钱包团队两人中招；10月29日不到一小时约63亿美元被搬走
+image_note: AI 制作图卡（文章内容整理）
 ---
 
 CITA Lab的网站代码里留着一个新加坡地址。彭博记者12月初找上门，那里是一片楼龄45年的组屋，没有一个单位对得上。
