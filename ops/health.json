@@ -1,74 +1,72 @@
 {
- "at": "2026-12-21T18:25:34Z",
+ "at": "2026-12-23T03:25+09:00",
  "repos": [
   {
    "repo": "chainbrief",
-   "lastRun": "빌드 및 배포 성공 2026-12-21T17:35Z (22회/24h)",
+   "lastRun": "2026-12-22T13:44:53Z 성공 (이후 스케줄 공백 4.6h)",
    "failures": [
-    "회원 서버 깨우기(Supabase keep-alive) 12/21 07:16Z 실패 — 12/4부터 월·목 6회 연속 실패, Supabase members 프로젝트 정지/삭제 의심(세준 Restore 필요)"
+    "빌드 및 배포 스케줄 공백(마지막 성공 4.6h 전, GitHub cron 지연 추정)",
+    "회원 서버 깨우기(Supabase keep-alive) 12/21 마지막 실패 — 인증 서버·REST 요청 단계"
    ],
-   "fixed": []
+   "fixed": [
+    "빌드 및 배포 수동 실행 1회(workflow_dispatch)"
+   ]
   },
   {
    "repo": "perpline",
-   "lastRun": "pages build 성공 2026-12-21T14:49Z",
+   "lastRun": "2026-12-22T07:47Z 성공",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "luft",
-   "lastRun": "pages build 성공 2026-12-21T14:33Z",
+   "lastRun": "2026-12-22T10:35Z 성공",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "qurator",
-   "lastRun": "pages build 성공 2026-12-21T14:21Z (취소 1건은 이후 성공)",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "firstbrick",
-   "lastRun": "빌드 및 배포 성공 2026-12-21T06:01Z",
+   "lastRun": "2026-12-22T14:24Z 성공",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "oriel",
-   "lastRun": "빌드 및 배포 성공 2026-12-21T06:01Z",
+   "lastRun": "2026-12-21T06:01Z 성공",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "firstbrick",
+   "lastRun": "2026-12-21T06:01Z 성공",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "blockkey",
-   "lastRun": "24h 실행 없음",
+   "lastRun": "2026-11-05 성공(24h 내 실행 없음)",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "lifejunjun",
-   "lastRun": "점검 불가",
-   "failures": [
-    "이 예약 작업에 저장소 접근 권한 없음"
-   ],
+   "lastRun": "점검 불가(세션에 저장소 권한 없음)",
+   "failures": [],
    "fixed": []
   },
   {
    "repo": "yeobaek",
-   "lastRun": "점검 불가",
-   "failures": [
-    "이 예약 작업에 저장소 접근 권한 없음"
-   ],
+   "lastRun": "점검 불가(세션에 저장소 권한 없음)",
+   "failures": [],
    "fixed": []
   }
  ],
  "sites": [
   {
-   "url": "(11개 전체: chainbrief KO/EN/ZH·feed.json, perpline, luft, qurator, oriel, blockkey, yeobaek, lifejunjun.com)",
+   "url": "chainbrief.app, probe2928-crypto.github.io/*, perpline.com, lifejunjun.com",
    "ok": null,
-   "note": "확인 못 함 — 프록시가 도메인 차단(403), 웹 읽기 도구는 권한 미응답으로 거절. 우회 안 함. 간접 확인: chainbrief 속보 마지막 커밋 12/21 13:51Z(속보데스크 22:51 KST, 12시간 이내), 배포 성공"
+   "note": "프록시가 도메인 403 차단 — 라이브 점검 불가. 저장소 기준 KO/EN/ZH 속보 최신 22:44 KST(약 4.6h 전, 12h 이내)"
   }
  ],
- "failedTasks": [],
- "notes": "예약 작업 enabled 전수 확인 결과 FAILED 0건. CoinW 텔레그램 KOL 섭외(trig_01Y5rFUCCLC9DXCdE6w9TsVk)는 12/21 04:37 발사 후 PENDING 유지(FAILED 아님). device_absent 0건."
+ "failedTasks": []
 }
