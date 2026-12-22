@@ -5,6 +5,9 @@ category: Policy
 author: Scott Park
 region: US
 summary: A 50-47 Senate vote early Sunday filled two seats at the SEC and two at the CFTC, which has run on one commissioner for more than a year. The new members inherit a stack of unfinished crypto rules, and a lawsuit that turns partly on how many people were in the room.
+image: media/articles/2026-12-21-sec-cftc-four-commissioners-crypto-votes.png
+image_alt: Graphic of seats after the Dec. 20 Senate vote (50-47). SEC goes from 2 to 4 commissioners, split 3 Republicans to 1 Democrat, with one seat empty. CFTC goes from 1 to 3, split 2 to 1, with two seats empty
+image_note: AI-made graphic based on this article
 ---
 At 12:46 a.m. on Sunday, Dec. 20, the Senate approved 103 nominations with a single roll call. Four of the names on that list will decide how much of Washington's crypto rulebook gets finished in 2027.
 
