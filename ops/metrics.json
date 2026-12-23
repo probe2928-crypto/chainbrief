@@ -8363,6 +8363,111 @@
      "producthunt/referral": 1
     }
    }
+  },
+  {
+   "date": "2026-12-22",
+   "tz_note": "GA4 어제(12/22 KST), 수집 2026-12-23 수. Supermetrics 체험 만료(11/14) — GAWA 무료 한도 쿼리 1건 성공(세션·국가·소스), 나머지 TRIAL_EXPIRED/빈 결과. 호스트 구분은 OpenSEO(GA4 263527390, channel=all). 사용자=호스트별 activeUsers 행 합",
+   "total": {
+    "users": 11,
+    "sessions": 11,
+    "views": 12,
+    "gsc_clicks": null,
+    "gsc_impr": null,
+    "note": "세션 20→11(-45%), 조회 24→12(-50%), 사용자 19→11. 전일 12/19 ETF 글 6조회 효과가 빠진 것. 매출 3사업: Perpline 8→3조회, QURATOR 0, LUFT 0 — 표본 극소, 급증·급감 판단 대상 아님. 국가 US 7·KR 3·HK 1, 유입 전부 direct 11세션. GSC 미확인(Supermetrics 만료, OpenSEO 체인브리프 github.io 속성 12/19까지 행 0). 사이트 감사는 월요일 전용이라 건너뜀(OpenSEO 크레딧 28<100)"
+   },
+   "sites": {
+    "chainbrief": {
+     "users": 9,
+     "sessions": null,
+     "views": 9,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "chainbrief.app, 홈 2·영문 flash/기사 4·중문 flash 1·한국어 flash 1·market·privacy 각 1조회; 세션은 호스트 분리 불가라 미확인"
+    },
+    "perpline": {
+     "users": 2,
+     "sessions": null,
+     "views": 3,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "perpline.tech / 2조회·/xmas/ 1조회"
+    },
+    "luft": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "qurator": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "lifejunjun": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "yeobaek": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "blockkey": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "oriel": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    }
+   },
+   "social": {
+    "fb": {
+     "status": "미확인",
+     "note": "Supermetrics TRIAL_EXPIRED"
+    },
+    "ig": {
+     "status": "미확인",
+     "note": "Supermetrics 체험 만료·로그인 풀림 — 세준 재연결/구독 필요"
+    },
+    "li": {
+     "status": "미확인",
+     "note": "Supermetrics TRIAL_EXPIRED"
+    },
+    "x": {
+     "status": "미확인",
+     "note": "이번 회차 보드 social 컬렉션 미조회"
+    }
+   },
+   "top": {
+    "pages": [
+     "chainbrief.app / 2조회",
+     "perpline.tech / 2조회",
+     "chainbrief.app /en/articles/2026-11-10-nyse-avalanche-tokenized-stock-settlement/ 1조회"
+    ],
+    "countries": {
+     "US": 7,
+     "KR": 3,
+     "HK": 1
+    },
+    "sources": {
+     "(direct)/(none)": 11
+    }
+   }
   }
  ]
 }
