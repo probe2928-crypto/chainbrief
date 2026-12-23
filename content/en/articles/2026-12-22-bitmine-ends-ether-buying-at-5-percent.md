@@ -5,6 +5,9 @@ category: Industry
 author: Scott Park
 region: US
 summary: After 76 straight weeks of purchases, the largest corporate holder of ether says it is done buying. It owns one of every 20 tokens, staked most of them, and now has to explain what a treasury company does once the treasury is full.
+image: media/articles/2026-12-22-bitmine-ends-ether-buying-at-5-percent.png
+image_alt: Graphic of Bitmine's ether stack. Cost about $20 billion versus value now about $9 billion, leaving an unrealized loss of about $11 billion. Holdings 6,115,953 ETH, about 5% of supply
+image_note: AI-made graphic based on this article
 ---
 For 76 weeks in a row, Bitmine Immersion Technologies told the market on Monday morning how much more ether it had bought. This Monday's number was 6,548 tokens, roughly $10 million worth. Chairman Tom Lee says it was the last one.
 

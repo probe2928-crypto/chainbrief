@@ -4,6 +4,11 @@ date: 2026-12-23T12:53:00+09:00
 category: 거래소
 author: 스캇 박
 summary: 업비트 싱가포르가 21일 비트코인 등 5종의 무기한 선물을 가상 화폐로 연습하는 모의거래 서비스를 열었다. 국내에서는 허용되지 않는 상품이다. 회사는 교육용이며 실제 선물 출시는 정하지 않았다고 했다.
+image: media/articles/2026-12-23-pm-upbit-singapore-perp-futures-simulator.png
+image_alt: 업비트 싱가포르 무기한 선물 모의거래 그래픽 — 1만 UUSD·5배 레버리지·5종목, 해외 3사 11월 파생상품 거래액 막대(바이낸스 1조8920억달러 현물의 8.3배, OKX 7043억달러 약 12배, 바이비트 4023억달러 약 6배)
+image_note: AI 제작 그래픽(기사 내용 정리)
+video: media/videos/2026-12-23-pm-upbit-singapore-perp-futures-simulator.mp4
+video_note: AI 제작 영상 · 체인브리프
 ---
 업비트 싱가포르 계정이 있으면 21일부터 가입 절차 없이 1만 UUSD를 받는다. 입금도 출금도 환전도 안 되는 연습용 단위다. 이 돈으로 비트코인 무기한 선물을 5배 레버리지로 사고팔 수 있다.
 

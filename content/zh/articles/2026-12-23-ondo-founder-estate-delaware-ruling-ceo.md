@@ -5,6 +5,9 @@ category: 产业
 author: Scott Park
 region: 海外
 summary: 特拉华州衡平法院12月18日裁定，Ondo Finance已故创始人内特·奥尔曼的母亲凯瑟琳自任CEO有效。但9月的维持现状令仍在，代理CEO暂时不变。ONDO随后一天跌约16%，遗产还要在明年2月面对可能超过5亿美元的税单。
+image: media/articles/2026-12-23-ondo-founder-estate-delaware-ruling-ceo.png
+image_alt: Ondo遗产案图解——ONDO价格：创始人去世时0.44美元、六个月后约0.28美元、周一约0.18美元、周二约0.15美元；12月18日特拉华裁定母亲自任CEO有效，维持现状令仍在
+image_note: AI 制作图卡（文章内容整理）
 ---
 
 今年5月，Ondo Finance创始人内特·奥尔曼（Nathan Allman）突然离世，年仅32岁，没有留下签了字的遗嘱。他身后留下的遗产按去世时每枚0.44美元的ONDO计算约值11亿美元，其中大部分是ONDO代币。七个月后，这家做资产代币化的公司由谁说了算，终于有了第一份法院答案。
