@@ -1,0 +1,35 @@
+{
+  "appId": "com.chainbrief.app",
+  "appName": "CHAINBRIEF",
+  "webDir": "www",
+  "backgroundColor": "#0A0A0A",
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "launchAutoHide": false,
+      "backgroundColor": "#0A0A0A",
+      "showSpinner": false,
+      "androidScaleType": "CENTER_CROP"
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#0A0A0A"
+    },
+    "SystemBars": {
+      "insetsHandling": "css"
+    }
+  },
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#0A0A0A",
+    "scrollEnabled": true
+  },
+  "android": {
+    "backgroundColor": "#0A0A0A",
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https",
+    "iosScheme": "capacitor"
+  }
+}

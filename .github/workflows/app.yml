@@ -1,0 +1,152 @@
+name: 앱 빌드
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["app/**", ".github/workflows/app.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: app
+    env:
+      HAS_KEY: ${{ secrets.ANDROID_KEYSTORE_B64 != '' }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 21
+      - run: npm install --no-audit --no-fund
+      - run: npx cap add android
+      - name: 아이콘·스플래시 생성
+        run: npm run assets -- --android
+      - name: 버전·이름 설정
+        run: |
+          V="$(node -p "require('./package.json').version")"
+          sed -i "s/versionCode [0-9]*/versionCode ${{ github.run_number }}/; s/versionName \"[^\"]*\"/versionName \"$V\"/" android/app/build.gradle
+          # Google Play package: app.chainbrief (com.chainbrief.app is already taken on Android by earlier test APKs; iOS bundle ID stays com.chainbrief.app)
+          sed -i 's/applicationId "com.chainbrief.app"/applicationId "app.chainbrief"/' android/app/build.gradle
+          grep -E "applicationId|versionCode|versionName" android/app/build.gradle
+      - run: npx cap sync android
+      - name: 테스트용 고정 서명 키 (업데이트 시 재설치 불필요)
+        run: mkdir -p ~/.android && cp debug.keystore ~/.android/debug.keystore
+      - name: 테스트 APK 빌드
+        run: |
+          cd android && chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon -q
+          cp app/build/outputs/apk/debug/app-debug.apk ../chainbrief-android.apk
+      - name: 플레이용 AAB (서명 전) 빌드 — 업로드 키 서명은 저장소 밖에서
+        if: env.HAS_KEY != 'true'
+        run: |
+          cd android
+          ./gradlew bundleRelease --no-daemon -q
+          cp app/build/outputs/bundle/release/app-release.aab ../chainbrief-playstore-unsigned.aab
+      - name: 출시용 APK·AAB 빌드 (서명 키가 Secrets에 있을 때)
+        if: env.HAS_KEY == 'true'
+        env:
+          KS_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+          KS_PASS: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEY_PASS: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          KEY_ALIAS="${KEY_ALIAS:-upload}"; KEY_PASS="${KEY_PASS:-$KS_PASS}"   # 2-secret setup: alias "upload", key password = keystore password
+          echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/upload.jks"
+          cd android
+          SIGN="-Pandroid.injected.signing.store.file=$RUNNER_TEMP/upload.jks -Pandroid.injected.signing.store.password=$KS_PASS -Pandroid.injected.signing.key.alias=$KEY_ALIAS -Pandroid.injected.signing.key.password=$KEY_PASS"
+          ./gradlew assembleRelease bundleRelease --no-daemon -q $SIGN
+          cp app/build/outputs/apk/release/app-release.apk ../chainbrief-android-release.apk
+          cp app/build/outputs/bundle/release/app-release.aab ../chainbrief-playstore.aab
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chainbrief-android
+          path: |
+            app/chainbrief-android*.apk
+            app/chainbrief-playstore.aab
+            app/chainbrief-playstore-unsigned.aab
+          if-no-files-found: ignore
+      - name: Releases에 올리기
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          FILES="chainbrief-android.apk"
+          [ -f chainbrief-android-release.apk ] && FILES="chainbrief-android-release.apk chainbrief-playstore.aab $FILES"
+          [ -f chainbrief-playstore-unsigned.aab ] && FILES="chainbrief-playstore-unsigned.aab $FILES"
+          gh release delete android-latest -y --cleanup-tag || true
+          gh release create android-latest $FILES \
+            --title "체인브리프 안드로이드 앱 v$(node -p "require('./package.json').version") (빌드 ${{ github.run_number }})" --prerelease \
+            --notes "폰에서 chainbrief-android.apk 를 받아 설치하세요 (설정에서 '출처를 알 수 없는 앱 설치' 허용). 다음 버전부터는 지우지 않고 덮어 설치하면 돼요. · $(date -u +%Y-%m-%dT%H:%MZ)"
+
+  ios:
+    runs-on: macos-15
+    defaults:
+      run:
+        working-directory: app
+    env:
+      HAS_ASC: ${{ secrets.ASC_KEY_P8 != '' && secrets.ASC_KEY_ID != '' && secrets.ASC_ISSUER_ID != '' && secrets.APPLE_TEAM_ID != '' }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Xcode 26 선택 (App Store는 iOS 26 SDK 빌드 필요)
+        run: |
+          X=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
+          [ -n "$X" ] && sudo xcode-select -s "$X"; xcodebuild -version
+      - run: npm install --no-audit --no-fund
+      - run: npx cap add ios
+      - name: 아이콘·스플래시 생성
+        run: npm run assets -- --ios
+      - name: 버전 설정
+        run: |
+          V="$(node -p "require('./package.json').version")"
+          cd ios/App
+          /usr/libexec/PlistBuddy -c "Set :CFBundleShortVersionString $V" App/Info.plist || true
+          /usr/libexec/PlistBuddy -c "Set :CFBundleVersion ${{ github.run_number }}" App/Info.plist || true
+          /usr/libexec/PlistBuddy -c "Set :CFBundleDisplayName CHAINBRIEF" App/Info.plist || /usr/libexec/PlistBuddy -c "Add :CFBundleDisplayName string CHAINBRIEF" App/Info.plist
+          /usr/libexec/PlistBuddy -c "Add :ITSAppUsesNonExemptEncryption bool false" App/Info.plist || true
+      - run: npx cap sync ios
+      - name: iOS 빌드 확인 (서명 없이, 시뮬레이터용)
+        if: env.HAS_ASC != 'true'
+        run: |
+          xcodebuild $(ls -d ios/App/App.xcworkspace >/dev/null 2>&1 && echo -workspace ios/App/App.xcworkspace || echo -project ios/App/App.xcodeproj) -scheme App -configuration Release \
+            -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO build -quiet
+      - name: 서명 빌드 → App Store Connect(TestFlight) 업로드 (App Store Connect API 키가 Secrets에 있을 때)
+        if: env.HAS_ASC == 'true'
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          TEAM: ${{ secrets.APPLE_TEAM_ID }}
+        run: |
+          KEY="$RUNNER_TEMP/AuthKey_$ASC_KEY_ID.p8"
+          if echo "$ASC_KEY_P8" | grep -q "BEGIN PRIVATE KEY"; then printf '%s\n' "$ASC_KEY_P8" > "$KEY"; else echo "$ASC_KEY_P8" | base64 -d > "$KEY"; fi
+          AUTH="-allowProvisioningUpdates -authenticationKeyPath $KEY -authenticationKeyID $ASC_KEY_ID -authenticationKeyIssuerID $ASC_ISSUER_ID"
+          xcodebuild $(ls -d ios/App/App.xcworkspace >/dev/null 2>&1 && echo -workspace ios/App/App.xcworkspace || echo -project ios/App/App.xcodeproj) -scheme App -configuration Release \
+            -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/App.xcarchive" \
+            DEVELOPMENT_TEAM="$TEAM" CODE_SIGN_STYLE=Manual CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" PRODUCT_BUNDLE_IDENTIFIER=com.chainbrief.app TARGETED_DEVICE_FAMILY=1 \
+            $AUTH archive -quiet
+          cat > "$RUNNER_TEMP/ExportOptions.plist" <<PLIST
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict>
+            <key>method</key><string>app-store-connect</string>
+            <key>destination</key><string>upload</string>
+            <key>teamID</key><string>$TEAM</string>
+            <key>signingStyle</key><string>automatic</string>
+            <key>manageAppVersionAndBuildNumber</key><false/>
+          </dict></plist>
+          PLIST
+          xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/App.xcarchive" \
+            -exportOptionsPlist "$RUNNER_TEMP/ExportOptions.plist" -exportPath "$RUNNER_TEMP/export" $AUTH
+          echo "업로드 완료 — App Store Connect → TestFlight에서 처리 후(10~30분) 확인하세요."

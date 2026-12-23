@@ -1,0 +1,306 @@
+{
+  "name": "체인브리프",
+  "nameEn": "CHAINBRIEF",
+  "tagline": "가장 빠른 코인 속보와 시세",
+  "description": "24시간 암호화폐·블록체인 속보, 해외 주요 뉴스, 실시간 시세를 한곳에서.",
+  "domain": "chainbrief.app",
+  "lang": "ko",
+  "social": {
+    "x": "https://x.com/chainbrief_hq",
+    "linkedin": "https://www.linkedin.com/company/chainbrief/",
+    "facebook": "https://www.facebook.com/profile.php?id=61596044395440"
+  },
+  "tgChannels": {
+    "ko": "@chainbrief_kr",
+    "en": "@chainbrief_global",
+    "zh": "@chainbrief_cn"
+  },
+  "categories": [
+    "비트코인",
+    "알트코인",
+    "상장",
+    "해외",
+    "규제·정책",
+    "거시경제",
+    "온체인",
+    "거래소",
+    "공지"
+  ],
+  "coins": [
+    {
+      "id": "bitcoin",
+      "symbol": "BTC",
+      "name": "비트코인"
+    },
+    {
+      "id": "ethereum",
+      "symbol": "ETH",
+      "name": "이더리움"
+    },
+    {
+      "id": "ripple",
+      "symbol": "XRP",
+      "name": "리플"
+    },
+    {
+      "id": "solana",
+      "symbol": "SOL",
+      "name": "솔라나"
+    },
+    {
+      "id": "binancecoin",
+      "symbol": "BNB",
+      "name": "BNB",
+      "upbit": false
+    },
+    {
+      "id": "dogecoin",
+      "symbol": "DOGE",
+      "name": "도지코인"
+    },
+    {
+      "id": "cardano",
+      "symbol": "ADA",
+      "name": "에이다"
+    },
+    {
+      "id": "tron",
+      "symbol": "TRX",
+      "name": "트론"
+    }
+  ],
+  "newsSources": [
+    {
+      "name": "CoinDesk",
+      "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "lang": "en"
+    },
+    {
+      "name": "Cointelegraph",
+      "url": "https://cointelegraph.com/rss",
+      "lang": "en"
+    },
+    {
+      "name": "Decrypt",
+      "url": "https://decrypt.co/feed",
+      "lang": "en"
+    },
+    {
+      "name": "CryptoSlate",
+      "url": "https://cryptoslate.com/feed/",
+      "lang": "en"
+    },
+    {
+      "name": "The Block",
+      "url": "https://www.theblock.co/rss.xml",
+      "lang": "en"
+    },
+    {
+      "name": "블록미디어",
+      "url": "https://www.blockmedia.co.kr/feed",
+      "lang": "ko"
+    },
+    {
+      "name": "PANews",
+      "url": "https://www.panewslab.com/rss.xml?lang=zh&type=NEWS",
+      "lang": "zh"
+    },
+    {
+      "name": "Forkast",
+      "url": "https://forkast.news/feed/",
+      "lang": "en"
+    }
+  ],
+  "telegram": "btcbullit",
+  "footer": {
+    "company": "",
+    "registration": "",
+    "publisher": "",
+    "email": ""
+  },
+  "author": "스캇 박",
+  "supabase": {
+    "url": "",
+    "anonKey": ""
+  },
+  "auth": {
+    "url": "https://szsvihpghadpxhavdhqt.supabase.co",
+    "anonKey": "sb_publishable_mRoGWPlaCUl-Z8vdR3NMDg_bXDinag1",
+    "providers": [
+      "google",
+      "kakao",
+      "email"
+    ],
+    "providersPending": [
+      "apple"
+    ],
+    "naver": "hidden",
+    "channels": [
+      "email",
+      "kakao",
+      "sms"
+    ],
+    "versions": {
+      "terms": "2026-11-02",
+      "privacy": "2026-11-02",
+      "marketing": "2026-11-02"
+    },
+    "theme": {
+      "ink": "#0A0A0A",
+      "paper": "#FFFFFF",
+      "accent": "#0A0A0A",
+      "muted": "#5A5A58",
+      "line": "#E6E5E2",
+      "radius": "6px"
+    }
+  },
+  "communitySources": [
+    {
+      "name": "디시 비트코인 갤러리",
+      "kind": "dcinside",
+      "url": "https://gall.dcinside.com/board/lists/?id=bitcoins_new1&exception_mode=recommend",
+      "lang": "ko"
+    },
+    {
+      "name": "코인판",
+      "kind": "coinpan",
+      "url": "https://coinpan.com/best",
+      "lang": "ko"
+    },
+    {
+      "name": "r/CryptoCurrency",
+      "kind": "rss",
+      "url": "https://www.reddit.com/r/CryptoCurrency/top/.rss?t=week",
+      "lang": "en"
+    },
+    {
+      "name": "r/Bitcoin",
+      "kind": "rss",
+      "url": "https://www.reddit.com/r/Bitcoin/top/.rss?t=week",
+      "lang": "en"
+    }
+  ],
+  "boardCategories": [
+    "자유",
+    "분석",
+    "상장·급등",
+    "질문"
+  ],
+  "app": {
+    "android": "",
+    "ios": ""
+  },
+  "reporters": [
+    {
+      "name": "스캇 박",
+      "slug": "scott-park",
+      "desk": "데일리 뉴스",
+      "beat": "국내외 블록체인 이슈 해설",
+      "formats": [
+        "해설"
+      ]
+    },
+    {
+      "name": "서지안",
+      "slug": "seo-jian",
+      "desk": "정책·규제",
+      "beat": "금융당국, 국회 입법, 과세, 원화 스테이블코인",
+      "formats": [
+        "심층취재",
+        "칼럼"
+      ]
+    },
+    {
+      "name": "한유진",
+      "slug": "han-yujin",
+      "desk": "온체인·디파이",
+      "beat": "온체인 데이터, 디파이, 레이어2, 해킹·보안",
+      "formats": [
+        "심층취재",
+        "칼럼"
+      ]
+    },
+    {
+      "name": "강민재",
+      "slug": "kang-minjae",
+      "desk": "산업·거래소",
+      "beat": "국내외 거래소, 상장 구조, 기업 동향, 토큰 이코노미",
+      "formats": [
+        "심층취재",
+        "칼럼"
+      ]
+    },
+    {
+      "name": "유하준",
+      "slug": "yoo-hajun",
+      "desk": "글로벌·매크로",
+      "beat": "미국 규제·ETF, 연준과 거시경제, 해외 기관 자금",
+      "formats": [
+        "심층취재",
+        "칼럼"
+      ]
+    }
+  ],
+  "ads": [
+    {
+      "id": "pepe",
+      "wordmark": "PEPE",
+      "eyebrow": "Sponsored",
+      "title": "쓰다듬으면 알아채는 고양이 로봇",
+      "text": "생기원·ETRI가 만든 고양이형 반려로봇 '페페'. 손길 5가지를 95% 정확도로 구분하고, 표정을 읽어 몸짓으로 답해요.",
+      "cta": "프로젝트 소개 보기",
+      "url": "https://chainbrief.app/projects/pepe-companion-robot/",
+      "note": "",
+      "short": "손길을 읽는 고양이 로봇",
+      "topEyebrow": "Sponsored",
+      "until": "2026-12-22"
+    },
+    {
+      "id": "perpline",
+      "wordmark": "PERPLINE",
+      "eyebrow": "Partner",
+      "title": "Your trading fees, returned.",
+      "text": "해외 선물거래소 11곳의 수수료를 비교하고, 거래 수수료의 40~60%를 매주 USDT로 돌려받는 레퍼럴 서비스.",
+      "cta": "Perpline 보기",
+      "url": "https://perpline.tech/",
+      "note": "해외 거주자 대상 서비스예요. 한국·미국 거주자는 이용할 수 없어요.",
+      "short": "Trading fees, returned.",
+      "topEyebrow": "Partner · Global only"
+    },
+    {
+      "id": "blockkey",
+      "wordmark": "BLOCKKEY",
+      "eyebrow": "Partner",
+      "title": "AI 마케팅 · AI 개발 · 블록체인 연동",
+      "text": "진단부터 구축, 운영까지 한 팀이 맡는 기술 파트너. 블록체인 프로젝트의 마케팅과 개발을 함께 설계해요.",
+      "cta": "BLOCKKEY 알아보기",
+      "url": "https://probe2928-crypto.github.io/blockkey/",
+      "note": "",
+      "short": "AI 마케팅 · 개발 · 블록체인",
+      "topEyebrow": "Partner"
+    }
+  ],
+  "impact": {
+    "name": "Oriel Foundation",
+    "url": "https://probe2928-crypto.github.io/oriel/",
+    "ko": {
+      "title": "오리엘 재단",
+      "text": "체인브리프가 미디어 파트너로 함께하는, 국내외 도움이 필요한 가정과 사랑스러운 아이들을 돕는 재단이에요. 설립 준비 중이며, 등록 후 모든 기부를 블록체인에 공개 기록할 예정이에요.",
+      "cta": "재단 소개 보기",
+      "path": "ko/"
+    },
+    "en": {
+      "title": "Oriel Foundation",
+      "text": "A foundation in the making for families and children in need, in Korea and abroad. Every gift will be recorded on a public blockchain once it registers. CHAINBRIEF is its media partner.",
+      "cta": "Visit Oriel",
+      "path": ""
+    },
+    "zh": {
+      "title": "明窗基金会 Oriel",
+      "text": "筹建中的基金会，帮助韩国与海外有需要的家庭和孩子。注册完成后，所有捐赠都将记录在公开区块链上。CHAINBRIEF 是其媒体伙伴。",
+      "cta": "了解明窗基金会",
+      "path": ""
+    }
+  },
+  "email": "probe2928@gmail.com"
+}
