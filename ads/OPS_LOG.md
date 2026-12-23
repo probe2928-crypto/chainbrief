@@ -1,3 +1,9 @@
+## 2026-12-24 새벽 점검
+- 밤새봄: 체인브리프 '빌드 및 배포'가 13:49Z(22:49 KST) 이후 약 4시간 40분 멈춤(15분 스케줄 미실행) → 수동 실행(workflow_dispatch) 1회, 성공 확인
+- 다른 저장소(perpline·luft·qurator·firstbrick·oriel·blockkey) 지난 24시간 실패 없음
+- 라이브 사이트 점검 못 함(이 세션에서 github.io 접근 차단), lifejunjun·yeobaek 저장소는 이 작업에 접근 권한 없음
+- 예약 작업은 첫 페이지만 확인, FAILED 없음
+
 ## 2026-12-23 새벽 점검
 - Actions 실패 0건(최근 24h). 빌드 및 배포 스케줄 마지막 성공 12/22 13:44Z(4.6h 공백, GitHub cron 지연 추정) → 수동 실행 1회, 성공 확인
 - 장애 1: 회원 서버 깨우기(Supabase keep-alive) 12/21 실패 지속 — 세준이 Supabase에서 members 프로젝트 Restore 필요
