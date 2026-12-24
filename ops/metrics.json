@@ -8468,6 +8468,112 @@
      "(direct)/(none)": 11
     }
    }
+  },
+  {
+   "date": "2026-12-23",
+   "tz_note": "GA4 어제(12/23 KST), 수집 2026-12-24 목 09:0x KST. Supermetrics 체험 만료(11/14) — GAWA 3쿼리·GSC 1쿼리 무료 한도로 성공, LIP는 TRIAL_EXPIRED, FB는 토큰 무효(비밀번호 변경/보안 세션 무효), IGI 로그인 안 됨. 호스트 구분은 GA pageLocation(chainbrief.app / perpline.tech). 세션 합은 country·sourceMedium 쿼리 기준",
+   "total": {
+    "users": 21,
+    "sessions": 21,
+    "views": 33,
+    "gsc_clicks": 0,
+    "gsc_impr": 5,
+    "note": "세션 11→21(+91%), 조회 12→33(+175%), 사용자 11→21(국가·소스 쿼리 합계). 증가분은 Perpline(perpline.tech) 조회 3→13·세션 약 8(/cup/·/cup/bitget/·/cup/okx/·/cups/·bitget 거래소 페이지·producthunt 아님, 유입 direct)과 chainbrief.app 영문 기사(CFTC 기사 3). 매출 3사업: Perpline 3→13조회, QURATOR 0, LUFT 0 — 표본 극소(세션 한 자릿수), 급증·급감 판단 대상 아님. 국가 US 17·KR 4, 유입 direct 19·chainbrief.app referral 1·telegram/community 1. GSC(Supermetrics 12/23): chainbrief.app 클릭 0·노출 5·평균순위 6.6, perpline.tech 0/0, github.io 6개 속성 전부 0/0. 사이트 감사는 월요일 전용이라 건너뜀"
+   },
+   "sites": {
+    "chainbrief": {
+     "users": 19,
+     "sessions": null,
+     "views": 20,
+     "gsc_clicks": 0,
+     "gsc_impr": 5,
+     "note": "chainbrief.app 페이지행 합(사용자는 상한). en 8·zh 1·그 외(ko) 11 조회(홈 4·/en/ 1 포함 분류 근사). 검색 노출 5·평균순위 6.6"
+    },
+    "perpline": {
+     "users": 9,
+     "sessions": null,
+     "views": 13,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "note": "perpline.tech 페이지행 합(상한). / 4조회·/cup/ 2·/cup/bitget/ 2·/cup/okx/·/cups/·거래소 bitget·index.html 각 1"
+    },
+    "luft": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "qurator": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "lifejunjun": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "yeobaek": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "blockkey": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "oriel": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    }
+   },
+   "social": {
+    "fb": {
+     "status": "미확인",
+     "note": "Supermetrics FB 토큰 무효(세션 무효화) — 세준 재연결 필요"
+    },
+    "ig": {
+     "status": "미확인",
+     "note": "Supermetrics IGI 로그인 풀림 — 세준 재연결 필요"
+    },
+    "li": {
+     "status": "미확인",
+     "note": "Supermetrics TRIAL_EXPIRED(무료 일일 한도 소진)"
+    },
+    "x": {
+     "status": "미확인",
+     "note": "보드 social 컬렉션에 metrics_ 문서 없음(posts_1031~1110·playbook만 있음)"
+    }
+   },
+   "top": {
+    "pages": [
+     "chainbrief.app / 4조회",
+     "perpline.tech / 4조회",
+     "chainbrief.app /en/articles/2026-11-14-cftc-selig-opt-in-registration-dec-14-comments/ 3조회"
+    ],
+    "countries": {
+     "US": 17,
+     "KR": 4
+    },
+    "sources": {
+     "(direct)/(none)": 19,
+     "chainbrief.app/referral": 1,
+     "telegram/community": 1
+    }
+   }
   }
  ]
 }
