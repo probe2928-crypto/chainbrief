@@ -5,6 +5,9 @@ category: Policy
 author: Scott Park
 region: US
 summary: The CFTC and the Justice Department asked a Sacramento federal court to stop California's case against Kalshi. The suit lands in the Ninth Circuit, whose ruling for Nevada took effect the day the agency announced it.
+image: media/articles/2026-12-23-cftc-sues-california-kalshi-ninth-circuit.png
+image_alt: Graphic of federal appeals rulings on Kalshi sports contracts. Third Circuit (New Jersey) for Kalshi; Ninth (Nevada, Aug 28), Sixth (Ohio and Tennessee, Sept 25) and Fourth (Maryland, Nov 18) against. CFTC rule takes effect Feb 8, 2027
+image_note: AI-made graphic based on this article
 ---
 On Dec. 2, California Attorney General Rob Bonta asked a Sacramento judge to treat Kalshi's sports contracts the way the state treats an unlicensed bookie. Nineteen days later, the federal government sued California to stop him.
 
