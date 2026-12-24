@@ -1,59 +1,71 @@
 {
- "at": "2026-12-24T03:40+09:00",
+ "at": "2026-12-25T03:35:00+09:00",
  "repos": [
   {
-   "repo": "chainbrief",
-   "lastRun": "2026-12-23T18:28Z workflow_dispatch success",
-   "failures": [
-    "빌드 및 배포 4h40m 스케줄 미실행"
-   ],
-   "fixed": [
-    "수동 dispatch로 재배포"
-   ]
-  },
-  {
    "repo": "perpline",
-   "lastRun": "ok",
+   "lastRun": "success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "luft",
-   "lastRun": "ok",
+   "lastRun": "success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "qurator",
-   "lastRun": "ok",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "firstbrick",
-   "lastRun": "ok",
+   "lastRun": "success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "oriel",
-   "lastRun": "ok",
+   "lastRun": "success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "blockkey",
-   "lastRun": "ok",
+   "lastRun": "success",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "firstbrick",
+   "lastRun": "success",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "chainbrief",
+   "lastRun": "빌드 및 배포 마지막 성공 2026-12-24T12:52:42Z",
+   "failures": [
+    "회원 서버 깨우기(Supabase keep-alive) 2026-11-30부터 연속 실패, 마지막 2026-12-24T07:26Z",
+    "빌드 및 배포 스케줄 실행 12-24 12:10Z 이후 없음"
+   ],
+   "fixed": []
+  },
+  {
+   "repo": "lifejunjun",
+   "lastRun": "접근 불가",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "yeobaek",
+   "lastRun": "접근 불가",
    "failures": [],
    "fixed": []
   }
  ],
  "sites": [
   {
-   "url": "github.io 전체",
+   "url": "전체",
    "ok": null,
-   "note": "세션 네트워크 차단으로 점검 불가"
+   "note": "미확인: 세션 네트워크 차단(403)·WebFetch 권한 미응답"
   }
  ],
- "failedTasks": []
+ "failedTasks": [],
+ "notes": "CoinW KOL 작업은 승인 대기(FAILED 아님). device_absent 0"
 }
