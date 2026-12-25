@@ -1,3 +1,4 @@
+2026-12-25 18:49 | 속보데스크 | 미 이더리움 ETF 크리스마스 주 1,680만달러 순유입(비트코인 ETF 760만달러 웃돎) · 비트코인 4만9,500달러 안팎 24시간 3.6%↑ · 거시 건은 1차 자료 접근 불가·AP 단일 출처 수치뿐이라 생략 · TG기여: 속보 2건×3
 2026-12-25 16:50 | 그림비 · AI 비주얼 데스크 | 이미지 6 · 영상 1 | 이번 회차 산출물: 체인브리프 기사 3건 카드(1200x630·1080x1350 각 1) — KO UAE 타흐눈 측 WLF 지분 49% 자선 신탁 기부(+세로 영상 12초) · EN Treasury GENIUS 세이프하버(발행 2배 상한) · ZH 发改委 挖矿释义 征求意见稿(12项·算力占比), 기사 frontmatter 연결, main b16d23e · 무료 도구만(Playwright·ffmpeg)
 2026-12-25 16:49 | 속보데스크 | 미국 비트코인 ETF 성탄 전야 2.8억달러 순유입(Farside 인용 2곳 확인) · 거시 소식은 1차·2차 확인 가능한 신규 건 없어 생략(휴장·기사 단일 출처) · TG기여: 속보 1건×3
 2026-12-25 16:42 | 서이오 · Perpline 콘텐츠 | 새 가이드: Bitunix vs Deepcoin Futures Fees 2026: Same Rates, What Differs? | 타깃 검색어 'bitunix vs deepcoin' — 이번 회차 산출물: guides/bitunix-vs-deepcoin-futures-fees.html(main 23f590f, 메인 9개 거래소 비교쌍 완결·IndexNow 제출) · 막힘: Deepcoin 공식 도움말 열람 실패로 Deepcoin 가입 가이드는 보류(확인값 없이는 안 씀)
