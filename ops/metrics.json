@@ -8574,6 +8574,112 @@
      "telegram/community": 1
     }
    }
+  },
+  {
+   "date": "2026-12-24",
+   "tz_note": "GA4 어제(12/24 KST), 수집 2026-12-25 금 09:00 KST. Supermetrics 체험 만료(11/14) — GAWA 3쿼리·GSC 1쿼리 무료 한도 성공 후 한도 소진(TRIAL_EXPIRED). 호스트 구분은 GA fullPageUrl(chainbrief.app / perpline.tech). 소스·매체는 OpenSEO 채널 그룹으로 대체",
+   "total": {
+    "users": 48,
+    "sessions": 48,
+    "views": 47,
+    "gsc_clicks": 0,
+    "gsc_impr": 1,
+    "note": "세션 21→48(+129%), 사용자 21→48, 조회 33→47(+42%). 증가분 대부분은 중국발 세션 42(전체 88%)로, 서로 다른 옛 flash·가이드 페이지를 1세션씩 한 번씩 훑는 패턴이라 크롤러·봇 가능성(판정은 미확인). 매출 3사업: Perpline 세션 13(사용자 13·조회 12, 전일 사용자 9·조회 13), QURATOR 0, LUFT 0 — 표본 극소, 급증·급감 판단 대상 아님. GSC 전체 합 클릭 0·노출 1·평균순위 1(사이트별 분리는 미확인). 사이트 감사는 월요일 전용이라 건너뜀"
+   },
+   "sites": {
+    "chainbrief": {
+     "users": 35,
+     "sessions": 35,
+     "views": 35,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "chainbrief.app 행 합. 조회 ko 27·zh 7·en 1. 사이트별 검색은 미확인(Supermetrics 무료 한도 소진)"
+    },
+    "perpline": {
+     "users": 13,
+     "sessions": 13,
+     "views": 12,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "perpline.tech 행 합. 가이드 페이지 11·홈 1(/ 1·index.html 1 포함). okx-futures-fees 2조회"
+    },
+    "luft": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "qurator": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "lifejunjun": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "yeobaek": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "blockkey": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "oriel": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    }
+   },
+   "social": {
+    "fb": {
+     "status": "미확인",
+     "note": "Supermetrics 무료 한도 소진(TRIAL_EXPIRED); 12/23 기준 FB 토큰 무효 상태 — 세준 재연결 필요"
+    },
+    "ig": {
+     "status": "미확인",
+     "note": "Supermetrics IGI 인증 풀림(NOT_AUTHENTICATED) — 세준 재연결 필요"
+    },
+    "li": {
+     "status": "미확인",
+     "note": "Supermetrics 무료 한도 소진(TRIAL_EXPIRED)"
+    },
+    "x": {
+     "status": "미확인",
+     "note": "보드 social 컬렉션에 metrics_ 문서 없음(posts_1031~1110·playbook만 있음)"
+    }
+   },
+   "top": {
+    "pages": [
+     "chainbrief.app / 5조회",
+     "perpline.tech /guides/okx-futures-fees.html 2조회",
+     "chainbrief.app /flash/auto-bithumb-gone-KRW-ACX-2026-11-11/ 2조회"
+    ],
+    "countries": {
+     "CN": 42,
+     "US": 5,
+     "KR": 1
+    },
+    "sources": {
+     "Direct": 47,
+     "Unassigned": 1
+    }
+   }
   }
  ]
 }
