@@ -5,6 +5,9 @@ category: Policy
 author: Scott Park
 region: US
 summary: Treasury's final GENIUS Act rule tells states how close their stablecoin laws must sit to the federal model, and lets issuers already licensed by a state keep minting for up to a year after Jan. 18 while those laws are reviewed.
+image: media/articles/2026-12-24-treasury-genius-state-stablecoin-safe-harbor.png
+image_alt: Graphic of Treasury GENIUS Act safe harbor. Issuers may mint no more than twice what they minted from Dec 1, 2025 to Nov 30, 2026; illustrative example $200M last year allows up to $400M. Timeline: law signed Jul 18, 2025; interim rule Sep 30; final rule Dec 23; law and safe harbor start Jan 18, 2027; safe harbor ends by Jan 18, 2028
+image_note: AI-made graphic based on this article
 ---
 A stablecoin company licensed by a state regulator had a problem circled on its calendar: Jan. 18, 2027. That is the day the GENIUS Act takes effect and unauthorized issuance becomes illegal. No state regime has yet been approved under the law, and the federal panel that approves them is not even taking applications.
 
