@@ -1,71 +1,70 @@
 {
- "at": "2026-12-25T03:35:00+09:00",
+ "at": "2026-12-26T03:27+09:00",
  "repos": [
   {
+   "repo": "chainbrief",
+   "lastRun": "빌드 및 배포 성공 2026-12-25T17:31Z (약 1시간 이내)",
+   "failures": [
+    "앱스토어 관리(asc) 12/25 01:24Z·05:36Z 실패 — 05:37Z 재실행 성공으로 해결(결과 올리기 ops-status 단계)"
+   ],
+   "fixed": []
+  },
+  {
+   "repo": "qurator",
+   "lastRun": "pages build cancelled 3건(동시 배포 취소, 실패 아님)",
+   "failures": [],
+   "fixed": []
+  },
+  {
    "repo": "perpline",
-   "lastRun": "success",
+   "lastRun": "실패 없음",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "luft",
-   "lastRun": "success",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "qurator",
-   "lastRun": "success",
+   "lastRun": "실패 없음",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "oriel",
-   "lastRun": "success",
+   "lastRun": "실패 없음",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "blockkey",
-   "lastRun": "success",
+   "lastRun": "실패 없음",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "firstbrick",
-   "lastRun": "success",
+   "lastRun": "실패 없음",
    "failures": [],
    "fixed": []
   },
   {
-   "repo": "chainbrief",
-   "lastRun": "빌드 및 배포 마지막 성공 2026-12-24T12:52:42Z",
-   "failures": [
-    "회원 서버 깨우기(Supabase keep-alive) 2026-11-30부터 연속 실패, 마지막 2026-12-24T07:26Z",
-    "빌드 및 배포 스케줄 실행 12-24 12:10Z 이후 없음"
-   ],
-   "fixed": []
-  },
-  {
    "repo": "lifejunjun",
-   "lastRun": "접근 불가",
+   "lastRun": "점검 못 함: 이 예약 작업에 저장소 접근 권한 없음",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "yeobaek",
-   "lastRun": "접근 불가",
+   "lastRun": "점검 못 함: 이 예약 작업에 저장소 접근 권한 없음",
    "failures": [],
    "fixed": []
   }
  ],
  "sites": [
   {
-   "url": "전체",
+   "url": "모든 사이트(github.io·perpline.tech·chainbrief.app 등)",
    "ok": null,
-   "note": "미확인: 세션 네트워크 차단(403)·WebFetch 권한 미응답"
+   "note": "라이브 점검 못 함: 셸 프록시와 웹 읽기 모두 호스트 차단/권한 미응답. 대신 저장소 기준 최신 속보 KO/EN/ZH 모두 12/25 22:44 KST(약 4.7시간 전, 속보데스크 야간 휴지 구간 — 12시간 기준 이내)"
   }
  ],
  "failedTasks": [],
- "notes": "CoinW KOL 작업은 승인 대기(FAILED 아님). device_absent 0"
+ "notes": "예약 작업 활성 전체 확인: FAILED 0건. CoinW KOL 섭외(trig_01Y5...)는 12/25 04:37 실행이 승인 대기(BLOCKED) 상태. device_absent 0건."
 }
