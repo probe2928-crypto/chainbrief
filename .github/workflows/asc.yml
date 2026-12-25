@@ -50,7 +50,7 @@ jobs:
           git fetch -q origin ops-status || true
           if git rev-parse -q --verify origin/ops-status >/dev/null; then git checkout -q -B ops-status origin/ops-status; else git checkout -q --orphan ops-status; git rm -rqf . || true; fi
           mkdir -p ops && cp /tmp/asc-status.json ops/asc-status.json
-          git add ops/asc-status.json
+          git add -f ops/asc-status.json
           git commit -qm "앱스토어 상태 $(date -u +%Y-%m-%dT%H:%MZ) (${{ github.event.inputs.cmd || 'status' }})" || exit 0
           git push -q origin ops-status
           {
