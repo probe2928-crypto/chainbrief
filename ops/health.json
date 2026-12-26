@@ -1,70 +1,61 @@
 {
- "at": "2026-12-26T03:27+09:00",
+ "at": "2026-12-27T03:30+09:00",
  "repos": [
   {
    "repo": "chainbrief",
-   "lastRun": "빌드 및 배포 성공 2026-12-25T17:31Z (약 1시간 이내)",
+   "lastRun": "빌드 및 배포 성공 2026-12-26T15:31Z (약 2.8시간 전, 스케줄 실행 간격 4~6시간)",
    "failures": [
-    "앱스토어 관리(asc) 12/25 01:24Z·05:36Z 실패 — 05:37Z 재실행 성공으로 해결(결과 올리기 ops-status 단계)"
+    "Supabase keep-alive 12/10부터 연속 실패(마지막 12/24 07:26Z)"
    ],
    "fixed": []
   },
   {
-   "repo": "qurator",
-   "lastRun": "pages build cancelled 3건(동시 배포 취소, 실패 아님)",
-   "failures": [],
-   "fixed": []
-  },
-  {
    "repo": "perpline",
-   "lastRun": "실패 없음",
+   "lastRun": "pages build 성공 12/26 07:42Z",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "luft",
-   "lastRun": "실패 없음",
+   "lastRun": "pages build 성공 12/25 05:49Z",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "qurator",
+   "lastRun": "pages build 성공 12/26 14:24Z (cancelled 1건은 동시 배포 취소)",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "oriel",
-   "lastRun": "실패 없음",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "blockkey",
-   "lastRun": "실패 없음",
+   "lastRun": "빌드 및 배포 성공 12/25 23:49Z",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "firstbrick",
-   "lastRun": "실패 없음",
+   "lastRun": "빌드 및 배포 성공 12/25 23:49Z",
    "failures": [],
    "fixed": []
   },
   {
-   "repo": "lifejunjun",
-   "lastRun": "점검 못 함: 이 예약 작업에 저장소 접근 권한 없음",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "yeobaek",
-   "lastRun": "점검 못 함: 이 예약 작업에 저장소 접근 권한 없음",
+   "repo": "blockkey",
+   "lastRun": "빌드 및 배포 성공 11/05(이후 push 없음)",
    "failures": [],
    "fixed": []
   }
  ],
  "sites": [
   {
-   "url": "모든 사이트(github.io·perpline.tech·chainbrief.app 등)",
+   "url": "github.io/* 및 lifejunjun.com 전체",
    "ok": null,
-   "note": "라이브 점검 못 함: 셸 프록시와 웹 읽기 모두 호스트 차단/권한 미응답. 대신 저장소 기준 최신 속보 KO/EN/ZH 모두 12/25 22:44 KST(약 4.7시간 전, 속보데스크 야간 휴지 구간 — 12시간 기준 이내)"
+   "note": "네트워크 정책이 호스트를 차단(403)하고 WebFetch 권한도 무응답이라 라이브 점검 못 함"
   }
  ],
  "failedTasks": [],
- "notes": "예약 작업 활성 전체 확인: FAILED 0건. CoinW KOL 섭외(trig_01Y5...)는 12/25 04:37 실행이 승인 대기(BLOCKED) 상태. device_absent 0건."
+ "notes": [
+  "예약 작업 전 페이지 확인: FAILED 0, 승인 대기 1(CoinW 텔레그램 KOL 섭외 trig_01Y5rFUCCLC9DXCdE6w9TsVk)",
+  "lifejunjun·yeobaek 저장소는 접근 범위 밖이라 Actions 점검 못 함"
+ ]
 }
