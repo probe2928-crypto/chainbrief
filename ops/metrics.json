@@ -8680,6 +8680,114 @@
      "Unassigned": 1
     }
    }
+  },
+  {
+   "date": "2026-12-25",
+   "tz_note": "GA4 어제(12/25 KST), 수집 2026-12-26 토 09:00 KST. Supermetrics 체험 만료(11/14)지만 GAWA 5쿼리·GW 1쿼리는 무료 한도로 성공. 호스트 구분은 GA hostName(chainbrief.app / perpline.tech). GSC는 hostname 기준 분리. 소스·매체는 전부 (direct)/(none). FB 토큰 무효, LIP 체험 만료, IGI 미연결, X는 보드에 metrics 문서 없음 → 미확인",
+   "total": {
+    "users": 74,
+    "sessions": 74,
+    "views": 96,
+    "gsc_clicks": 0,
+    "gsc_impr": 1,
+    "note": "사용자 48→74(+54%), 세션 48→74(+54%), 조회 47→96(+104%). 증가분은 중국발 세션 42(전체 57%, 전일 42)·미국 27 — 중국발은 전일과 같은 직접 유입 패턴이라 봇 의심(판정 미확인). 매출 3사업: Perpline 사용자 13→25(+92%)·조회 12→25, 중국발 22세션 포함 — 표본 극소라 즉시 판단 대상 아님. LUFT·QURATOR 0. 사이트 감사는 월요일 전용이라 건너뜀"
+   },
+   "sites": {
+    "chainbrief": {
+     "users": 49,
+     "sessions": 49,
+     "views": 71,
+     "gsc_clicks": 0,
+     "gsc_impr": 1,
+     "note": "chainbrief.app 행. GSC 평균순위 88(노출 1건). 조회 71은 전일 35의 2배"
+    },
+    "perpline": {
+     "users": 25,
+     "sessions": 25,
+     "views": 25,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "note": "perpline.tech 행. 가이드 페이지 위주. 중국발 22세션(전체의 88%)이 직접 유입"
+    },
+    "luft": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "qurator": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "lifejunjun": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "yeobaek": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "blockkey": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "oriel": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    }
+   },
+   "social": {
+    "fb": {
+     "status": "미확인",
+     "note": "Supermetrics FB 토큰 무효(비밀번호 변경·세션 만료) — 세준 재연결 필요"
+    },
+    "ig": {
+     "status": "미확인",
+     "note": "IGI 연결 목록에 없음(미인증) — 세준 재연결 필요"
+    },
+    "li": {
+     "status": "미확인",
+     "note": "Supermetrics 체험 만료(TRIAL_EXPIRED)"
+    },
+    "x": {
+     "status": "미확인",
+     "note": "보드 social 컬렉션에 metrics_ 문서 없음(posts_1031~1110·playbook만 있음)"
+    }
+   },
+   "top": {
+    "pages": [
+     "chainbrief.app / 6조회",
+     "perpline.tech / 2조회",
+     "perpline.tech /guides/binance-futures-fees.html 2조회"
+    ],
+    "countries": {
+     "CN": 42,
+     "US": 27,
+     "BR": 3,
+     "JP": 1,
+     "PL": 1,
+     "EC": 1
+    },
+    "sources": {
+     "(direct) / (none)": 74
+    }
+   }
   }
  ]
 }
