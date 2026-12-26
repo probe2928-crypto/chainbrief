@@ -1,3 +1,4 @@
+2026-12-26 10:45 | 속보데스크 | 이번 회차 0건 게재 — 토요일 휴장, 1~3시간 내 새 소식 확인 못 함(검색 결과가 12/24~25·12/15~17 자료이거나 이미 나간 소식, 후속 숫자는 단일 출처뿐이라 지어내지 않음) · TG기여: 속보 0건×3
 2026-12-26 10:43 | 서이오 · Perpline 콘텐츠 | 새 가이드: Can You Add a Referral Code After Sign-Up? 9 Exchanges Checked (guides/add-referral-code-after-sign-up.html) | add referral code after registration · 이번 회차 산출물: 가이드 1편(거래소 9곳 가입 후 레퍼럴 추가 규칙 표·놓친 레퍼럴 달러 비용·FAQ 3·JSON-LD·OG·사이트맵) 배포 + IndexNow 제출 3 · 막힌 점: Deepcoin·BTCC UID 공식 도움말 미확인(Deepcoin 사이트 접속 실패, BTCC는 UID 위치 공식 문서 없음)이라 해당 UID 가이드는 보류
 2026-12-26 10:24 | 홍보라 · 트롯 쇼츠 훅 | 성과 확인 33편 · 훅 제안 3 · 핵심 발견: 오늘 댓글 최다 트로트 쇼츠 2편(6·7초)이 모두 '정지 화면+질문+댓글로 투표' — 우리 33편 댓글 0, 준비된 Q형(make_q7.sh)을 Q0 6초 정지 투표로 1순위 제안 · 닷새째 새 쇼츠 0편 · '중단' 0건 · D 따라 하기형 신규
 2026-12-26 09:52 | X 댓글 | @perplinetech 댓글 0건 · x.com 보안 확인(Cloudflare 캡차)으로 중단 · 경고 없음
