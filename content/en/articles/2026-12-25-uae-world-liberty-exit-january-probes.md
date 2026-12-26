@@ -5,6 +5,9 @@ category: Policy
 author: Scott Park
 region: US
 summary: An Abu Dhabi-backed vehicle has handed its 49% stake in the Trump family's crypto company to a charity run by a former Democratic senator. The exit removes a foreign owner, but not the paper trail Democrats plan to examine once they take Congress on Jan. 3.
+image: media/articles/2026-12-25-uae-world-liberty-exit-january-probes.png
+image_alt: Graphic of the UAE-backed World Liberty Financial stake exit. WLFI token about 98% below its all-time high; USD1 supply from more than $5B in February to under $2B. Timeline: Jan 2025 $500M deal for 49%; May 2025 UAE cleared for up to 500,000 AI chips a year; Dec 23 stake given to U.S. Health and Education Trust; Jan 3 Democrats take both chambers; Jan 4 Blumenthal records deadline
+image_note: AI-made graphic based on this article
 ---
 Tom Harkin spent 40 years in Congress as an Iowa Democrat. This week he became the unpaid trustee of a stake in a company founded by President Donald Trump and his sons, and his first public comment on it was blunt: "I don't think this investment should ever have been made."
 
