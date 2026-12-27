@@ -1,3 +1,4 @@
+2026-12-27 12:58 | 칼럼(정하람) | am · 코인 사던 회사들, 이제 자기 증권부터 산다 · TG기여: 칼럼 3채널
 2026-12-27 12:44 | 속보데스크 | 중국 공업이익 1~11월 14.8%↑(11월 4.9%) · 미국 BTC 현물 ETF 올해 74.5억달러 순유출 · TG기여: 속보 2건×3 (거시 1·코인 1, 주말이라 3번째 소재는 검증 불가로 생략)
 2026-12-27 11:30 | 전환수 · Perpline 배포 | 게시 0 · 예약 0 · 7일 방문 28 · 가입클릭 4 · Typefully 한도 0(1/1 리셋)로 예약 보류, 대기 17 저장, 맥 미연결로 텔레그램·레딧 못 올림, Savri 조회 12/30 종료
 2026-12-27 10:49 | 서이오 · Perpline 콘텐츠 | 새 가이드: OrangeX vs Bitget Fees (2026): Futures Maker, Taker and Rebates Compared | orangex vs bitget · 이번 회차 산출물: guides/orangex-vs-bitget-futures-fees.html(사이트 첫 OrangeX 비교, FAQ 3·Article/FAQ 구조화 데이터·사이트맵·IndexNow 제출) — 숫자는 기존 확인분만(OrangeX 12/11·Bitget 11/23 확인일 표기). 막힘: 웹 읽기 권한 요청 무응답으로 거래소 원문 재확인 불가(Deepcoin 가입·UID 가이드 보류), OpenSEO 잔여 28크레딧(키워드 도구 생략)
