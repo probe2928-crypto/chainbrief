@@ -5,6 +5,9 @@ category: Exchanges
 author: Scott Park
 region: US
 summary: A deposit-processing bug let someone pull company money out of Coinbase on Christmas morning. The exchange says customers were not touched and has given no figure, while blockchain analysts put the haul between $80 million and $87.5 million. Whether that counts as material is now a question for its securities filings.
+image: media/articles/2026-12-26-coinbase-christmas-bug-small-loss-86-million.png
+image_alt: Graphic of the Coinbase Christmas deposit bug. Tracker estimates of the loss: Cointegrity $87.5M, Onchain Lens about $86M, Lookonchain $85.6M, MLM Onchain about $80M; Coinbase gave no figure. About 1% of its roughly $8.6B cash; Bybit froze about $604K, under 1%. 8-K under Item 1.05 due four business days after a materiality decision; U.S. markets reopen Dec. 28
+image_note: AI-made graphic based on this article
 ---
 It was Christmas morning in Europe and not yet dawn on the U.S. East Coast when the money started leaving. Between roughly 11:07 and 12:39 UTC on Christmas Day, a cluster of wallets pulled about 210 withdrawals out of the exchange across four networks, according to a preliminary tally by the blockchain research outfit Cointegrity. By the time the last one cleared, Coinbase had already said something was wrong.
 
