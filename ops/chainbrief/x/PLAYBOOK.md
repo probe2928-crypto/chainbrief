@@ -75,6 +75,7 @@
 - 2026-12-25: 확인 못 함 — Typefully MCP 지표 도구 없음, publishing_quota used 10·remaining 0(리셋 2027-01-01 00:00 KST)이라 체인브리프 게시 0. 참고: 한도 0이어도 publish_at 예약 자체는 API가 받아줌(게시 시점에 error 나는 구조, 11/25 사례) → 3건 예약됐다가 즉시 초안으로 되돌림. TG via=x 가입 0(data/tg-joins.json joins 비어 있음).
 - 2026-12-26: 확인 못 함 — Typefully MCP 지표 도구 없음, publishing_quota used 10·remaining 0(리셋 2027-01-01 00:00 KST)이라 체인브리프 게시 0(마지막 게시글은 12/11 Perpline 스레드 T). TG via=x 가입 0(data/tg-joins.json joins 비어 있음).
 - 2026-12-27: 확인 못 함 — Typefully MCP 지표 도구 없음, publishing_quota used 10·remaining 0(리셋 2027-01-01 00:00 KST)이라 체인브리프 게시 0. 큐 scheduled는 Perpline 1/2~1/7 5건뿐. TG via=x 가입 0(data/tg-joins.json joins 0건).
+- 2026-12-28: 확인 못 함 — Typefully MCP 지표 도구 없음, publishing_quota used 10·remaining 0(리셋 2027-01-01 00:00 KST)이라 체인브리프 게시 0. 큐 scheduled는 Perpline 1/3~1/7뿐. TG via=x 가입 0(data/tg-joins.json joins 0건).
 
 ## 한도 대기 (11/26~)
 - ORDERS 12행(밤이사→세준): Typefully 월 한도 풀릴 때까지 X 예약을 더 쌓지 않는다. 11/26 회차 예약 0. 한도 초기화일·업그레이드 결정은 세준 대기.
@@ -175,3 +176,6 @@
 | 12/27 | 초안 | 브리핑+TG(단일) 12373618 갱신 — 12/27 am 브리핑 3줄(칩 수출통제법 미서명·FOMC 의사록 수 / 中 1~11월 공업이익 오늘 / 리도 Launchnodes 검증인 철수·키 접근 흔적 없음) + en.x, 277자, 한도로 미예약 | briefing en 2026-12-27-am | 12373618 |
 | 12/27 | 초안 | 뉴스(단일) 12469405 교체 — 中 1~11월 공업이익 +14.8%(10월까지 16.0%)·11월 단월 +4.9%(10월 20.1%)·전자 +103.1%·자동차 -28.5%, 259자 | flash en 2026-12-27-1244-china-industrial-profits-jan-nov-14-8pct | 12469405 |
 | 12/27 | 초안 | 실험·이번 주 경제 일정(2026 남은 날)+TG(단일) 12373616 갱신 — 월 월가·BTC ETF 재개 / 수 FOMC 의사록 2pm ET·한국 폐장 / 목 中 PMI·한국 CPI / 금 美日韓 휴장 / 1/1 칩법 시한, 277자 | briefing en 2026-12-27-am · 2026-12-26-am · flash en 2026-12-26-2124 | 12373616 |
+| 12/28 | 초안 | 브리핑+TG(단일) 12373618 갱신 — 12/28 am 브리핑 3줄(트럼프 칩법 서명도 거부권도 안 함·1/1 발효 / 中 대응 조치 아직 미발표 / 현물 BTC ETF 흐름 데이터 오늘 마감 뒤 재개) + en.x, 263자, 한도로 미예약 | briefing en 2026-12-28-am | 12373618 |
+| 12/28 | 초안 | 뉴스(단일) 12469405 교체 — 아시아 증시 2026 마지막 주 하락 출발: 닛케이 약 -0.4%·항셍 약 -1%(AI주)·S&P 선물 약 -0.3%, 美 칩 규제법 발효 앞, 261자 | flash en 2026-12-28-1444-asia-stocks-slip-us-chip-curbs | 12469405 |
+| 12/28 | 초안 | 실험·이번 주 경제 일정(마지막 4거래일)+TG(단일) 12373616 갱신 — 월 BoJ 의견요지·2·5년물 입찰 / 수 도쿄·서울 폐장·FOMC 의사록 2pm ET·中 PMI / 목 실업수당·채권 조기마감 / 금 美 휴장·칩법 발효, 264자 | briefing en 2026-12-28-am | 12373616 |
