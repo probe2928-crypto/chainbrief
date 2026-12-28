@@ -1,3 +1,10 @@
+## 2026-12-29 새벽 점검
+- Actions: 7개 저장소 지난 24시간 실패 2건 — Supabase keep-alive(12/10부터 연속 실패, 세준 조치: Supabase 대시보드에서 프로젝트 상태 확인·Restore), 스토어 앱 iOS luft·qurator 15분 만에 cancelled(스텝 0개, 러너 미배정 추정 → 재실행 1회)
+- 체인브리프 '빌드 및 배포' 마지막 성공 12-28 18:02 UTC(점검 시점 약 20분 전)
+- 라이브 사이트·속보 시각: 세션 네트워크 403, WebFetch 무응답으로 미확인
+- 예약 작업: FAILED 0 · CoinW KOL 섭외 승인 대기 1
+- lifejunjun·yeobaek 저장소는 이 세션 권한 밖
+
 ## 2026-12-28 새벽 점검
 - Actions: 저장소 7곳 지난 24시간 failure 0 (pages 배포 cancelled는 후속 실행으로 대체됨)
 - 라이브 사이트 14곳은 세션 네트워크 제한(403)으로 열람 못 함 → 미확인
