@@ -8895,6 +8895,129 @@
      "(direct) / (none)": 33
     }
    }
+  },
+  {
+   "date": "2026-12-27",
+   "tz_note": "GA4 어제(12/27 KST), 수집 2026-12-28 월 09:00 KST. 호스트(hostName)로 사이트 구분. Supermetrics 체험 만료(11/14)·무료 일일 한도로 GAWA 7쿼리 성공 후 FB TRIAL_EXPIRED. GSC는 OpenSEO(chainbrief github.io 속성, 12/19~25)만 확인. 사이트 감사는 OpenSEO 크레딧 25(<100)로 건너뜀",
+   "total": {
+    "users": 55,
+    "sessions": 55,
+    "views": 56,
+    "gsc_clicks": 0,
+    "gsc_impr": 0,
+    "note": "사용자 33→55(+67%), 세션 33→55, 조회 33→56. 체인브리프 23→45가 증가분 전부(중국발 세션 20→32·미국 11, 12/26 코인베이스 기사 페이스북 유입 2). 매출 3사업: Perpline 10→10(변화 없음)·LUFT·QURATOR GA 0. GSC 클릭·노출은 확인된 속성(chainbrief github.io)만 0"
+   },
+   "sites": {
+    "luft": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "qurator": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "lifejunjun": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "yeobaek": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "blockkey": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "oriel": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "chainbrief": {
+     "users": 45,
+     "sessions": 45,
+     "views": 46,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "note": "chainbrief.app 행. 전일 23→45(+96%). GSC는 github.io/chainbrief 속성 12/19~25 0클릭·0노출(chainbrief.app 속성은 OpenSEO에 미선택이라 미확인)"
+    },
+    "perpline": {
+     "users": 10,
+     "sessions": 10,
+     "views": 10,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "perpline.tech 행. 전일 10→10(0%). GSC 미확인(슈퍼메트릭스 GW 쿼리가 끝나지 않음)"
+    }
+   },
+   "social": {
+    "fb": {
+     "status": "미확인",
+     "note": "FB 조회 TRIAL_EXPIRED(Supermetrics 체험 만료·무료 한도 소진)"
+    },
+    "ig": {
+     "status": "미확인",
+     "note": "IGI 연결 없음(재연결 필요)"
+    },
+    "li": {
+     "status": "미확인",
+     "note": "Supermetrics 한도 소진으로 조회 못함"
+    },
+    "x": {
+     "status": "미확인",
+     "note": "보드 값 읽지 못함"
+    }
+   },
+   "top": {
+    "pages": {
+     "chainbrief": [
+      "/ 4조회",
+      "/en/issue/regulation/ 4조회",
+      "/articles/2026-12-26-pm-coinbase-christmas-deposit-bug-exploit/ 2조회(페이스북)"
+     ],
+     "perpline": [
+      "/guides/okx-vs-bingx-futures-fees.html 3조회",
+      "/guides/binance-futures-fees.html 2조회",
+      "/ 1조회"
+     ]
+    },
+    "countries": {
+     "chainbrief": {
+      "CN": 32,
+      "US": 11,
+      "KR": 1,
+      "SE": 1
+     },
+     "perpline": {
+      "US": 5,
+      "CN": 2,
+      "BR": 1,
+      "CO": 1,
+      "JP": 1
+     }
+    },
+    "sources": {
+     "(direct) / (none)": 53,
+     "m.facebook.com / referral": 2
+    }
+   }
   }
  ]
 }
