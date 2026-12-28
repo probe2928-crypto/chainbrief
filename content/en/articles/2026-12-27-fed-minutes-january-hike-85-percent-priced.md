@@ -5,6 +5,9 @@ category: Global
 author: Scott Park
 region: US
 summary: Futures traders have all but locked in another rate increase for Jan. 27. The December minutes, due at 2 p.m. Eastern on Dec. 30, are the last official word from the Fed before that vote, and bitcoin is ending the year 44% lower while the 10-year yield sits above 5%.
+image: media/articles/2026-12-27-fed-minutes-january-hike-85-percent-priced.png
+image_alt: Graphic on the Fed minutes due Dec. 30 at 2 p.m. ET with a January hike about 85% priced in. December projections: 9 of 18 participants see a further 0.50 point of hikes in 2027 and 8 of 18 see 0.75 point; median end-2027 rate 4.625% versus 4.125% in September. Core PCE 3.4% in November, 10-year yield 5.03%, fed funds 4%-4.25%
+image_note: AI-made graphic based on this article
 ---
 A month before the Federal Reserve meets again, the bond market has already made up its mind. Fed funds futures put the chance of another quarter-point increase at the Jan. 26-27 meeting at about 85%, according to CME FedWatch data before Christmas. That leaves one piece of official Fed text between now and the vote: the minutes of the December meeting, out Wednesday, Dec. 30, at 2 p.m. Eastern (19:00 UTC, or 3 a.m. Thursday in Hong Kong and Singapore).
 

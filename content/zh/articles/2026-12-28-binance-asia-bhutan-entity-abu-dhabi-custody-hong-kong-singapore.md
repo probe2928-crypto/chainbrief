@@ -5,6 +5,9 @@ category: 交易所
 author: Scott Park
 region: 海外
 summary: 从2027年1月1日起，收到通知的币安用户将改由注册在不丹格列普正念城的Binance Asia Pte. Ltd.提供服务。新条款称该公司受当地金融监管机构监管，但截至12月27日公开名录里还查不到它；交易撮合、清算和部分托管仍在阿布扎比。香港和新加坡对“谁替客户管币”的要求，与这套安排很不一样。
+image: media/articles/2026-12-28-binance-asia-bhutan-entity-abu-dhabi-custody-hong-kong-singapore.png
+image_alt: 币安元旦更换签约方图解——签约方和数据控制者为不丹格列普的Binance Asia Pte. Ltd.（注册编号A0178104K），撮合和清算在阿布扎比ADGM的Nest Trading和Nest Exchange，托管可委任Nest Clearing and Custody次级托管，争议适用ADGM法律、ICC仲裁；对照香港持牌平台全资关联实体托管、私钥在港、冷钱包至少98%，新加坡2025年6月30日起DTSP制度
+image_note: AI 制作图卡（文章内容整理）
 ---
 
 12月26日，一部分币安用户在App里收到弹窗：四天后，也就是2027年1月1日起，和他们签合同、替他们保管个人资料的公司要换成Binance Asia Pte. Ltd.。不想接受的办法只有一个，元旦前关掉账户；元旦后继续使用，就算同意新条款。
