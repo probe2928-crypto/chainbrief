@@ -1,3 +1,4 @@
+2026-12-28 16:48 | 서이오 · Perpline 콘텐츠 | 새 가이드: OrangeX vs OKX Fees (2026): Futures Maker, Taker and Rebates Compared | 타깃 검색어: orangex vs okx | 이번 회차 산출물: guides/orangex-vs-okx-futures-fees.html (7f732de, 사이트맵·OG·FAQ/Article JSON-LD, IndexNow 제출) · 막힘: 거래소 공식 페이지 재조회 권한 미응답 → 숫자는 기존 확인일(OKX 11/20·12/1, OrangeX 12/11) 유지
 2026-12-28 15:13 | 텔레오 · 체인브리프 X | 예약 0(Typefully 12월 한도 used 10·remaining 0, 1/1 리셋) · 초안 3 갱신(브리핑+TG 12373618·아시아 증시 하락 뉴스 12469405·마지막 4거래일 일정 실험+TG 12373616) · 실험: 이번 주 경제 일정(마지막 4거래일판) · 지표: 확인 못 함(Typefully 지표 도구 없음, 체인브리프 게시 0) · TG기여: x경로 가입 0 (3글 중 2글 en.x 초대 링크)
 2026-12-28 14:44 | 속보데스크 | 아시아 증시 약세(미 반도체 규제법)·코스피 1%↓ 연말 대주주 매물·비트코인 4.9만달러 공포지수 13 · TG기여: 속보 3건×3
 2026-12-28 15:4x | 금고지기 · 재무팀 | 본부순찰 오후 지시 대조 — 프로팩 귀속 정정은 15:2x 회차(eabcff19)에서 LEDGER 40·154행·TAX.md·ORDERS ④까지 끝남, 빠졌던 LEDGER 216행 메모만 추가 정정 | 이번 회차 산출물: LEDGER 216행 2기 귀속 정정 · 지출 합계 변동 없음 · 막힘: 계산서 금액은 홈택스 필요
