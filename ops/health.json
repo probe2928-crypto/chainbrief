@@ -1,125 +1,73 @@
 {
- "at": "2026-12-28T03:40:00+09:00",
+ "at": "2026-12-29T03:40+09:00",
  "repos": [
   {
    "repo": "chainbrief",
-   "lastRun": "성공 또는 취소(pages 배포 중복)만 확인",
-   "failures": [],
-   "fixed": []
+   "lastRun": "2026-12-28T18:02:31Z success",
+   "failures": [
+    "회원 서버 깨우기(Supabase keep-alive) 12/28 08:06Z failure — 12/10부터 연속 6회",
+    "스토어 앱 12/27 22:36Z — ios luft·qurator 잡이 스텝 없이 15분 만에 cancelled(러너 미배정 추정)"
+   ],
+   "fixed": [
+    "스토어 앱 failed jobs 재실행 1회 요청(run 52182251457)"
+   ]
   },
   {
    "repo": "perpline",
-   "lastRun": "성공 또는 취소(pages 배포 중복)만 확인",
+   "lastRun": "2026-12-28T07:47:29Z success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "luft",
-   "lastRun": "성공 또는 취소(pages 배포 중복)만 확인",
+   "lastRun": "2026-12-25T05:49:24Z success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "qurator",
-   "lastRun": "성공 또는 취소(pages 배포 중복)만 확인",
+   "lastRun": "2026-12-28T14:25:21Z success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "oriel",
-   "lastRun": "성공 또는 취소(pages 배포 중복)만 확인",
+   "lastRun": "2026-12-28T01:45:12Z success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "blockkey",
-   "lastRun": "성공 또는 취소(pages 배포 중복)만 확인",
+   "lastRun": "2026-11-05T05:00:49Z success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "firstbrick",
-   "lastRun": "성공 또는 취소(pages 배포 중복)만 확인",
+   "lastRun": "2026-12-28T01:45:12Z success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "lifejunjun",
-   "lastRun": "확인 못 함",
-   "failures": [
-    "이 세션에 저장소 권한 없음"
-   ],
+   "lastRun": "미확인",
+   "failures": [],
    "fixed": []
   },
   {
    "repo": "yeobaek",
-   "lastRun": "확인 못 함",
-   "failures": [
-    "이 세션에 저장소 권한 없음"
-   ],
+   "lastRun": "미확인",
+   "failures": [],
    "fixed": []
   }
  ],
  "sites": [
   {
-   "url": "https://chainbrief.app/",
+   "url": "github.io 전체·lifejunjun.com",
    "ok": null,
-   "note": "확인 못 함 — 세션 네트워크 허용 목록에서 차단(403)"
-  },
-  {
-   "url": "https://chainbrief.app/en/",
-   "ok": null,
-   "note": "확인 못 함 — 세션 네트워크 허용 목록에서 차단(403)"
-  },
-  {
-   "url": "https://chainbrief.app/zh/",
-   "ok": null,
-   "note": "확인 못 함 — 세션 네트워크 허용 목록에서 차단(403)"
-  },
-  {
-   "url": "https://chainbrief.app/api/en/feed.json",
-   "ok": null,
-   "note": "확인 못 함 — 세션 네트워크 허용 목록에서 차단(403)"
-  },
-  {
-   "url": "perpline",
-   "ok": null,
-   "note": "확인 못 함 — 세션 네트워크 허용 목록에서 차단(403)"
-  },
-  {
-   "url": "luft",
-   "ok": null,
-   "note": "확인 못 함 — 세션 네트워크 허용 목록에서 차단(403)"
-  },
-  {
-   "url": "qurator",
-   "ok": null,
-   "note": "확인 못 함 — 세션 네트워크 허용 목록에서 차단(403)"
-  },
-  {
-   "url": "oriel",
-   "ok": null,
-   "note": "확인 못 함 — 세션 네트워크 허용 목록에서 차단(403)"
-  },
-  {
-   "url": "blockkey",
-   "ok": null,
-   "note": "확인 못 함 — 세션 네트워크 허용 목록에서 차단(403)"
-  },
-  {
-   "url": "yeobaek",
-   "ok": null,
-   "note": "확인 못 함 — 세션 네트워크 허용 목록에서 차단(403)"
-  },
-  {
-   "url": "https://lifejunjun.com/",
-   "ok": null,
-   "note": "확인 못 함 — 세션 네트워크 허용 목록에서 차단(403)"
+   "note": "미확인 — 세션 네트워크 403, WebFetch 권한 무응답"
   }
  ],
  "failedTasks": [],
- "notes": [
-  "CoinW KOL 섭외(trig_01Y5rFUCCLC9DXCdE6w9TsVk) 마지막 실행이 승인 대기로 멈춤 — 실패 아님",
-  "체인브리프 빌드 및 배포 마지막 성공 2026-12-27T16:29Z, 이후 푸시 없음(기록상 failure 0)"
- ]
+ "notes": "예약 작업 활성 전부 확인: FAILED 0 · CoinW KOL 섭외는 승인 대기(PENDING)로 멈춤"
 }
