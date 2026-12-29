@@ -1,4 +1,5 @@
 2026-12-29 10:49 | 속보데스크 | 미 희토류주 급등·코스피 배당락 620종목·비트코인 4만8,480달러 · TG기여: 속보 3건×3
+- 2026-12-29 11:30 KST [Perpline] 오늘 할 일: 텔레그램 확인(XMAS·CUP 등록·문의 0) · 유료 테스트 계획 ops/perpline/PAID-TEST.md 작성(Telega.io 5채널 1차 약 $170) — 세준 예산·충전 대기 · Typefully는 @chainbrief_hq만 연결돼 Perpline X 예약 불가 확인(X는 캡차 해제가 유일한 길).
 2026-12-29 10:43 | 서이오 · Perpline 콘텐츠 | 새 가이드: OrangeX Sign Up & Referral Code (2026): Register, KYC, UID and 50% of Fees Back | 'orangex referral code' | 이번 회차 산출물: guides/orangex-sign-up.html(약 1,500단어, 공식 도움말 4개 12/29 확인 — 이메일 가입·KYC0 보기만 가능·개인 KYC 일 출금 100만 USDT·구글 OTP·UID, 페이백 예시 월 $35~$40, FAQ 3·JSON-LD·OG·사이트맵) · IndexNow 제출 · OpenSEO 크레딧 25라 키워드 도구 생략
 2026-12-29 10:25 | 홍보라 · 트롯 쇼츠 훅 | 성과 확인 33편 · 훅 제안 3 · 핵심 발견: 하루 3.9만 간 AI 립싱크 채널 쇼츠가 우리 T2(무대+컷 전환+로고, 첫 가사 1초)와 같은 짜임 → 1월 첫 주 T2 2편 제안 · 채널은 여드레째 새 편 0, 상·하위 10편 모두 +0
 2026-12-29 10:2x | 미팅정 · 미팅 비서 | 새 답장 0 · 확정 0 · 리마인더 0 | 이번 회차 산출물: ORDERS 미팅 줄 12/29 아침 상태 갱신 — 12/28 19:2x 이후 8곳·FEED·Yellow Boat 새 답장·자동응답·반송 0, 캘린더 12/29~1/7 일정 0, 새 발송 0 · 막힘: 무응답 5곳(F-I·ECPAT 대만·Asian Hope·글로벌케어·인천아트쇼) 리마인더 소진 — 감시 계속/종료와 FEED 감사 메일 처리는 세준 판단 필요
