@@ -1,73 +1,12 @@
-{
- "at": "2026-12-29T03:40+09:00",
- "repos": [
-  {
-   "repo": "chainbrief",
-   "lastRun": "2026-12-28T18:02:31Z success",
-   "failures": [
-    "회원 서버 깨우기(Supabase keep-alive) 12/28 08:06Z failure — 12/10부터 연속 6회",
-    "스토어 앱 12/27 22:36Z — ios luft·qurator 잡이 스텝 없이 15분 만에 cancelled(러너 미배정 추정)"
-   ],
-   "fixed": [
-    "스토어 앱 failed jobs 재실행 1회 요청(run 52182251457)"
-   ]
-  },
-  {
-   "repo": "perpline",
-   "lastRun": "2026-12-28T07:47:29Z success",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "luft",
-   "lastRun": "2026-12-25T05:49:24Z success",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "qurator",
-   "lastRun": "2026-12-28T14:25:21Z success",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "oriel",
-   "lastRun": "2026-12-28T01:45:12Z success",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "blockkey",
-   "lastRun": "2026-11-05T05:00:49Z success",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "firstbrick",
-   "lastRun": "2026-12-28T01:45:12Z success",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "lifejunjun",
-   "lastRun": "미확인",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "yeobaek",
-   "lastRun": "미확인",
-   "failures": [],
-   "fixed": []
-  }
- ],
- "sites": [
-  {
-   "url": "github.io 전체·lifejunjun.com",
-   "ok": null,
-   "note": "미확인 — 세션 네트워크 403, WebFetch 권한 무응답"
-  }
- ],
- "failedTasks": [],
- "notes": "예약 작업 활성 전부 확인: FAILED 0 · CoinW KOL 섭외는 승인 대기(PENDING)로 멈춤"
-}
+{"at":"2026-12-29T00:48:06Z","repos":[
+{"repo":"chainbrief","lastRun":"빌드 및 배포 마지막 성공 2026-12-28T23:45Z, 00:43Z 실행 중","failures":["회원 서버 깨우기(Supabase keep-alive) 12/28 08:06Z 실패, 12/7부터 반복","스토어 앱(LUFT·QURATOR·인생준준) 12/27 22:36Z LUFT iOS 잡 취소(재시도 2회차도)"],"fixed":[]},
+{"repo":"perpline","lastRun":"pages build 성공 12/28","failures":[],"fixed":[]},
+{"repo":"qurator","lastRun":"pages build 성공 12/28","failures":[],"fixed":[]},
+{"repo":"oriel","lastRun":"빌드 및 배포 성공 12/28","failures":[],"fixed":[]},
+{"repo":"firstbrick","lastRun":"빌드 및 배포 성공 12/28","failures":[],"fixed":[]},
+{"repo":"luft","lastRun":"24h 실행 없음","failures":[],"fixed":[]},
+{"repo":"blockkey","lastRun":"24h 실행 없음","failures":[],"fixed":[]},
+{"repo":"lifejunjun","lastRun":"미확인","failures":["이번 세션에 저장소 접근 권한 없음"],"fixed":[]},
+{"repo":"yeobaek","lastRun":"미확인","failures":["이번 세션에 저장소 접근 권한 없음"],"fixed":[]}],
+"sites":[{"url":"all","ok":null,"note":"미확인: 이번 세션 네트워크가 chainbrief.app·github.io·lifejunjun.com 접속 차단, WebFetch 권한 무응답"}],
+"failedTasks":[]}
