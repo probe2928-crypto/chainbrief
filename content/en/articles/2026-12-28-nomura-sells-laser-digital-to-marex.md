@@ -5,6 +5,9 @@ category: Industry
 author: Scott Park
 region: EU
 summary: Japan's biggest brokerage has agreed to sell its Switzerland-based crypto unit to London-based broker Marex, with no price disclosed and closing targeted for the first half of 2027. The exit follows a loss-making 2025, a mostly idle trading desk and capital rules that make crypto expensive for bank-style balance sheets.
+image: media/articles/2026-12-28-nomura-sells-laser-digital-to-marex.png
+image_alt: Nomura to Marex graphic — timeline from Laser Digital's 2022 launch through its 2026 OCC conditional approval and Japan registration, the Nov 11 Bloomberg report, the Dec 28 agreement and a first-half 2027 target close; 1,250% Basel risk weight, ¥10.6bn pretax loss in Nomura's European unit in Q4 2025, bitcoin near $48,000
+image_note: AI-made graphic based on this article
 ---
 In August, Laser Digital became the first new firm in roughly four years to register as a crypto exchange operator in Japan. In May, U.S. bank regulators gave it a conditional green light for a national trust bank. On Monday, its owner agreed to sell it.
 
