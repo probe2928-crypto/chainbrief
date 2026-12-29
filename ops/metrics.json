@@ -9018,6 +9018,133 @@
      "m.facebook.com / referral": 2
     }
    }
+  },
+  {
+   "date": "2026-12-28",
+   "tz_note": "GA4 어제(12/28 KST), 수집 2026-12-29 화 09:00 KST. Supermetrics 체험 만료(11/14)·무료 일일 한도 소진(TRIAL_EXPIRED)으로 GA는 OpenSEO 프로젝트 CHAINBRIEF의 GA4(속성 263527390) 읽기로 대체. 사용자=세션=조회(페이지·세션당 1조회라 호스트별은 조회 수와 같게 둠). 월요일 아님 → 사이트 감사 생략(OpenSEO 크레딧 25<100)",
+   "total": {
+    "users": 103,
+    "sessions": 103,
+    "views": 103,
+    "gsc_clicks": 0,
+    "gsc_impr": 0,
+    "note": "사용자 55→103(+87%), 세션 55→103, 조회 56→103. 체인브리프 45→73이 증가분의 절반(+28), Perpline 10→23(+13), QURATOR 0→3·여백 0→4. 유입 직접 99·페이스북 3(facebook.com)·다음 검색 1. 매출 3사업: Perpline 10→23·LUFT 0·QURATOR 3(github.io 행). GSC는 확인된 속성(chainbrief github.io)만 0"
+   },
+   "sites": {
+    "luft": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "qurator": {
+     "users": 3,
+     "sessions": 3,
+     "views": 3,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "probe2928-crypto.github.io/qurator 행. 전일 0→3"
+    },
+    "lifejunjun": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "yeobaek": {
+     "users": 4,
+     "sessions": 4,
+     "views": 4,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "probe2928-crypto.github.io/yeobaek 행. 전일 0→4"
+    },
+    "blockkey": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "oriel": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "chainbrief": {
+     "users": 73,
+     "sessions": 73,
+     "views": 73,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "note": "chainbrief.app 행. 전일 45→73(+62%). 언어별 조회 en 34·zh 25·한국어 14. GSC는 github.io/chainbrief 속성 12/26~28 0건(chainbrief.app 속성은 미선택이라 미확인)"
+    },
+    "perpline": {
+     "users": 23,
+     "sessions": 23,
+     "views": 23,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "perpline.tech 행. 전일 10→23(+130%, 절대치 +13). 조회 상위: bitget-sign-up.html 2·bitunix-vs-bingx-futures-fees 2·blofin-futures-fees 2. GSC 미확인"
+    }
+   },
+   "social": {
+    "fb": {
+     "status": "미확인",
+     "note": "Supermetrics 체험 만료로 조회 불가"
+    },
+    "ig": {
+     "status": "미확인",
+     "note": "IGI 연결 없음·Supermetrics 만료"
+    },
+    "li": {
+     "status": "미확인",
+     "note": "Supermetrics 체험 만료로 조회 불가"
+    },
+    "x": {
+     "status": "미확인",
+     "note": "보드 social 컬렉션에 최신 metrics_<날짜> 없음(11월 값까지만)"
+    }
+   },
+   "top": {
+    "pages": {
+     "chainbrief": [
+      "/en/articles/2026-12-26-coinbase-christmas-bug-small-loss-86-million/ 20조회",
+      "/ 4조회",
+      "/en/articles/2026-12-25-uae-world-liberty-exit-january-probes/ 4조회"
+     ],
+     "perpline": [
+      "/bitget-sign-up.html 2조회",
+      "/bitunix-vs-bingx-futures-fees.html 2조회",
+      "/blofin-futures-fees.html 2조회"
+     ]
+    },
+    "countries": {
+     "all_sites": {
+      "CN": 48,
+      "US": 44,
+      "KR": 2,
+      "SE": 2,
+      "BR": 1,
+      "CA": 1,
+      "EC": 1,
+      "JM": 1,
+      "KE": 1,
+      "SG": 1,
+      "TW": 1,
+      "GB": 1
+     }
+    },
+    "sources": {
+     "(direct) / (none)": 99,
+     "facebook.com / referral": 3,
+     "daum / organic": 1
+    }
+   }
   }
  ]
 }
