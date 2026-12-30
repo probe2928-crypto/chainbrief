@@ -1,79 +1,95 @@
 {
- "at": "2026-12-29T18:30:00Z",
+ "at": "2026-12-31T03:28+09:00",
  "repos": [
   {
    "repo": "chainbrief",
-   "lastRun": "2026-12-29T17:15:19Z success",
-   "failures": [
-    "회원 서버 깨우기 12/28 08:06Z 실패(24h 밖, 반복)"
-   ],
+   "lastRun": "2026-12-30T18:16Z success",
+   "failures": [],
    "fixed": []
   },
   {
    "repo": "perpline",
-   "lastRun": "2026-12-29T07:44:07Z success",
+   "lastRun": "2026-12-30T07:42Z success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "luft",
-   "lastRun": "2026-12-29T10:35:57Z success",
+   "lastRun": "2026-12-29T10:35Z success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "qurator",
-   "lastRun": "2026-12-29T14:27:39Z success(취소 1건은 동시 실행 정리)",
+   "lastRun": "2026-12-30T14:24Z success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "oriel",
-   "lastRun": "2026-12-29T02:14:36Z success",
-   "failures": [],
-   "fixed": []
-  },
-  {
-   "repo": "firstbrick",
-   "lastRun": "2026-12-29T02:14:36Z success",
+   "lastRun": "2026-12-30T05:27Z success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "blockkey",
-   "lastRun": "2026-11-05T05:00:49Z success(최근 활동 없음)",
+   "lastRun": "2026-11-05 success",
    "failures": [],
    "fixed": []
   },
   {
-   "repo": "lifejunjun",
-   "lastRun": null,
-   "failures": [
-    "접근 권한 없음(이 작업에 미부여)"
-   ],
-   "fixed": []
-  },
-  {
-   "repo": "yeobaek",
-   "lastRun": null,
-   "failures": [
-    "접근 권한 없음(이 작업에 미부여)"
-   ],
+   "repo": "firstbrick",
+   "lastRun": "2026-12-30T05:27Z success",
+   "failures": [],
    "fixed": []
   }
  ],
  "sites": [
   {
-   "url": "https://chainbrief.app/",
+   "url": "chainbrief.app",
    "ok": null,
-   "note": "점검 불가: 프록시 403, WebFetch 권한 무응답"
+   "note": "미확인(네트워크 차단·WebFetch 권한 미응답)"
   },
   {
-   "url": "https://perpline.com/",
+   "url": "probe2928-crypto.github.io/perpline",
    "ok": null,
-   "note": "점검 불가: 프록시 403"
+   "note": "미확인(네트워크 차단·WebFetch 권한 미응답)"
+  },
+  {
+   "url": "luft",
+   "ok": null,
+   "note": "미확인(네트워크 차단·WebFetch 권한 미응답)"
+  },
+  {
+   "url": "qurator",
+   "ok": null,
+   "note": "미확인(네트워크 차단·WebFetch 권한 미응답)"
+  },
+  {
+   "url": "oriel",
+   "ok": null,
+   "note": "미확인(네트워크 차단·WebFetch 권한 미응답)"
+  },
+  {
+   "url": "blockkey",
+   "ok": null,
+   "note": "미확인(네트워크 차단·WebFetch 권한 미응답)"
+  },
+  {
+   "url": "yeobaek",
+   "ok": null,
+   "note": "미확인(네트워크 차단·WebFetch 권한 미응답)"
+  },
+  {
+   "url": "lifejunjun.com",
+   "ok": null,
+   "note": "미확인(네트워크 차단·WebFetch 권한 미응답)"
   }
  ],
  "failedTasks": [],
- "note": "FAILED 상태 예약 작업 없음(확인한 범위). CoinW KOL 섭외(trig_01Y5rFUCCLC9DXCdE6w9TsVk)는 승인 대기 중. | Supabase keep-alive 12/28 실패(회원 서버 응답 없음, 세준 조치 필요)"
+ "notes": [
+  "Supabase keep-alive 마지막 실패 12/28(세준 Restore 필요)",
+  "lifejunjun·yeobaek 저장소 접근 권한 없음",
+  "CoinW KOL 작업 승인 대기 1"
+ ]
 }
