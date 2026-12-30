@@ -5,6 +5,9 @@ category: Policy
 author: Scott Park
 region: US
 summary: A research firm found dozens of brand-new Polymarket accounts that wagered on a U.S. strike on Cuba before it was announced. The pattern lands days after Congress sent Trump a bill banning war and death contracts, a ban written for federally regulated markets rather than offshore ones.
+image: media/articles/2026-12-29-polymarket-cuba-strike-bets-death-bets-act.png
+image_alt: Polymarket Cuba strike bets graphic — 61 brand-new accounts, 43 of which bet within an hour of opening; about $17,000 staked versus roughly $143,000 to collect (about 8x, BetInt). One account: opened 12:23 a.m. ET, bet $1,127 at 12:58 a.m., Trump announced the strike at 2:08 a.m. DEATH BETS Act passed the Senate unanimously Nov 19 and the House by voice vote Dec 21, now awaiting Trump
+image_note: AI-made graphic based on this article
 ---
 At 12:23 a.m. Eastern time on Monday, someone opened a new account on Polymarket. Thirty-five minutes later it placed one bet, $1,127, that the United States would strike Cuba. At 2:08 a.m., President Donald Trump announced that it had.
 
