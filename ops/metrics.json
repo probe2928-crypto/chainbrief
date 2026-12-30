@@ -9145,6 +9145,125 @@
      "daum / organic": 1
     }
    }
+  },
+  {
+   "date": "2026-12-29",
+   "tz_note": "GA4 어제(12/29 KST), 수집 2026-12-30 수 09:00 KST. Supermetrics 체험 만료(TRIAL_EXPIRED)라 GA는 OpenSEO GA4(속성 263527390, 호스트별) 읽기로 대체. 사용자=세션(페이지당 1조회 아님: 조회 56·세션 56·사용자 56). 수요일이라 OpenSEO 감사 생략",
+   "total": {
+    "users": 56,
+    "sessions": 56,
+    "views": 56,
+    "gsc_clicks": 0,
+    "gsc_impr": 0,
+    "note": "사용자 103→56(-46%), 조회 103→56. 체인브리프 73→26(-64%, 12/26 코인베이스 기사 20→15조회 등 전일 급증분 소멸), Perpline 23→29(+26%), lifejunjun 0→1(페이스북 유입). 매출 3사업: Perpline 23→29·LUFT 0·QURATOR 0. 유입 직접 55·페이스북 1. 국가 미국 28·중국 26·파키스탄 1·필리핀 1. GSC는 확인된 속성(chainbrief github.io) 12/26~29 모두 0"
+   },
+   "sites": {
+    "luft": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "qurator": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "전일 3→0"
+    },
+    "lifejunjun": {
+     "users": 1,
+     "sessions": 1,
+     "views": 1,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "probe2928-crypto.github.io/lifejunjun 행, facebook.com 유입 1"
+    },
+    "yeobaek": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "전일 4→0"
+    },
+    "blockkey": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "oriel": {
+     "users": 0,
+     "sessions": 0,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "chainbrief": {
+     "users": 26,
+     "sessions": 26,
+     "views": 26,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "note": "chainbrief.app 행. 전일 73→26. GSC는 github.io/chainbrief 속성만 확인(chainbrief.app 속성 미확인)"
+    },
+    "perpline": {
+     "users": 29,
+     "sessions": 29,
+     "views": 29,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "perpline.tech 행. 전일 23→29(+6). 상위는 2조회 동률(/·binance-vs-blofin·binance-vs-deepcoin 등), GSC 미확인"
+    }
+   },
+   "social": {
+    "fb": {
+     "status": "미확인",
+     "note": "Supermetrics 체험 만료로 조회 불가"
+    },
+    "ig": {
+     "status": "미확인",
+     "note": "IGI 연결 없음·Supermetrics 만료"
+    },
+    "li": {
+     "status": "미확인",
+     "note": "Supermetrics 체험 만료로 조회 불가"
+    },
+    "x": {
+     "status": "미확인",
+     "note": "보드 social 컬렉션에 metrics_<날짜> 없음(posts_11/10까지만)"
+    }
+   },
+   "top": {
+    "pages": {
+     "chainbrief": [
+      "/en/articles/2026-12-26-coinbase-christmas-bug-small-loss-86-million/ 15조회",
+      "/en/articles/2026-12-27-fed-minutes-january-hike-85-percent-priced/ 4조회",
+      "/ 2조회"
+     ],
+     "perpline": [
+      "/ 2조회",
+      "/binance-vs-blofin-futures-fees.html 2조회",
+      "/binance-vs-deepcoin-futures-fees.html 2조회 (2조회 동률 10개)"
+     ]
+    },
+    "countries": {
+     "all_sites": {
+      "US": 28,
+      "CN": 26,
+      "PK": 1,
+      "PH": 1
+     }
+    },
+    "sources": {
+     "(direct) / (none)": 55,
+     "facebook.com / referral": 1
+    }
+   }
   }
  ]
 }
