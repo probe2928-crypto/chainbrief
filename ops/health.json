@@ -1,95 +1,72 @@
 {
- "at": "2026-12-31T03:28+09:00",
+ "at": "2026-12-06T03:25:00+09:00",
  "repos": [
   {
    "repo": "chainbrief",
-   "lastRun": "2026-12-30T18:16Z success",
-   "failures": [],
-   "fixed": []
+   "lastRun": "2026-12-05T18:20Z 수동 success",
+   "failures": [
+    "빌드 및 배포 5.7h 공백",
+    "회원 서버 깨우기 12/4 failure(지속)"
+   ],
+   "fixed": [
+    "빌드 수동 실행 성공"
+   ]
   },
   {
    "repo": "perpline",
-   "lastRun": "2026-12-30T07:42Z success",
+   "lastRun": "success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "luft",
-   "lastRun": "2026-12-29T10:35Z success",
+   "lastRun": "24h 내 실행 없음",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "qurator",
-   "lastRun": "2026-12-30T14:24Z success",
+   "lastRun": "success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "oriel",
-   "lastRun": "2026-12-30T05:27Z success",
+   "lastRun": "success",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "blockkey",
-   "lastRun": "2026-11-05 success",
+   "lastRun": "24h 내 실행 없음",
    "failures": [],
    "fixed": []
   },
   {
    "repo": "firstbrick",
-   "lastRun": "2026-12-30T05:27Z success",
+   "lastRun": "확인 못 함(프록시 차단)",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "lifejunjun",
+   "lastRun": "확인 못 함(권한 없음)",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "yeobaek",
+   "lastRun": "확인 못 함(권한 없음)",
    "failures": [],
    "fixed": []
   }
  ],
  "sites": [
   {
-   "url": "chainbrief.app",
+   "url": "전체 사이트",
    "ok": null,
-   "note": "미확인(네트워크 차단·WebFetch 권한 미응답)"
-  },
-  {
-   "url": "probe2928-crypto.github.io/perpline",
-   "ok": null,
-   "note": "미확인(네트워크 차단·WebFetch 권한 미응답)"
-  },
-  {
-   "url": "luft",
-   "ok": null,
-   "note": "미확인(네트워크 차단·WebFetch 권한 미응답)"
-  },
-  {
-   "url": "qurator",
-   "ok": null,
-   "note": "미확인(네트워크 차단·WebFetch 권한 미응답)"
-  },
-  {
-   "url": "oriel",
-   "ok": null,
-   "note": "미확인(네트워크 차단·WebFetch 권한 미응답)"
-  },
-  {
-   "url": "blockkey",
-   "ok": null,
-   "note": "미확인(네트워크 차단·WebFetch 권한 미응답)"
-  },
-  {
-   "url": "yeobaek",
-   "ok": null,
-   "note": "미확인(네트워크 차단·WebFetch 권한 미응답)"
-  },
-  {
-   "url": "lifejunjun.com",
-   "ok": null,
-   "note": "미확인(네트워크 차단·WebFetch 권한 미응답)"
+   "note": "프록시 403으로 직접 확인 불가"
   }
  ],
- "failedTasks": [],
- "notes": [
-  "Supabase keep-alive 마지막 실패 12/28(세준 Restore 필요)",
-  "lifejunjun·yeobaek 저장소 접근 권한 없음",
-  "CoinW KOL 작업 승인 대기 1"
- ]
+ "failedTasks": []
 }
