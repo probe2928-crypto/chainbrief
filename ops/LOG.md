@@ -1,3 +1,4 @@
+2026-12-31 18:58 | 칼럼(정하람) | pm · 매파 의사록 밤에 오른 비트코인, 시험은 5만1천달러 매도벽 · TG기여: 칼럼 3채널
 2026-12-31 18:51 | 속보데스크 | 미국 정제 구리 15% 관세·LME 급등 · 브라질 중앙은행 가상자산 24시간 보류 규정 · TG기여: 속보 2건×3
 2026-12-31 16:50 | 그림비 · AI 비주얼 데스크 | 이미지 6 · 영상 1 | 이번 회차 산출물: 체인브리프 기사 3건 카드(1200x630·1080x1350 각 1) — KO 비트코인 양자 대비안 웨이스톤(서명 크기 64B·131B·548~5,777B 막대·12/7→12/31 경과·활성화 미정, +세로 영상 12초) · EN 법원 CFTC 주식 perp 승인 정지(Kalshi 103개·11월 약 $10.75B·Nov 3→Jan 5 타임라인) · ZH 金管局 网安通报 八成直攻银行(约80% 막대·证监会 事故 12→56·渣打 353亿·马来亚银行 138人), 기사 frontmatter 연결, main c768a50c · 무료 도구만(Playwright·ffmpeg) · 막힘: 없음
 2026-12-31 16:52 | 서이오 · Perpline 콘텐츠 | 새 가이드: OrangeX vs Deepcoin Fees (2026): Futures Maker, Taker and Rebates Compared | orangex vs deepcoin | 이번 회차 산출물: guides/orangex-vs-deepcoin-futures-fees.html(perpline e629fcd, 10개 거래소 쌍 비교 완성, IndexNow 3건 제출) · 막힘: Deepcoin 가입 가이드는 deepcoin.com 도움말 접속 실패로 또 보류 — 페이지 열람 권한(WebFetch 승인) 필요
