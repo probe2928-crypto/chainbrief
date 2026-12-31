@@ -9264,6 +9264,127 @@
      "facebook.com / referral": 1
     }
    }
+  },
+  {
+   "date": "2026-12-30",
+   "tz_note": "GA4 어제(12/30 KST), 수집 2026-12-31 목 09:00 KST. Supermetrics 체험 만료(2026-11-14)라 GA는 OpenSEO GA4(속성 263527390, 호스트별 활성사용자·조회) + Supermetrics 일일 무료 한도로 국가·세션만 읽음. 사이트별 세션은 호스트 단위 미제공이라 null(전체 세션만 69). 목요일이라 OpenSEO 감사 생략",
+   "total": {
+    "users": 68,
+    "sessions": 69,
+    "views": 68,
+    "gsc_clicks": 0,
+    "gsc_impr": 0,
+    "note": "사용자 56→68(+21%), 조회 56→68, 세션 56→69. 체인브리프 26→43(+17, 12/26 코인베이스 기사 9조회·루트 3), Perpline 29→24(-5, github.io/perpline 1조회 포함), QURATOR 0→1, LUFT 0. 매출 3사업 합 29→25 소폭 감소(급변 아님). 유입 직접 67세션·chatgpt.com/ai-assistant 1·미설정 1. 국가(69명 기준) 중국 45·미국 19·한국 2·아제르바이잔/콜롬비아/모로코 각 1 — 중국 직접유입이 65%라 봇 의심. GSC는 확인된 속성(chainbrief github.io) 12/27~30 모두 0, 나머지 속성은 미확인(Supermetrics GSC 3일 합산 클릭 1·노출 1만 확인, 속성·날짜 구분 불가)"
+   },
+   "sites": {
+    "chainbrief": {
+     "users": 43,
+     "sessions": null,
+     "views": 43,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "note": "chainbrief.app 호스트. 전일 26→43. GSC는 github.io/chainbrief 속성만 확인(chainbrief.app 속성 미확인)"
+    },
+    "perpline": {
+     "users": 24,
+     "sessions": null,
+     "views": 24,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "perpline.tech 24명·23조회 + github.io/perpline 0명·1조회. 전일 29→24. GSC 미확인"
+    },
+    "luft": {
+     "users": 0,
+     "sessions": null,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "qurator": {
+     "users": 1,
+     "sessions": null,
+     "views": 1,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "github.io/qurator 1조회, 전일 0→1"
+    },
+    "lifejunjun": {
+     "users": 0,
+     "sessions": null,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null,
+     "note": "전일 1→0"
+    },
+    "yeobaek": {
+     "users": 0,
+     "sessions": null,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "blockkey": {
+     "users": 0,
+     "sessions": null,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    },
+    "oriel": {
+     "users": 0,
+     "sessions": null,
+     "views": 0,
+     "gsc_clicks": null,
+     "gsc_impr": null
+    }
+   },
+   "social": {
+    "fb": {
+     "status": "미확인",
+     "note": "Supermetrics 체험 만료로 조회 불가"
+    },
+    "ig": {
+     "status": "미확인",
+     "note": "Supermetrics 만료·연결 프로필 확인 불가"
+    },
+    "li": {
+     "status": "미확인",
+     "note": "Supermetrics 체험 만료로 조회 불가"
+    },
+    "x": {
+     "status": "미확인",
+     "note": "보드 social 컬렉션 최신 값이 posts_20261110까지이고 metrics_<날짜> 없음"
+    }
+   },
+   "top": {
+    "pages": {
+     "chainbrief": [
+      "/en/articles/2026-12-26-coinbase-christmas-bug-small-loss-86-million/ 9조회",
+      "/ 3조회",
+      "/zh/flash/ 1조회 (1조회 동률 다수)"
+     ],
+     "perpline": [
+      "/okx-sign-up.html 2조회",
+      "/gate-futures-fees.html 2조회",
+      "/btcc-vs-deepcoin-futures-fees.html 2조회 (2조회 동률 다수)"
+     ]
+    },
+    "countries": {
+     "all_sites": {
+      "CN": 45,
+      "US": 19,
+      "KR": 2,
+      "AZ": 1,
+      "CO": 1,
+      "MA": 1
+     }
+    },
+    "sources": {
+     "(direct) / (none)": 67,
+     "chatgpt.com / ai-assistant": 1,
+     "(not set)": 1
+    }
+   }
   }
  ]
 }
