@@ -1,5 +1,5 @@
 ---
-title: Strategy repurchases 43M of STRC preferred, buys no bitcoin
+title: Strategy repurchases $243M of STRC preferred, buys no bitcoin
 time: 2026-12-31T20:43:00+09:00
 category: Bitcoin
 important: false
