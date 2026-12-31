@@ -5,6 +5,9 @@ category: Policy
 author: Scott Park
 region: US
 summary: A federal judge in Manhattan has blocked the CFTC's November approvals of perpetual futures on single U.S. stocks, saying the contracts are likely security-based swaps that belong to the SEC. The agency has seven days to comply, and the three venues that listed them now face a Jan. 5 deadline.
+image: media/articles/2026-12-30-judge-freezes-cftc-stock-perps-kalshi-coinbase-bitnomial.png
+image_alt: CFTC stock perps graphic — a federal judge froze approvals at Kalshi, Coinbase Derivatives and Bitnomial, finding the contracts likely security-based swaps under the SEC. Kalshi offered 103 stock perps by Dec 1 and traded about $10.75 billion notional in November. Timeline: Nov 3 deemed approval, lawsuit and TRO denied; Dec 7 Bitnomial live; Dec 15 Coinbase lists 57 contracts; Dec 29 preliminary injunction; Jan 5 seven-day compliance deadline
+image_note: AI-made graphic based on this article
 ---
 Eight weeks ago, Kalshi listed perpetual futures on four stocks: Qualcomm, McDonald's, Amgen and Costco. By Dec. 1 it offered 103 of them, and in November alone the contracts traded roughly $10.75 billion in notional value. On Tuesday a federal judge in New York told the Commodity Futures Trading Commission that it probably never had the power to approve them.
 
