@@ -9385,6 +9385,113 @@
      "(not set)": 1
     }
    }
+  },
+  {
+   "date": "2026-12-31",
+   "tz_note": "GA4 어제(12/31 KST), 수집 2027-01-01 08:57 KST. Supermetrics 체험 만료(2026-11-14): GSC 5일치만 무료 한도로 읽었고 이후 조회는 TRIAL_EXPIRED로 막힘. GA는 OpenSEO GA4(속성 263527390) 호스트별 활성사용자·조회. 세션·국가·유입·SNS는 미확인. 금요일이라 OpenSEO 감사 생략",
+   "total": {
+    "users": 21,
+    "sessions": null,
+    "views": 22,
+    "gsc_clicks": 0,
+    "gsc_impr": 0,
+    "note": "사용자 68→21(-69%), 조회 68→22. 호스트별 합이라 중복 방문자는 겹칠 수 있음. 전일(12/30)은 중국 직접유입 65%로 봇 의심이라 그 기저효과가 큼. 매출 3사업 중 Perpline 24→3, LUFT 0, QURATOR 1→0(전부 소량). GSC 8개 사이트+chainbrief.app·perpline.tech 전부 클릭 0·노출 0"
+   },
+   "sites": {
+    "chainbrief": {
+     "users": 18,
+     "sessions": null,
+     "views": 19,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "note": "chainbrief.app 호스트 18명·19조회. 전일 43→18. GSC chainbrief.app 클릭0·노출0(12/29~31 0, 12/28 클릭1)"
+    },
+    "perpline": {
+     "users": 3,
+     "sessions": null,
+     "views": 3,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "note": "perpline.tech 3명·3조회, 전일 24→3. GSC 0/0"
+    },
+    "luft": {
+     "users": 0,
+     "sessions": null,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "qurator": {
+     "users": 0,
+     "sessions": null,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0,
+     "note": "github.io/qurator 어제 0조회(전일 1)"
+    },
+    "lifejunjun": {
+     "users": 0,
+     "sessions": null,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "yeobaek": {
+     "users": 0,
+     "sessions": null,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "blockkey": {
+     "users": 0,
+     "sessions": null,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    },
+    "oriel": {
+     "users": 0,
+     "sessions": null,
+     "views": 0,
+     "gsc_clicks": 0,
+     "gsc_impr": 0
+    }
+   },
+   "social": {
+    "fb": {
+     "status": "미확인",
+     "note": "Supermetrics 체험 만료(TRIAL_EXPIRED)로 조회 불가"
+    },
+    "ig": {
+     "status": "미확인",
+     "note": "Supermetrics 연결 프로필 없음/만료"
+    },
+    "li": {
+     "status": "미확인",
+     "note": "Supermetrics 체험 만료로 조회 불가"
+    },
+    "x": {
+     "status": "미확인",
+     "note": "보드 metrics_<날짜> 미확인(이번 회차 읽지 못함)"
+    }
+   },
+   "top": {
+    "pages": {
+     "chainbrief": [
+      "/en/articles/2026-12-26-coinbase-christmas-bug-small-loss-86-million/ 10조회",
+      "/en/listings/ 2조회",
+      "/articles/2026-12-31-pm-bitcoin-waystone-quantum-compromise/ 2조회"
+     ],
+     "perpline": [
+      "/guides/okx-futures-fees.html 1조회",
+      "/guides/gate-futures-fees.html 1조회",
+      "/guides/binance-vs-okx-futures-fees.html 1조회"
+     ]
+    },
+    "countries": "미확인",
+    "sources": "미확인"
+   }
   }
  ]
 }
