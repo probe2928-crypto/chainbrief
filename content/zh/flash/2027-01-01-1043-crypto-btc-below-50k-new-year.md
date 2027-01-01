@@ -1,9 +1,6 @@
 ---
-important: false
 title: 比特币新年首日跌回5万美元下方，报约4.94万
-important: false
 time: 2027-01-01T10:43:00+09:00
-important: false
 category: 比特币
 important: false
 ---

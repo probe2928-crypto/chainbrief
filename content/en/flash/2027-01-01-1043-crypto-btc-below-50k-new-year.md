@@ -1,9 +1,6 @@
 ---
-important: false
 title: Bitcoin Starts 2027 Below $50,000, Near $49,400
-important: false
 time: 2027-01-01T10:43:00+09:00
-important: false
 category: Bitcoin
 important: false
 ---
