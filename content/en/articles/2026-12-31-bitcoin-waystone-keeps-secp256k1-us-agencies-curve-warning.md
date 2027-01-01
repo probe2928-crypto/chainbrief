@@ -5,6 +5,9 @@ category: Technology
 author: Scott Park
 region: US
 summary: Bitcoin developers behind the Waystone post-quantum proposal will let wallets keep using the signature scheme bitcoin runs on today. Within hours, five U.S. agencies told organizations to move quickly off elliptic curves weaker than P-384, a group that by its wording takes in bitcoin's curve.
+image: media/articles/2026-12-31-bitcoin-waystone-keeps-secp256k1-us-agencies-curve-warning.png
+image_alt: Bitcoin Waystone graphic — Matt Corallo allowed standalone secp256k1 leaves at 20:41 UTC on Dec 30; three drafts, no BIP number or activation date. Two hours later five U.S. agencies set tiers: immediate mitigation for DSA, deprecated DH groups and pairing-based curves; replace quickly for prime-field curves other than P-384 and P-521, read by analysts as covering secp256k1; P-384 and P-521 not in the urgent group. Bitcoin rose about 7% to near 1,000 the same evening
+image_note: AI-made graphic based on this article
 ---
 For most of December, one question split the bitcoin developers working on quantum defenses: should a coin be spendable with nothing more than the 64-byte signature every wallet uses today? On Wednesday evening, at 20:41 UTC, Matt Corallo answered it. In a post on the Delving Bitcoin forum, he said the Waystone proposal would now allow standalone secp256k1 signatures, and that its authors were publishing draft code to match.
 
