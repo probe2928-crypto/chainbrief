@@ -1,1 +1,119 @@
-{"at":"2027-01-02T03:35+09:00","repos":[{"repo":"chainbrief","lastRun":"빌드 및 배포 success 2027-01-01T17:06Z","failures":[],"fixed":[],"note":"24시간 내 cancelled 2건(동시 실행)뿐, 실패 없음. 마지막 성공 후 1시간 초과 — 평소에도 수 시간 간격"},{"repo":"perpline","lastRun":"success 2027-01-01T07:49Z","failures":[],"fixed":[]},{"repo":"luft","lastRun":"success 2027-01-01T05:26Z","failures":[],"fixed":[]},{"repo":"qurator","lastRun":"success 2027-01-01T14:20Z","failures":[],"fixed":[]},{"repo":"blockkey","lastRun":"success 2026-11-05","failures":[],"fixed":[]},{"repo":"firstbrick","lastRun":"success 2027-01-01T01:44Z","failures":[],"fixed":[]},{"repo":"oriel","lastRun":"success 2027-01-01T01:44Z","failures":[],"fixed":[]}],"sites":[{"url":"전체","ok":null,"note":"미확인 — 셸은 github.io·lifejunjun.com 프록시 차단, WebFetch는 권한 응답 없음. lifejunjun·yeobaek 저장소는 세션 GitHub 범위 밖"}],"failedTasks":[],"notes":["예약 작업 enabled 전체 확인: FAILED 0건","CoinW KOL 작업(trig_01Y5rFUCCLC9DXCdE6w9TsVk) last_run PENDING(세준 승인 대기), 이전 회차도 다수 대기"]}
+{
+ "at": "2027-01-02T18:30:00Z",
+ "repos": [
+  {
+   "repo": "perpline",
+   "lastRun": "성공",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "luft",
+   "lastRun": "성공",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "qurator",
+   "lastRun": "성공",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "oriel",
+   "lastRun": "성공",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "blockkey",
+   "lastRun": "성공",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "firstbrick",
+   "lastRun": "성공",
+   "failures": [],
+   "fixed": []
+  },
+  {
+   "repo": "chainbrief",
+   "lastRun": "2027-01-02T16:51:10Z 성공",
+   "failures": [
+    "빌드 및 배포 마지막 성공 후 1시간 35분 공백(스케줄 지연)"
+   ],
+   "fixed": [
+    "workflow_dispatch 수동 실행 1회"
+   ]
+  },
+  {
+   "repo": "lifejunjun",
+   "lastRun": "확인 못 함",
+   "failures": [
+    "저장소 권한 없음"
+   ],
+   "fixed": []
+  },
+  {
+   "repo": "yeobaek",
+   "lastRun": "확인 못 함",
+   "failures": [
+    "저장소 권한 없음"
+   ],
+   "fixed": []
+  }
+ ],
+ "sites": [
+  {
+   "url": "chainbrief.io",
+   "ok": null,
+   "note": "네트워크 차단·웹 읽기 권한 미응답으로 확인 못 함"
+  },
+  {
+   "url": "chainbrief.io/api/en/feed.json",
+   "ok": null,
+   "note": "네트워크 차단·웹 읽기 권한 미응답으로 확인 못 함"
+  },
+  {
+   "url": "perpline",
+   "ok": null,
+   "note": "네트워크 차단·웹 읽기 권한 미응답으로 확인 못 함"
+  },
+  {
+   "url": "luft",
+   "ok": null,
+   "note": "네트워크 차단·웹 읽기 권한 미응답으로 확인 못 함"
+  },
+  {
+   "url": "qurator",
+   "ok": null,
+   "note": "네트워크 차단·웹 읽기 권한 미응답으로 확인 못 함"
+  },
+  {
+   "url": "oriel",
+   "ok": null,
+   "note": "네트워크 차단·웹 읽기 권한 미응답으로 확인 못 함"
+  },
+  {
+   "url": "blockkey",
+   "ok": null,
+   "note": "네트워크 차단·웹 읽기 권한 미응답으로 확인 못 함"
+  },
+  {
+   "url": "yeobaek",
+   "ok": null,
+   "note": "네트워크 차단·웹 읽기 권한 미응답으로 확인 못 함"
+  },
+  {
+   "url": "lifejunjun.com",
+   "ok": null,
+   "note": "네트워크 차단·웹 읽기 권한 미응답으로 확인 못 함"
+  }
+ ],
+ "failedTasks": [],
+ "notes": [
+  "CoinW KOL 작업(trig_01Y5rFUCCLC9DXCdE6w9TsVk) 세준 답변 대기 실행 누적",
+  "Supabase 깨우기 12/31 실패"
+ ]
+}
