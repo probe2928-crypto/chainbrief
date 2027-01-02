@@ -9492,6 +9492,64 @@
     "countries": "미확인",
     "sources": "미확인"
    }
+  },
+  {
+   "date": "2027-01-01",
+   "tz_note": "GA4 어제(1/1 KST), 수집 2027-01-02 토 08:57 KST. GA는 Supermetrics 무료 일일 한도+OpenSEO GA4(속성 263527390, 호스트별). 토요일이라 OpenSEO 감사 생략. 사이트별 세션은 호스트 단위 미제공이라 null(전체 세션 26)",
+   "total": {
+    "users": 26,
+    "sessions": 26,
+    "views": 26,
+    "gsc_clicks": 0,
+    "gsc_impr": 0,
+    "note": "사용자 21→26(+24%), 조회 22→26. 호스트별 합이라 중복 방문자는 겹칠 수 있음. 체인브리프 18→20, Perpline 3→5, QURATOR 0→1, LUFT 0 → 매출 3사업 합 3→6(절대값 소량, 급변 아님). GSC 10개 속성(8개+chainbrief.app·perpline.tech) 12/29~1/1 전부 클릭 0·노출 0(1/1은 집계 지연 가능). FB는 세션 무효화 오류(비밀번호 변경/보안)로 조회 불가 → 세준 재연결 필요, LinkedIn은 체험 만료(TRIAL_EXPIRED)"
+   },
+   "social": {
+    "fb": {
+     "status": "미확인",
+     "note": "Supermetrics FB 토큰 무효(비밀번호 변경 또는 Meta 보안 세션 무효화) — 재연결 필요"
+    },
+    "ig": {
+     "status": "미확인",
+     "note": "연결 프로필 확인 못 함(Supermetrics 체험 만료)"
+    },
+    "li": {
+     "status": "미확인",
+     "note": "Supermetrics 체험 만료(TRIAL_EXPIRED)로 조회 불가"
+    },
+    "x": {
+     "status": "미확인",
+     "note": "이번 회차 보드 metrics_<날짜> 읽지 못함"
+    }
+   },
+   "top": {
+    "pages": {
+     "chainbrief": [
+      "/ 7조회",
+      "/en/flash/ 3조회",
+      "/contact/ 2조회"
+     ],
+     "perpline": [
+      "/ 2조회",
+      "/cup/bitget/ 1조회",
+      "/guides/okx-vs-bitget-futures-fees.html 1조회 (1조회 동률)"
+     ]
+    },
+    "countries": {
+     "all_sites": {
+      "US": 18,
+      "CN": 3,
+      "SG": 2,
+      "BR": 1,
+      "JO": 1,
+      "KR": 1
+     }
+    },
+    "sources": {
+     "(direct) / (none)": 24,
+     "chatgpt.com / ai-assistant": 2
+    }
+   }
   }
  ]
 }
