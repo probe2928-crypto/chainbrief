@@ -5,6 +5,9 @@ category: Policy
 author: Scott Park
 region: US
 summary: The 120th Congress convenes at noon on Jan. 3 with Democrats running both chambers. Two crypto rules finalized in December, the FDIC's stablecoin rule and the CFTC's prediction-market rule, take effect within weeks, and lawmakers have already filed paperwork to undo one of them.
+image: media/articles/2027-01-01-democratic-congress-cra-crypto-rules-fdic-cftc-sec.png
+image_alt: Democratic Congress and crypto rules graphic — the 120th Congress convenes Jan. 3 at noon ET. CFTC prediction-market rule takes effect Feb. 8, with a disapproval resolution filed by Rep. Titus, a repeal pledge from Sen. Schiff and a suit by 24 states. FDIC bank stablecoin rule, final Dec. 10, takes effect Jan. 18 with no resolution filed. SEC broker crypto custody plan is still a proposal, comments due Feb. 16, with a 2% haircut on GENIUS-compliant stablecoins and 100% on others. A Review Act repeal needs a simple Senate majority, but overriding a veto takes two-thirds of both chambers
+image_note: AI-made graphic based on this article
 ---
 Three dates sit on the U.S. crypto calendar for the next seven weeks. On Jan. 18 the FDIC's rule for bank-issued stablecoins takes effect. On Feb. 8 the CFTC's new rule for prediction markets does the same. On Feb. 16 comments close on an SEC plan for how brokers hold customers' crypto. All three were written under Republican control of Washington. Starting Sunday, one branch of it changes hands.
 
